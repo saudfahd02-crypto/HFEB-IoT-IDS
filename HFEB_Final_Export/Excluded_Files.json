@@ -1,0 +1,52 @@
+[
+    {
+        "File": "D:\\tensorflow_env\\fahd\\HFEB_Reviewer_Revision\\AMAHB\\Balanced_Training_Data\\Top_10\\X_train_balanced.npy",
+        "Size_Bytes": 90926768,
+        "Reason": "Large balanced feature matrix"
+    },
+    {
+        "File": "D:\\tensorflow_env\\fahd\\HFEB_Reviewer_Revision\\AMAHB\\Balanced_Training_Data\\Top_20\\X_train_balanced.npy",
+        "Size_Bytes": 181853408,
+        "Reason": "Large balanced feature matrix"
+    },
+    {
+        "File": "D:\\tensorflow_env\\fahd\\HFEB_Reviewer_Revision\\AMAHB\\Balanced_Training_Data\\Top_30\\X_train_balanced.npy",
+        "Size_Bytes": 272780048,
+        "Reason": "Large balanced feature matrix"
+    },
+    {
+        "File": "D:\\tensorflow_env\\fahd\\HFEB_Reviewer_Revision\\AMAHB\\Balanced_Training_Data\\Top_40\\X_train_balanced.npy",
+        "Size_Bytes": 363706688,
+        "Reason": "Large balanced feature matrix"
+    },
+    {
+        "File": "D:\\content\\drive\\MyDrive\\HFEB_Recovery\\Robustness_Analysis\\Seed_35\\Top_30\\X_train_balanced.npy",
+        "Size_Bytes": 272780048,
+        "Reason": "Large balanced feature matrix"
+    },
+    {
+        "File": "D:\\content\\drive\\MyDrive\\HFEB_Recovery\\Robustness_Analysis\\Seed_35\\Top_40\\X_train_balanced.npy",
+        "Size_Bytes": 363706688,
+        "Reason": "Large balanced feature matrix"
+    },
+    {
+        "File": "D:\\content\\drive\\MyDrive\\HFEB_Recovery\\Robustness_Analysis\\Seed_45\\Top_30\\X_train_balanced.npy",
+        "Size_Bytes": 272780048,
+        "Reason": "Large balanced feature matrix"
+    },
+    {
+        "File": "D:\\content\\drive\\MyDrive\\HFEB_Recovery\\Robustness_Analysis\\Seed_45\\Top_40\\X_train_balanced.npy",
+        "Size_Bytes": 363706688,
+        "Reason": "Large balanced feature matrix"
+    },
+    {
+        "File": "D:\\content\\drive\\MyDrive\\HFEB_Recovery\\Robustness_Analysis\\Seed_50\\Top_30\\X_train_balanced.npy",
+        "Size_Bytes": 272780048,
+        "Reason": "Large balanced feature matrix"
+    },
+    {
+        "File": "D:\\content\\drive\\MyDrive\\HFEB_Recovery\\Robustness_Analysis\\Seed_50\\Top_40\\X_train_balanced.npy",
+        "Size_Bytes": 363706688,
+        "Reason": "Large balanced feature matrix"
+    }
+]

@@ -1,0 +1,49 @@
+Classifier,Top_K,Stage,Macro_F1_Supplementary,Macro_F1_Main,Difference_pp,Matched,Experiment
+DecisionTree,30,Before,84.29756702065569,84.29756702065569,0.0,True,Robustness seed-42 consistency
+RandomForest,30,Before,83.67954584952119,83.67954584952119,0.0,True,Robustness seed-42 consistency
+XGBoost,30,Before,74.67620908410856,74.67620908410856,0.0,True,Robustness seed-42 consistency
+DecisionTree,30,After,86.15950814883284,86.15950814883284,0.0,True,Robustness seed-42 consistency
+RandomForest,30,After,82.82487530829073,82.82487530829073,0.0,True,Robustness seed-42 consistency
+XGBoost,30,After,84.67249638637601,84.67249638637601,0.0,True,Robustness seed-42 consistency
+DecisionTree,40,Before,84.66283398335888,84.66283398335888,0.0,True,Robustness seed-42 consistency
+RandomForest,40,Before,83.0690381711532,83.0690381711532,0.0,True,Robustness seed-42 consistency
+XGBoost,40,Before,75.5313316140791,75.5313316140791,0.0,True,Robustness seed-42 consistency
+DecisionTree,40,After,86.63750796564969,86.63750796564969,0.0,True,Robustness seed-42 consistency
+RandomForest,40,After,83.00869985909972,83.00869985909972,0.0,True,Robustness seed-42 consistency
+XGBoost,40,After,84.84705230923858,84.84705230923858,0.0,True,Robustness seed-42 consistency
+DecisionTree,30,Before,84.29756702065569,84.29756702065569,0.0,True,Resampling ablation consistency
+RandomForest,30,Before,83.67954584952119,83.67954584952119,0.0,True,Resampling ablation consistency
+XGBoost,30,Before,74.67620908410856,74.67620908410856,0.0,True,Resampling ablation consistency
+DecisionTree,30,After,86.15950814883284,86.15950814883284,0.0,True,Resampling ablation consistency
+RandomForest,30,After,82.82487530829073,82.82487530829073,0.0,True,Resampling ablation consistency
+XGBoost,30,After,84.67249638637601,84.67249638637601,0.0,True,Resampling ablation consistency
+DecisionTree,40,Before,84.66283398335888,84.66283398335888,0.0,True,Resampling ablation consistency
+RandomForest,40,Before,83.0690381711532,83.0690381711532,0.0,True,Resampling ablation consistency
+XGBoost,40,Before,75.5313316140791,75.5313316140791,0.0,True,Resampling ablation consistency
+DecisionTree,40,After,86.63750796564969,86.63750796564969,0.0,True,Resampling ablation consistency
+RandomForest,40,After,83.00869985909972,83.00869985909972,0.0,True,Resampling ablation consistency
+XGBoost,40,After,84.84705230923858,84.84705230923858,0.0,True,Resampling ablation consistency
+DecisionTree,10,Before,82.87941336595169,82.87941336595169,0.0,True,HFEM feature ablation consistency
+RandomForest,10,Before,85.21266512157881,85.21266512157881,0.0,True,HFEM feature ablation consistency
+DecisionTree,20,Before,84.08289742825879,84.08289742825879,0.0,True,HFEM feature ablation consistency
+RandomForest,20,Before,83.27901732302229,83.27901732302229,0.0,True,HFEM feature ablation consistency
+DecisionTree,30,Before,84.29756702065569,84.29756702065569,0.0,True,HFEM feature ablation consistency
+RandomForest,30,Before,83.67954584952119,83.67954584952119,0.0,True,HFEM feature ablation consistency
+DecisionTree,40,Before,84.66283398335888,84.66283398335888,0.0,True,HFEM feature ablation consistency
+RandomForest,40,Before,83.0690381711532,83.0690381711532,0.0,True,HFEM feature ablation consistency
+LightGBM,10,Before,2.7729693085195914,2.7729693085195914,0.0,True,Classifier diagnostics consistency
+LightGBM,20,Before,74.2381099674952,74.2381099674952,0.0,True,Classifier diagnostics consistency
+LightGBM,30,Before,75.3613753497617,75.3613753497617,0.0,True,Classifier diagnostics consistency
+LightGBM,40,Before,75.5783011571515,75.5783011571515,0.0,True,Classifier diagnostics consistency
+AdaBoost,10,Before,52.54166845828727,52.54166845828727,0.0,True,Classifier diagnostics consistency
+AdaBoost,20,Before,50.997047623831314,50.997047623831314,0.0,True,Classifier diagnostics consistency
+AdaBoost,30,Before,54.87089872029172,54.87089872029172,0.0,True,Classifier diagnostics consistency
+AdaBoost,40,Before,54.98125128856366,54.98125128856366,0.0,True,Classifier diagnostics consistency
+LightGBM,10,After,11.439596700823843,11.439596700823843,0.0,True,Classifier diagnostics consistency
+LightGBM,20,After,33.569498555543724,33.569498555543724,0.0,True,Classifier diagnostics consistency
+LightGBM,30,After,41.8828249694926,41.8828249694926,0.0,True,Classifier diagnostics consistency
+LightGBM,40,After,36.107849736820484,36.107849736820484,0.0,True,Classifier diagnostics consistency
+AdaBoost,10,After,49.03514454475173,49.03514454475173,0.0,True,Classifier diagnostics consistency
+AdaBoost,20,After,67.68763015111078,67.68763015111078,0.0,True,Classifier diagnostics consistency
+AdaBoost,30,After,66.31268427426231,66.31268427426231,0.0,True,Classifier diagnostics consistency
+AdaBoost,40,After,70.79538335184667,70.79538335184667,0.0,True,Classifier diagnostics consistency

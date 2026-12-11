@@ -1,0 +1,15 @@
+{
+    "Dataset": "CICIoT2023 constructed 34-class CSV",
+    "Raw_Sampled_Records": 2801229,
+    "Exact_Duplicates_Removed": 1149551,
+    "Deduplicated_Records": 1651678,
+    "Training_Records": 1156174,
+    "Testing_Records": 495504,
+    "Retained_Features": 43,
+    "Source_Inventory_Verified": false,
+    "Sampling_Provenance_Fully_Verified": false,
+    "Dataset_Included_In_ZIP": false,
+    "Filename": "0.06percent_34classes.csv",
+    "Size_Bytes": 746747828,
+    "SHA256": "caf93b9688d538afc2f951ef216301f06ca46f05483882ea01780f244b7e4991"
+}
