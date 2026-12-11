@@ -1,0 +1,957 @@
+Saved output from the supplied notebook; not a new execution.
+
+================================================================================
+CELL 21 - FOUR-SEED ROBUSTNESS ANALYSIS
+================================================================================
+Split seeds: [42, 35, 45, 50]
+Classifiers: ['DecisionTree', 'RandomForest', 'XGBoost']
+Feature subsets: [30, 40]
+Training fraction: 70%
+Testing fraction: 30%
+Persistent storage: HFEB_Recovery\Robustness_Analysis
+
+Classifier configuration checks: Passed
+Software version checks: Passed
+
+Potential grouping metadata: []
+
+================================================================================
+ROBUSTNESS SPLIT SEED: 42
+================================================================================
+Seed 42 | DecisionTree | Top-30 | Before | Macro-F1: 84.2976% | Reused_Main_Experiment
+Seed 42 | RandomForest | Top-30 | Before | Macro-F1: 83.6795% | Reused_Main_Experiment
+Seed 42 | XGBoost | Top-30 | Before | Macro-F1: 74.6762% | Reused_Main_Experiment
+Seed 42 | DecisionTree | Top-30 | After | Macro-F1: 86.1595% | Reused_Main_Experiment
+Seed 42 | RandomForest | Top-30 | After | Macro-F1: 82.8249% | Reused_Main_Experiment
+Seed 42 | XGBoost | Top-30 | After | Macro-F1: 84.6725% | Reused_Main_Experiment
+Seed 42 | DecisionTree | Top-40 | Before | Macro-F1: 84.6628% | Reused_Main_Experiment
+Seed 42 | RandomForest | Top-40 | Before | Macro-F1: 83.0690% | Reused_Main_Experiment
+Seed 42 | XGBoost | Top-40 | Before | Macro-F1: 75.5313% | Reused_Main_Experiment
+Seed 42 | DecisionTree | Top-40 | After | Macro-F1: 86.6375% | Reused_Main_Experiment
+Seed 42 | RandomForest | Top-40 | After | Macro-F1: 83.0087% | Reused_Main_Experiment
+Seed 42 | XGBoost | Top-40 | After | Macro-F1: 84.8471% | Reused_Main_Experiment
+
+================================================================================
+ROBUSTNESS SPLIT SEED: 35
+================================================================================
+
+Computing MI importance...
+Fitting records: 1156174
+Number of features: 43
+MI neighbors: 3
+Random state: 42
+Workers: 2
+
+Computing RF importance...
+
+---------------------------------------------------------------------------
+EXPERIMENT: Robustness_Seed_35
+---------------------------------------------------------------------------
+Fitting records: 1156174
+Input features: 43
+Number of classes: 34
+Input memory (MB): 189.65
+
+Training Random Forest...
+Random Forest training completed.
+Training time: 328.12 seconds
+
+Raw importance scores: 43
+Importance sum: 1.0
+
+COMPLETE RANDOM FOREST FEATURE RANKING
+ RF_Rank         Feature   RF_Score  RF_Normalized
+       1             iat 0.20650011     1.00000000
+       2   header_length 0.06093123     0.29506624
+       3   flow_duration 0.04799107     0.23240206
+       4        magnitue 0.04243922     0.20551659
+       5        tot_size 0.04139335     0.20045185
+       6       syn_count 0.03920418     0.18985053
+       7             max 0.03882100     0.18799495
+       8             avg 0.03855248     0.18669460
+       9             min 0.03394182     0.16436698
+      10       rst_count 0.03306059     0.16009951
+      11         tot_sum 0.03270630     0.15838380
+      12            rate 0.03040727     0.14725048
+      13           srate 0.02860140     0.13850536
+      14       urg_count 0.02603174     0.12606149
+      15        duration 0.02440536     0.11818558
+      16        variance 0.02402088     0.11632370
+      17             std 0.02345172     0.11356745
+      18      covariance 0.02332722     0.11296457
+      19          radius 0.02219208     0.10746754
+      20       ack_count 0.01904053     0.09220579
+      21            icmp 0.01802418     0.08728398
+      22   protocol_type 0.01685339     0.08161432
+      23 fin_flag_number 0.01526836     0.07393861
+      24 syn_flag_number 0.01471440     0.07125599
+      25          weight 0.01441631     0.06981248
+      26          number 0.01309535     0.06341557
+      27 ack_flag_number 0.01095660     0.05305842
+      28 psh_flag_number 0.01080495     0.05232405
+      29            http 0.01078037     0.05220501
+      30             udp 0.01040857     0.05040453
+      31             tcp 0.00992150     0.04804585
+      32 rst_flag_number 0.00587839     0.02846661
+      33           https 0.00481023     0.02329392
+      34       fin_count 0.00296451     0.01435582
+      35             ssh 0.00223837     0.01083942
+      36             ipv 0.00058652     0.00284013
+      37             llc 0.00048114     0.00232985
+      38             arp 0.00042746     0.00206990
+      39             dns 0.00018887     0.00091450
+      40 cwr_flag_number 0.00015862     0.00076799
+      41 ece_flag_number 0.00000161     0.00000766
+      42           drate 0.00000071     0.00000327
+      43            dhcp 0.00000003     0.00000000
+
+Computing XGBoost importance...
+
+---------------------------------------------------------------------------
+EXPERIMENT: Robustness_Seed_35
+---------------------------------------------------------------------------
+Fitting records: 1156174
+Input features: 43
+Number of classes: 34
+Input memory (MB): 189.65
+
+Training XGBoost...
+XGBoost training completed.
+Training time: 3408.4 seconds
+Captured Python warnings: 0
+
+Importance scores: 43
+Importance sum: 1.0000000318832463
+Boosting rounds: 300
+Gain-based importance verification: Passed
+
+COMPLETE XGBOOST FEATURE RANKING
+ XGB_Rank         Feature  XGB_Score  XGB_Normalized
+        1 fin_flag_number 0.34193766      1.00000000
+        2 psh_flag_number 0.19195142      0.56136380
+        3 syn_flag_number 0.08649761      0.25296310
+        4            icmp 0.08578438      0.25087724
+        5             iat 0.05670813      0.16584347
+        6             udp 0.03312580      0.09687673
+        7 ack_flag_number 0.02713614      0.07935990
+        8 rst_flag_number 0.02450234      0.07165733
+        9             min 0.02036381      0.05955417
+       10       syn_count 0.01182597      0.03458517
+       11            rate 0.01109168      0.03243773
+       12           srate 0.00990359      0.02896314
+       13          weight 0.00917236      0.02682466
+       14       rst_count 0.00906545      0.02651199
+       15             tcp 0.00887980      0.02596906
+       16        magnitue 0.00871204      0.02547844
+       17       ack_count 0.00829346      0.02425430
+       18          number 0.00674075      0.01971339
+       19       fin_count 0.00653177      0.01910223
+       20         tot_sum 0.00641582      0.01876312
+       21      covariance 0.00510324      0.01492447
+       22       urg_count 0.00415670      0.01215632
+       23   header_length 0.00411852      0.01204465
+       24        tot_size 0.00348770      0.01019981
+       25        variance 0.00321507      0.00940250
+       26             max 0.00232904      0.00681129
+       27   flow_duration 0.00220252      0.00644128
+       28             avg 0.00210012      0.00614182
+       29           https 0.00190983      0.00558531
+       30            http 0.00171659      0.00502017
+       31          radius 0.00140713      0.00411515
+       32             ssh 0.00139151      0.00406949
+       33             std 0.00057010      0.00166728
+       34        duration 0.00048653      0.00142287
+       35   protocol_type 0.00046340      0.00135521
+       36             dns 0.00028795      0.00084212
+       37             ipv 0.00019324      0.00056514
+       38             llc 0.00012824      0.00037503
+       39             arp 0.00009262      0.00027087
+       40 cwr_flag_number 0.00000000      0.00000000
+       41            dhcp 0.00000000      0.00000000
+       42           drate 0.00000000      0.00000000
+       43 ece_flag_number 0.00000000      0.00000000
+Original training: 1156174
+Balanced target: 2273166
+Testing: 495504
+
+--------------------------------------------------------------------------------
+SEED 35 - TOP-30
+--------------------------------------------------------------------------------
+Training classifier...
+Predicting test data...
+Seed 35 | DecisionTree | Top-30 | Before | Macro-F1: 83.9500% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 35 | RandomForest | Top-30 | Before | Macro-F1: 81.9834% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 35 | XGBoost | Top-30 | Before | Macro-F1: 75.1773% | New_Model_Fit
+
+Original training shape: (1156174, 30)
+Selected features: ['flow_duration', 'header_length', 'protocol_type', 'duration', 'rate', 'srate', 'fin_flag_number', 'syn_flag_number', 'psh_flag_number', 'ack_flag_number', 'ack_count', 'syn_count', 'urg_count', 'rst_count', 'tcp', 'udp', 'icmp', 'tot_sum', 'min', 'max', 'avg', 'std', 'tot_size', 'iat', 'number', 'magnitue', 'radius', 'covariance', 'variance', 'weight']
+Discrete features in subset: ['protocol_type', 'fin_flag_number', 'syn_flag_number', 'psh_flag_number', 'ack_flag_number', 'tcp', 'udp', 'icmp']
+
+Running Borderline-SMOTE...
+Eligible classes: 33
+Backdoor_Malware               | Synthetic:  22,595 | ROS:       0 | BorderlineSMOTE
+BenignTraffic                  | Synthetic:  44,800 | ROS:       0 | BorderlineSMOTE
+BrowserHijacking               | Synthetic:  22,480 | ROS:       0 | BorderlineSMOTE
+CommandInjection               | Synthetic:  22,499 | ROS:       0 | BorderlineSMOTE
+DDoS-ACK_Fragmentation         | Synthetic:  56,541 | ROS:       0 | BorderlineSMOTE
+DDoS-HTTP_Flood                | Synthetic:  21,524 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Flood                | Synthetic:  15,575 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Fragmentation        | Synthetic:  49,460 | ROS:       0 | BorderlineSMOTE
+DDoS-PSHACK_Flood              | Synthetic:  26,309 | ROS:       0 | BorderlineSMOTE
+DDoS-RSTFINFlood               | Synthetic:  48,483 | ROS:       0 | BorderlineSMOTE
+DDoS-SYN_Flood                 | Synthetic:  17,634 | ROS:       0 | BorderlineSMOTE
+DDoS-SlowLoris                 | Synthetic:  21,744 | ROS:       0 | BorderlineSMOTE
+DDoS-SynonymousIP_Flood        | Synthetic:   9,371 | ROS:       0 | BorderlineSMOTE
+DDoS-TCP_Flood                 | Synthetic:  29,884 | ROS:       0 | BorderlineSMOTE
+DDoS-UDP_Fragmentation         | Synthetic:  56,141 | ROS:       0 | BorderlineSMOTE
+DNS_Spoofing                   | Synthetic:  60,681 | ROS:       0 | BorderlineSMOTE
+DictionaryBruteForce           | Synthetic:  22,186 | ROS:       0 | BorderlineSMOTE
+DoS-HTTP_Flood                 | Synthetic:  65,184 | ROS:       0 | BorderlineSMOTE
+DoS-SYN_Flood                  | Synthetic:  23,932 | ROS:       0 | BorderlineSMOTE
+DoS-TCP_Flood                  | Synthetic:  16,466 | ROS:       0 | BorderlineSMOTE
+DoS-UDP_Flood                  | Synthetic:  13,707 | ROS:       0 | BorderlineSMOTE
+MITM-ArpSpoofing               | Synthetic:  55,277 | ROS:       0 | BorderlineSMOTE
+Mirai-greeth_flood             | Synthetic:  62,048 | ROS:       0 | BorderlineSMOTE
+Mirai-greip_flood              | Synthetic:  66,966 | ROS:       0 | BorderlineSMOTE
+Mirai-udpplain                 | Synthetic:  53,522 | ROS:       0 | BorderlineSMOTE
+Recon-HostDiscovery            | Synthetic:  62,554 | ROS:       0 | BorderlineSMOTE
+Recon-OSScan                   | Synthetic:  64,068 | ROS:       0 | BorderlineSMOTE
+Recon-PingSweep                | Synthetic:  22,616 | ROS:       0 | BorderlineSMOTE
+Recon-PortScan                 | Synthetic:  64,741 | ROS:       0 | BorderlineSMOTE
+SqlInjection                   | Synthetic:  22,504 | ROS:       0 | BorderlineSMOTE
+Uploading_Attack               | Synthetic:  22,690 | ROS:       0 | BorderlineSMOTE
+VulnerabilityScan              | Synthetic:  21,164 | ROS:       0 | BorderlineSMOTE
+XSS                            | Synthetic:  22,574 | ROS:       0 | BorderlineSMOTE
+
+Oversampling verification: Passed
+Total records after oversampling: 2364094
+Synthetic samples generated: 1207920
+ROS samples generated: 0
+
+Applying RandomUnderSampler...
+Discrete feature validity: Passed
+All 34 class targets: Passed
+Training provenance check: Passed
+Training classifier...
+Predicting test data...
+Seed 35 | DecisionTree | Top-30 | After | Macro-F1: 85.3030% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 35 | RandomForest | Top-30 | After | Macro-F1: 82.2136% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 35 | XGBoost | Top-30 | After | Macro-F1: 83.5193% | New_Model_Fit
+
+--------------------------------------------------------------------------------
+SEED 35 - TOP-40
+--------------------------------------------------------------------------------
+Training classifier...
+Predicting test data...
+Seed 35 | DecisionTree | Top-40 | Before | Macro-F1: 84.5781% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 35 | RandomForest | Top-40 | Before | Macro-F1: 82.1069% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 35 | XGBoost | Top-40 | Before | Macro-F1: 75.5666% | New_Model_Fit
+
+Original training shape: (1156174, 40)
+Selected features: ['flow_duration', 'header_length', 'protocol_type', 'duration', 'rate', 'srate', 'fin_flag_number', 'syn_flag_number', 'rst_flag_number', 'psh_flag_number', 'ack_flag_number', 'cwr_flag_number', 'ack_count', 'syn_count', 'fin_count', 'urg_count', 'rst_count', 'http', 'https', 'dns', 'ssh', 'tcp', 'udp', 'arp', 'icmp', 'ipv', 'llc', 'tot_sum', 'min', 'max', 'avg', 'std', 'tot_size', 'iat', 'number', 'magnitue', 'radius', 'covariance', 'variance', 'weight']
+Discrete features in subset: ['protocol_type', 'fin_flag_number', 'syn_flag_number', 'rst_flag_number', 'psh_flag_number', 'ack_flag_number', 'cwr_flag_number', 'http', 'https', 'dns', 'ssh', 'tcp', 'udp', 'arp', 'icmp', 'ipv', 'llc']
+
+Running Borderline-SMOTE...
+Eligible classes: 33
+Backdoor_Malware               | Synthetic:  22,595 | ROS:       0 | BorderlineSMOTE
+BenignTraffic                  | Synthetic:  44,800 | ROS:       0 | BorderlineSMOTE
+BrowserHijacking               | Synthetic:  22,480 | ROS:       0 | BorderlineSMOTE
+CommandInjection               | Synthetic:  22,499 | ROS:       0 | BorderlineSMOTE
+DDoS-ACK_Fragmentation         | Synthetic:  56,541 | ROS:       0 | BorderlineSMOTE
+DDoS-HTTP_Flood                | Synthetic:  21,524 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Flood                | Synthetic:  15,575 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Fragmentation        | Synthetic:  49,460 | ROS:       0 | BorderlineSMOTE
+DDoS-PSHACK_Flood              | Synthetic:  26,309 | ROS:       0 | BorderlineSMOTE
+DDoS-RSTFINFlood               | Synthetic:  48,483 | ROS:       0 | BorderlineSMOTE
+DDoS-SYN_Flood                 | Synthetic:  17,634 | ROS:       0 | BorderlineSMOTE
+DDoS-SlowLoris                 | Synthetic:  21,744 | ROS:       0 | BorderlineSMOTE
+DDoS-SynonymousIP_Flood        | Synthetic:   9,371 | ROS:       0 | BorderlineSMOTE
+DDoS-TCP_Flood                 | Synthetic:  29,884 | ROS:       0 | BorderlineSMOTE
+DDoS-UDP_Fragmentation         | Synthetic:  56,141 | ROS:       0 | BorderlineSMOTE
+DNS_Spoofing                   | Synthetic:  60,681 | ROS:       0 | BorderlineSMOTE
+DictionaryBruteForce           | Synthetic:  22,186 | ROS:       0 | BorderlineSMOTE
+DoS-HTTP_Flood                 | Synthetic:  65,184 | ROS:       0 | BorderlineSMOTE
+DoS-SYN_Flood                  | Synthetic:  23,932 | ROS:       0 | BorderlineSMOTE
+DoS-TCP_Flood                  | Synthetic:  16,466 | ROS:       0 | BorderlineSMOTE
+DoS-UDP_Flood                  | Synthetic:  13,707 | ROS:       0 | BorderlineSMOTE
+MITM-ArpSpoofing               | Synthetic:  55,277 | ROS:       0 | BorderlineSMOTE
+Mirai-greeth_flood             | Synthetic:  62,048 | ROS:       0 | BorderlineSMOTE
+Mirai-greip_flood              | Synthetic:  66,966 | ROS:       0 | BorderlineSMOTE
+Mirai-udpplain                 | Synthetic:  53,522 | ROS:       0 | BorderlineSMOTE
+Recon-HostDiscovery            | Synthetic:  62,554 | ROS:       0 | BorderlineSMOTE
+Recon-OSScan                   | Synthetic:  64,068 | ROS:       0 | BorderlineSMOTE
+Recon-PingSweep                | Synthetic:  22,616 | ROS:       0 | BorderlineSMOTE
+Recon-PortScan                 | Synthetic:  64,741 | ROS:       0 | BorderlineSMOTE
+SqlInjection                   | Synthetic:  22,504 | ROS:       0 | BorderlineSMOTE
+Uploading_Attack               | Synthetic:  22,690 | ROS:       0 | BorderlineSMOTE
+VulnerabilityScan              | Synthetic:  21,164 | ROS:       0 | BorderlineSMOTE
+XSS                            | Synthetic:  22,574 | ROS:       0 | BorderlineSMOTE
+
+Oversampling verification: Passed
+Total records after oversampling: 2364094
+Synthetic samples generated: 1207920
+ROS samples generated: 0
+
+Applying RandomUnderSampler...
+Discrete feature validity: Passed
+All 34 class targets: Passed
+Training provenance check: Passed
+Training classifier...
+Predicting test data...
+Seed 35 | DecisionTree | Top-40 | After | Macro-F1: 85.2223% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 35 | RandomForest | Top-40 | After | Macro-F1: 82.1440% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 35 | XGBoost | Top-40 | After | Macro-F1: 83.8368% | New_Model_Fit
+
+================================================================================
+ROBUSTNESS SPLIT SEED: 45
+================================================================================
+
+Computing MI importance...
+Fitting records: 1156174
+Number of features: 43
+MI neighbors: 3
+Random state: 42
+Workers: 2
+
+Computing RF importance...
+
+---------------------------------------------------------------------------
+EXPERIMENT: Robustness_Seed_45
+---------------------------------------------------------------------------
+Fitting records: 1156174
+Input features: 43
+Number of classes: 34
+Input memory (MB): 189.65
+
+Training Random Forest...
+Random Forest training completed.
+Training time: 352.18 seconds
+
+Raw importance scores: 43
+Importance sum: 1.0
+
+COMPLETE RANDOM FOREST FEATURE RANKING
+ RF_Rank         Feature   RF_Score  RF_Normalized
+       1             iat 0.20307630     1.00000000
+       2   header_length 0.06230860     0.30682346
+       3   flow_duration 0.04906138     0.24159072
+       4        tot_size 0.04359379     0.21466691
+       5             avg 0.04200258     0.20683137
+       6       syn_count 0.04015482     0.19773253
+       7        magnitue 0.03901202     0.19210510
+       8             max 0.03709294     0.18265506
+       9       rst_count 0.03318447     0.16340871
+      10             min 0.03250469     0.16006131
+      11         tot_sum 0.03237028     0.15939945
+      12            rate 0.03030147     0.14921208
+      13           srate 0.02893918     0.14250381
+      14       urg_count 0.02708223     0.13335971
+      15        duration 0.02560746     0.12609757
+      16      covariance 0.02520415     0.12411156
+      17             std 0.02325343     0.11450572
+      18          radius 0.02309803     0.11374051
+      19        variance 0.02144411     0.10559617
+      20       ack_count 0.02062095     0.10154272
+      21            icmp 0.01716298     0.08451477
+      22   protocol_type 0.01709204     0.08416543
+      23 syn_flag_number 0.01581573     0.07788055
+      24          number 0.01407170     0.06929249
+      25          weight 0.01302231     0.06412503
+      26 fin_flag_number 0.01289726     0.06350927
+      27 ack_flag_number 0.01162118     0.05722553
+      28            http 0.01092488     0.05379674
+      29 psh_flag_number 0.01087728     0.05356238
+      30             udp 0.01031394     0.05078832
+      31             tcp 0.00911388     0.04487893
+      32           https 0.00521934     0.02570121
+      33 rst_flag_number 0.00471221     0.02320397
+      34       fin_count 0.00303620     0.01495084
+      35             ssh 0.00227667     0.01121075
+      36             ipv 0.00063876     0.00314523
+      37             llc 0.00060273     0.00296781
+      38             arp 0.00037874     0.00186486
+      39             dns 0.00023077     0.00113618
+      40 cwr_flag_number 0.00007660     0.00037700
+      41 ece_flag_number 0.00000122     0.00000584
+      42           drate 0.00000066     0.00000308
+      43            dhcp 0.00000004     0.00000000
+
+Computing XGBoost importance...
+
+---------------------------------------------------------------------------
+EXPERIMENT: Robustness_Seed_45
+---------------------------------------------------------------------------
+Fitting records: 1156174
+Input features: 43
+Number of classes: 34
+Input memory (MB): 189.65
+
+Training XGBoost...
+XGBoost training completed.
+Training time: 2611.53 seconds
+Captured Python warnings: 0
+
+Importance scores: 43
+Importance sum: 0.9999999676874722
+Boosting rounds: 300
+Gain-based importance verification: Passed
+
+COMPLETE XGBOOST FEATURE RANKING
+ XGB_Rank         Feature  XGB_Score  XGB_Normalized
+        1 fin_flag_number 0.32207197      1.00000000
+        2 psh_flag_number 0.19891222      0.61760177
+        3 syn_flag_number 0.08937563      0.27750204
+        4            icmp 0.08430494      0.26175809
+        5             iat 0.05979023      0.18564246
+        6             udp 0.03169321      0.09840412
+        7 ack_flag_number 0.02778881      0.08628138
+        8 rst_flag_number 0.02587078      0.08032607
+        9             min 0.02060490      0.06397608
+       10       syn_count 0.01269764      0.03942484
+       11            rate 0.01200341      0.03726933
+       12           srate 0.01058911      0.03287809
+       13       rst_count 0.00962086      0.02987178
+       14        magnitue 0.00932515      0.02895363
+       15          weight 0.00928393      0.02882565
+       16       ack_count 0.00892696      0.02771729
+       17             tcp 0.00878331      0.02727128
+       18          number 0.00764196      0.02372748
+       19         tot_sum 0.00654585      0.02032419
+       20       fin_count 0.00565255      0.01755060
+       21      covariance 0.00504749      0.01567193
+       22       urg_count 0.00426384      0.01323877
+       23        tot_size 0.00388798      0.01207177
+       24   header_length 0.00388112      0.01205047
+       25             max 0.00342372      0.01063029
+       26        variance 0.00333595      0.01035777
+       27             avg 0.00257283      0.00798838
+       28   flow_duration 0.00233942      0.00726365
+       29           https 0.00184885      0.00574049
+       30            http 0.00181946      0.00564924
+       31             ssh 0.00161869      0.00502588
+       32          radius 0.00153599      0.00476910
+       33             std 0.00122811      0.00381317
+       34        duration 0.00054752      0.00169998
+       35   protocol_type 0.00049169      0.00152666
+       36             dns 0.00022919      0.00071162
+       37             ipv 0.00021829      0.00067778
+       38             llc 0.00011914      0.00036991
+       39             arp 0.00010723      0.00033295
+       40 cwr_flag_number 0.00000000      0.00000000
+       41            dhcp 0.00000000      0.00000000
+       42           drate 0.00000000      0.00000000
+       43 ece_flag_number 0.00000000      0.00000000
+Original training: 1156174
+Balanced target: 2273166
+Testing: 495504
+
+--------------------------------------------------------------------------------
+SEED 45 - TOP-30
+--------------------------------------------------------------------------------
+Training classifier...
+Predicting test data...
+Seed 45 | DecisionTree | Top-30 | Before | Macro-F1: 84.5531% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 45 | RandomForest | Top-30 | Before | Macro-F1: 83.9408% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 45 | XGBoost | Top-30 | Before | Macro-F1: 74.9964% | New_Model_Fit
+
+Original training shape: (1156174, 30)
+Selected features: ['flow_duration', 'header_length', 'protocol_type', 'duration', 'rate', 'srate', 'fin_flag_number', 'syn_flag_number', 'psh_flag_number', 'ack_flag_number', 'ack_count', 'syn_count', 'urg_count', 'rst_count', 'tcp', 'udp', 'icmp', 'tot_sum', 'min', 'max', 'avg', 'std', 'tot_size', 'iat', 'number', 'magnitue', 'radius', 'covariance', 'variance', 'weight']
+Discrete features in subset: ['protocol_type', 'fin_flag_number', 'syn_flag_number', 'psh_flag_number', 'ack_flag_number', 'tcp', 'udp', 'icmp']
+
+Running Borderline-SMOTE...
+Eligible classes: 33
+Backdoor_Malware               | Synthetic:  22,595 | ROS:       0 | BorderlineSMOTE
+BenignTraffic                  | Synthetic:  44,800 | ROS:       0 | BorderlineSMOTE
+BrowserHijacking               | Synthetic:  22,480 | ROS:       0 | BorderlineSMOTE
+CommandInjection               | Synthetic:  22,499 | ROS:       0 | BorderlineSMOTE
+DDoS-ACK_Fragmentation         | Synthetic:  56,541 | ROS:       0 | BorderlineSMOTE
+DDoS-HTTP_Flood                | Synthetic:  21,524 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Flood                | Synthetic:  15,575 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Fragmentation        | Synthetic:  49,460 | ROS:       0 | BorderlineSMOTE
+DDoS-PSHACK_Flood              | Synthetic:  26,309 | ROS:       0 | BorderlineSMOTE
+DDoS-RSTFINFlood               | Synthetic:  48,483 | ROS:       0 | BorderlineSMOTE
+DDoS-SYN_Flood                 | Synthetic:  17,634 | ROS:       0 | BorderlineSMOTE
+DDoS-SlowLoris                 | Synthetic:  21,744 | ROS:       0 | BorderlineSMOTE
+DDoS-SynonymousIP_Flood        | Synthetic:   9,371 | ROS:       0 | BorderlineSMOTE
+DDoS-TCP_Flood                 | Synthetic:  29,884 | ROS:       0 | BorderlineSMOTE
+DDoS-UDP_Fragmentation         | Synthetic:  56,141 | ROS:       0 | BorderlineSMOTE
+DNS_Spoofing                   | Synthetic:  60,681 | ROS:       0 | BorderlineSMOTE
+DictionaryBruteForce           | Synthetic:  22,186 | ROS:       0 | BorderlineSMOTE
+DoS-HTTP_Flood                 | Synthetic:  65,184 | ROS:       0 | BorderlineSMOTE
+DoS-SYN_Flood                  | Synthetic:  23,932 | ROS:       0 | BorderlineSMOTE
+DoS-TCP_Flood                  | Synthetic:  16,466 | ROS:       0 | BorderlineSMOTE
+DoS-UDP_Flood                  | Synthetic:  13,707 | ROS:       0 | BorderlineSMOTE
+MITM-ArpSpoofing               | Synthetic:  55,277 | ROS:       0 | BorderlineSMOTE
+Mirai-greeth_flood             | Synthetic:  62,048 | ROS:       0 | BorderlineSMOTE
+Mirai-greip_flood              | Synthetic:  66,966 | ROS:       0 | BorderlineSMOTE
+Mirai-udpplain                 | Synthetic:  53,522 | ROS:       0 | BorderlineSMOTE
+Recon-HostDiscovery            | Synthetic:  62,554 | ROS:       0 | BorderlineSMOTE
+Recon-OSScan                   | Synthetic:  64,068 | ROS:       0 | BorderlineSMOTE
+Recon-PingSweep                | Synthetic:  22,616 | ROS:       0 | BorderlineSMOTE
+Recon-PortScan                 | Synthetic:  64,741 | ROS:       0 | BorderlineSMOTE
+SqlInjection                   | Synthetic:  22,504 | ROS:       0 | BorderlineSMOTE
+Uploading_Attack               | Synthetic:  22,690 | ROS:       0 | BorderlineSMOTE
+VulnerabilityScan              | Synthetic:  21,164 | ROS:       0 | BorderlineSMOTE
+XSS                            | Synthetic:  22,574 | ROS:       0 | BorderlineSMOTE
+
+Oversampling verification: Passed
+Total records after oversampling: 2364094
+Synthetic samples generated: 1207920
+ROS samples generated: 0
+
+Applying RandomUnderSampler...
+Discrete feature validity: Passed
+All 34 class targets: Passed
+Training provenance check: Passed
+Training classifier...
+Predicting test data...
+Seed 45 | DecisionTree | Top-30 | After | Macro-F1: 86.4328% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 45 | RandomForest | Top-30 | After | Macro-F1: 83.2932% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 45 | XGBoost | Top-30 | After | Macro-F1: 83.7676% | New_Model_Fit
+
+--------------------------------------------------------------------------------
+SEED 45 - TOP-40
+--------------------------------------------------------------------------------
+Training classifier...
+Predicting test data...
+Seed 45 | DecisionTree | Top-40 | Before | Macro-F1: 84.7045% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 45 | RandomForest | Top-40 | Before | Macro-F1: 82.7889% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 45 | XGBoost | Top-40 | Before | Macro-F1: 75.6081% | New_Model_Fit
+
+Original training shape: (1156174, 40)
+Selected features: ['flow_duration', 'header_length', 'protocol_type', 'duration', 'rate', 'srate', 'fin_flag_number', 'syn_flag_number', 'rst_flag_number', 'psh_flag_number', 'ack_flag_number', 'cwr_flag_number', 'ack_count', 'syn_count', 'fin_count', 'urg_count', 'rst_count', 'http', 'https', 'dns', 'ssh', 'tcp', 'udp', 'arp', 'icmp', 'ipv', 'llc', 'tot_sum', 'min', 'max', 'avg', 'std', 'tot_size', 'iat', 'number', 'magnitue', 'radius', 'covariance', 'variance', 'weight']
+Discrete features in subset: ['protocol_type', 'fin_flag_number', 'syn_flag_number', 'rst_flag_number', 'psh_flag_number', 'ack_flag_number', 'cwr_flag_number', 'http', 'https', 'dns', 'ssh', 'tcp', 'udp', 'arp', 'icmp', 'ipv', 'llc']
+
+Running Borderline-SMOTE...
+Eligible classes: 33
+Backdoor_Malware               | Synthetic:  22,595 | ROS:       0 | BorderlineSMOTE
+BenignTraffic                  | Synthetic:  44,800 | ROS:       0 | BorderlineSMOTE
+BrowserHijacking               | Synthetic:  22,480 | ROS:       0 | BorderlineSMOTE
+CommandInjection               | Synthetic:  22,499 | ROS:       0 | BorderlineSMOTE
+DDoS-ACK_Fragmentation         | Synthetic:  56,541 | ROS:       0 | BorderlineSMOTE
+DDoS-HTTP_Flood                | Synthetic:  21,524 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Flood                | Synthetic:  15,575 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Fragmentation        | Synthetic:  49,460 | ROS:       0 | BorderlineSMOTE
+DDoS-PSHACK_Flood              | Synthetic:  26,309 | ROS:       0 | BorderlineSMOTE
+DDoS-RSTFINFlood               | Synthetic:  48,483 | ROS:       0 | BorderlineSMOTE
+DDoS-SYN_Flood                 | Synthetic:  17,634 | ROS:       0 | BorderlineSMOTE
+DDoS-SlowLoris                 | Synthetic:  21,744 | ROS:       0 | BorderlineSMOTE
+DDoS-SynonymousIP_Flood        | Synthetic:   9,371 | ROS:       0 | BorderlineSMOTE
+DDoS-TCP_Flood                 | Synthetic:  29,884 | ROS:       0 | BorderlineSMOTE
+DDoS-UDP_Fragmentation         | Synthetic:  56,141 | ROS:       0 | BorderlineSMOTE
+DNS_Spoofing                   | Synthetic:  60,681 | ROS:       0 | BorderlineSMOTE
+DictionaryBruteForce           | Synthetic:  22,186 | ROS:       0 | BorderlineSMOTE
+DoS-HTTP_Flood                 | Synthetic:  65,184 | ROS:       0 | BorderlineSMOTE
+DoS-SYN_Flood                  | Synthetic:  23,932 | ROS:       0 | BorderlineSMOTE
+DoS-TCP_Flood                  | Synthetic:  16,466 | ROS:       0 | BorderlineSMOTE
+DoS-UDP_Flood                  | Synthetic:  13,707 | ROS:       0 | BorderlineSMOTE
+MITM-ArpSpoofing               | Synthetic:  55,277 | ROS:       0 | BorderlineSMOTE
+Mirai-greeth_flood             | Synthetic:  62,048 | ROS:       0 | BorderlineSMOTE
+Mirai-greip_flood              | Synthetic:  66,966 | ROS:       0 | BorderlineSMOTE
+Mirai-udpplain                 | Synthetic:  53,522 | ROS:       0 | BorderlineSMOTE
+Recon-HostDiscovery            | Synthetic:  62,554 | ROS:       0 | BorderlineSMOTE
+Recon-OSScan                   | Synthetic:  64,068 | ROS:       0 | BorderlineSMOTE
+Recon-PingSweep                | Synthetic:  22,616 | ROS:       0 | BorderlineSMOTE
+Recon-PortScan                 | Synthetic:  64,741 | ROS:       0 | BorderlineSMOTE
+SqlInjection                   | Synthetic:  22,504 | ROS:       0 | BorderlineSMOTE
+Uploading_Attack               | Synthetic:  22,690 | ROS:       0 | BorderlineSMOTE
+VulnerabilityScan              | Synthetic:  21,164 | ROS:       0 | BorderlineSMOTE
+XSS                            | Synthetic:  22,574 | ROS:       0 | BorderlineSMOTE
+
+Oversampling verification: Passed
+Total records after oversampling: 2364094
+Synthetic samples generated: 1207920
+ROS samples generated: 0
+
+Applying RandomUnderSampler...
+Discrete feature validity: Passed
+All 34 class targets: Passed
+Training provenance check: Passed
+Training classifier...
+Predicting test data...
+Seed 45 | DecisionTree | Top-40 | After | Macro-F1: 86.2545% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 45 | RandomForest | Top-40 | After | Macro-F1: 82.8957% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 45 | XGBoost | Top-40 | After | Macro-F1: 84.8278% | New_Model_Fit
+
+================================================================================
+ROBUSTNESS SPLIT SEED: 50
+================================================================================
+
+Computing MI importance...
+Fitting records: 1156174
+Number of features: 43
+MI neighbors: 3
+Random state: 42
+Workers: 2
+
+Computing RF importance...
+
+---------------------------------------------------------------------------
+EXPERIMENT: Robustness_Seed_50
+---------------------------------------------------------------------------
+Fitting records: 1156174
+Input features: 43
+Number of classes: 34
+Input memory (MB): 189.65
+
+Training Random Forest...
+Random Forest training completed.
+Training time: 280.84 seconds
+
+Raw importance scores: 43
+Importance sum: 1.0
+
+COMPLETE RANDOM FOREST FEATURE RANKING
+ RF_Rank         Feature   RF_Score  RF_Normalized
+       1             iat 0.20332692     1.00000000
+       2   header_length 0.06296041     0.30965113
+       3   flow_duration 0.04788737     0.23551908
+       4        tot_size 0.04652890     0.22883783
+       5        magnitue 0.04116234     0.20244413
+       6             avg 0.03915882     0.19259042
+       7       syn_count 0.03855706     0.18963083
+       8             max 0.03788577     0.18632931
+       9       rst_count 0.03413690     0.16789167
+      10         tot_sum 0.03330385     0.16379458
+      11             min 0.03063668     0.15067695
+      12            rate 0.03013501     0.14820962
+      13           srate 0.03007043     0.14789200
+      14       urg_count 0.02481720     0.12205561
+      15        duration 0.02433389     0.11967864
+      16      covariance 0.02360619     0.11609966
+      17             std 0.02352110     0.11568116
+      18          radius 0.02283441     0.11230391
+      19        variance 0.02173322     0.10688801
+      20       ack_count 0.02029936     0.09983603
+      21            icmp 0.01897658     0.09333035
+      22 fin_flag_number 0.01647095     0.08100718
+      23   protocol_type 0.01617832     0.07956799
+      24 syn_flag_number 0.01543861     0.07592998
+      25          weight 0.01441984     0.07091947
+      26          number 0.01319879     0.06491412
+      27 psh_flag_number 0.01214082     0.05971081
+      28 ack_flag_number 0.01084241     0.05332499
+      29             udp 0.01066549     0.05245485
+      30            http 0.00978793     0.04813883
+      31             tcp 0.00932215     0.04584805
+      32           https 0.00501942     0.02468641
+      33 rst_flag_number 0.00316915     0.01558645
+      34       fin_count 0.00276054     0.01357684
+      35             ssh 0.00209241     0.01029086
+      36             llc 0.00094634     0.00465425
+      37             ipv 0.00065989     0.00324543
+      38             arp 0.00059119     0.00290757
+      39             dns 0.00025386     0.00124850
+      40 cwr_flag_number 0.00016769     0.00082472
+      41 ece_flag_number 0.00000119     0.00000581
+      42           drate 0.00000059     0.00000286
+      43            dhcp 0.00000001     0.00000000
+
+Computing XGBoost importance...
+
+---------------------------------------------------------------------------
+EXPERIMENT: Robustness_Seed_50
+---------------------------------------------------------------------------
+Fitting records: 1156174
+Input features: 43
+Number of classes: 34
+Input memory (MB): 189.65
+
+Training XGBoost...
+XGBoost training completed.
+Training time: 2964.31 seconds
+Captured Python warnings: 0
+
+Importance scores: 43
+Importance sum: 0.9999999638239387
+Boosting rounds: 300
+Gain-based importance verification: Passed
+
+COMPLETE XGBOOST FEATURE RANKING
+ XGB_Rank         Feature  XGB_Score  XGB_Normalized
+        1 fin_flag_number 0.33334899      1.00000000
+        2 psh_flag_number 0.18860164      0.56577835
+        3 syn_flag_number 0.09474586      0.28422423
+        4            icmp 0.08293857      0.24880401
+        5             iat 0.05826689      0.17479245
+        6             udp 0.03222014      0.09665588
+        7 ack_flag_number 0.02588472      0.07765052
+        8 rst_flag_number 0.02390944      0.07172495
+        9             min 0.02076508      0.06229230
+       10       syn_count 0.01281643      0.03844748
+       11            rate 0.01181755      0.03545099
+       12           srate 0.01028485      0.03085311
+       13        magnitue 0.00958898      0.02876558
+       14       rst_count 0.00932392      0.02797045
+       15          weight 0.00921549      0.02764518
+       16       ack_count 0.00905126      0.02715250
+       17             tcp 0.00882207      0.02646497
+       18          number 0.00752007      0.02255915
+       19         tot_sum 0.00650298      0.01950802
+       20       fin_count 0.00608036      0.01824023
+       21       urg_count 0.00465774      0.01397256
+       22      covariance 0.00438337      0.01314948
+       23   header_length 0.00406853      0.01220502
+       24        tot_size 0.00341729      0.01025137
+       25        variance 0.00334311      0.01002887
+       26          radius 0.00299421      0.00898220
+       27             avg 0.00290718      0.00872113
+       28             max 0.00240886      0.00722625
+       29   flow_duration 0.00222397      0.00667159
+       30             ssh 0.00165540      0.00496595
+       31           https 0.00161189      0.00483544
+       32            http 0.00158924      0.00476749
+       33             std 0.00132180      0.00396522
+       34   protocol_type 0.00050252      0.00150750
+       35        duration 0.00047439      0.00142310
+       36             ipv 0.00026835      0.00080501
+       37             dns 0.00019955      0.00059863
+       38             llc 0.00015486      0.00046456
+       39             arp 0.00011242      0.00033726
+       40 cwr_flag_number 0.00000000      0.00000000
+       41            dhcp 0.00000000      0.00000000
+       42           drate 0.00000000      0.00000000
+       43 ece_flag_number 0.00000000      0.00000000
+Original training: 1156174
+Balanced target: 2273166
+Testing: 495504
+
+--------------------------------------------------------------------------------
+SEED 50 - TOP-30
+--------------------------------------------------------------------------------
+Training classifier...
+Predicting test data...
+Seed 50 | DecisionTree | Top-30 | Before | Macro-F1: 83.3608% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 50 | RandomForest | Top-30 | Before | Macro-F1: 82.9939% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 50 | XGBoost | Top-30 | Before | Macro-F1: 75.2729% | New_Model_Fit
+
+Original training shape: (1156174, 30)
+Selected features: ['flow_duration', 'header_length', 'protocol_type', 'duration', 'rate', 'srate', 'fin_flag_number', 'syn_flag_number', 'psh_flag_number', 'ack_flag_number', 'ack_count', 'syn_count', 'urg_count', 'rst_count', 'tcp', 'udp', 'icmp', 'tot_sum', 'min', 'max', 'avg', 'std', 'tot_size', 'iat', 'number', 'magnitue', 'radius', 'covariance', 'variance', 'weight']
+Discrete features in subset: ['protocol_type', 'fin_flag_number', 'syn_flag_number', 'psh_flag_number', 'ack_flag_number', 'tcp', 'udp', 'icmp']
+
+Running Borderline-SMOTE...
+Eligible classes: 33
+Backdoor_Malware               | Synthetic:  22,595 | ROS:       0 | BorderlineSMOTE
+BenignTraffic                  | Synthetic:  44,800 | ROS:       0 | BorderlineSMOTE
+BrowserHijacking               | Synthetic:  22,480 | ROS:       0 | BorderlineSMOTE
+CommandInjection               | Synthetic:  22,499 | ROS:       0 | BorderlineSMOTE
+DDoS-ACK_Fragmentation         | Synthetic:  56,541 | ROS:       0 | BorderlineSMOTE
+DDoS-HTTP_Flood                | Synthetic:  21,524 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Flood                | Synthetic:  15,575 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Fragmentation        | Synthetic:  49,460 | ROS:       0 | BorderlineSMOTE
+DDoS-PSHACK_Flood              | Synthetic:  26,309 | ROS:       0 | BorderlineSMOTE
+DDoS-RSTFINFlood               | Synthetic:  48,483 | ROS:       0 | BorderlineSMOTE
+DDoS-SYN_Flood                 | Synthetic:  17,634 | ROS:       0 | BorderlineSMOTE
+DDoS-SlowLoris                 | Synthetic:  21,744 | ROS:       0 | BorderlineSMOTE
+DDoS-SynonymousIP_Flood        | Synthetic:   9,371 | ROS:       0 | BorderlineSMOTE
+DDoS-TCP_Flood                 | Synthetic:  29,884 | ROS:       0 | BorderlineSMOTE
+DDoS-UDP_Fragmentation         | Synthetic:  56,141 | ROS:       0 | BorderlineSMOTE
+DNS_Spoofing                   | Synthetic:  60,681 | ROS:       0 | BorderlineSMOTE
+DictionaryBruteForce           | Synthetic:  22,186 | ROS:       0 | BorderlineSMOTE
+DoS-HTTP_Flood                 | Synthetic:  65,184 | ROS:       0 | BorderlineSMOTE
+DoS-SYN_Flood                  | Synthetic:  23,932 | ROS:       0 | BorderlineSMOTE
+DoS-TCP_Flood                  | Synthetic:  16,466 | ROS:       0 | BorderlineSMOTE
+DoS-UDP_Flood                  | Synthetic:  13,707 | ROS:       0 | BorderlineSMOTE
+MITM-ArpSpoofing               | Synthetic:  55,277 | ROS:       0 | BorderlineSMOTE
+Mirai-greeth_flood             | Synthetic:  62,048 | ROS:       0 | BorderlineSMOTE
+Mirai-greip_flood              | Synthetic:  66,966 | ROS:       0 | BorderlineSMOTE
+Mirai-udpplain                 | Synthetic:  53,522 | ROS:       0 | BorderlineSMOTE
+Recon-HostDiscovery            | Synthetic:  62,554 | ROS:       0 | BorderlineSMOTE
+Recon-OSScan                   | Synthetic:  64,068 | ROS:       0 | BorderlineSMOTE
+Recon-PingSweep                | Synthetic:  22,616 | ROS:       0 | BorderlineSMOTE
+Recon-PortScan                 | Synthetic:  64,741 | ROS:       0 | BorderlineSMOTE
+SqlInjection                   | Synthetic:  22,504 | ROS:       0 | BorderlineSMOTE
+Uploading_Attack               | Synthetic:  22,690 | ROS:       0 | BorderlineSMOTE
+VulnerabilityScan              | Synthetic:  21,164 | ROS:       0 | BorderlineSMOTE
+XSS                            | Synthetic:  22,574 | ROS:       0 | BorderlineSMOTE
+
+Oversampling verification: Passed
+Total records after oversampling: 2364094
+Synthetic samples generated: 1207920
+ROS samples generated: 0
+
+Applying RandomUnderSampler...
+Discrete feature validity: Passed
+All 34 class targets: Passed
+Training provenance check: Passed
+Training classifier...
+Predicting test data...
+Seed 50 | DecisionTree | Top-30 | After | Macro-F1: 85.9867% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 50 | RandomForest | Top-30 | After | Macro-F1: 83.9075% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 50 | XGBoost | Top-30 | After | Macro-F1: 84.4385% | New_Model_Fit
+
+--------------------------------------------------------------------------------
+SEED 50 - TOP-40
+--------------------------------------------------------------------------------
+Training classifier...
+Predicting test data...
+Seed 50 | DecisionTree | Top-40 | Before | Macro-F1: 83.5395% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 50 | RandomForest | Top-40 | Before | Macro-F1: 82.9043% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 50 | XGBoost | Top-40 | Before | Macro-F1: 75.6534% | New_Model_Fit
+
+Original training shape: (1156174, 40)
+Selected features: ['flow_duration', 'header_length', 'protocol_type', 'duration', 'rate', 'srate', 'fin_flag_number', 'syn_flag_number', 'rst_flag_number', 'psh_flag_number', 'ack_flag_number', 'cwr_flag_number', 'ack_count', 'syn_count', 'fin_count', 'urg_count', 'rst_count', 'http', 'https', 'dns', 'ssh', 'tcp', 'udp', 'arp', 'icmp', 'ipv', 'llc', 'tot_sum', 'min', 'max', 'avg', 'std', 'tot_size', 'iat', 'number', 'magnitue', 'radius', 'covariance', 'variance', 'weight']
+Discrete features in subset: ['protocol_type', 'fin_flag_number', 'syn_flag_number', 'rst_flag_number', 'psh_flag_number', 'ack_flag_number', 'cwr_flag_number', 'http', 'https', 'dns', 'ssh', 'tcp', 'udp', 'arp', 'icmp', 'ipv', 'llc']
+
+Running Borderline-SMOTE...
+Eligible classes: 33
+Backdoor_Malware               | Synthetic:  22,595 | ROS:       0 | BorderlineSMOTE
+BenignTraffic                  | Synthetic:  44,800 | ROS:       0 | BorderlineSMOTE
+BrowserHijacking               | Synthetic:  22,480 | ROS:       0 | BorderlineSMOTE
+CommandInjection               | Synthetic:  22,499 | ROS:       0 | BorderlineSMOTE
+DDoS-ACK_Fragmentation         | Synthetic:  56,541 | ROS:       0 | BorderlineSMOTE
+DDoS-HTTP_Flood                | Synthetic:  21,524 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Flood                | Synthetic:  15,575 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Fragmentation        | Synthetic:  49,460 | ROS:       0 | BorderlineSMOTE
+DDoS-PSHACK_Flood              | Synthetic:  26,309 | ROS:       0 | BorderlineSMOTE
+DDoS-RSTFINFlood               | Synthetic:  48,483 | ROS:       0 | BorderlineSMOTE
+DDoS-SYN_Flood                 | Synthetic:  17,634 | ROS:       0 | BorderlineSMOTE
+DDoS-SlowLoris                 | Synthetic:  21,744 | ROS:       0 | BorderlineSMOTE
+DDoS-SynonymousIP_Flood        | Synthetic:   9,371 | ROS:       0 | BorderlineSMOTE
+DDoS-TCP_Flood                 | Synthetic:  29,884 | ROS:       0 | BorderlineSMOTE
+DDoS-UDP_Fragmentation         | Synthetic:  56,141 | ROS:       0 | BorderlineSMOTE
+DNS_Spoofing                   | Synthetic:  60,681 | ROS:       0 | BorderlineSMOTE
+DictionaryBruteForce           | Synthetic:  22,186 | ROS:       0 | BorderlineSMOTE
+DoS-HTTP_Flood                 | Synthetic:  65,184 | ROS:       0 | BorderlineSMOTE
+DoS-SYN_Flood                  | Synthetic:  23,932 | ROS:       0 | BorderlineSMOTE
+DoS-TCP_Flood                  | Synthetic:  16,466 | ROS:       0 | BorderlineSMOTE
+DoS-UDP_Flood                  | Synthetic:  13,707 | ROS:       0 | BorderlineSMOTE
+MITM-ArpSpoofing               | Synthetic:  55,277 | ROS:       0 | BorderlineSMOTE
+Mirai-greeth_flood             | Synthetic:  62,048 | ROS:       0 | BorderlineSMOTE
+Mirai-greip_flood              | Synthetic:  66,966 | ROS:       0 | BorderlineSMOTE
+Mirai-udpplain                 | Synthetic:  53,522 | ROS:       0 | BorderlineSMOTE
+Recon-HostDiscovery            | Synthetic:  62,554 | ROS:       0 | BorderlineSMOTE
+Recon-OSScan                   | Synthetic:  64,068 | ROS:       0 | BorderlineSMOTE
+Recon-PingSweep                | Synthetic:  22,616 | ROS:       0 | BorderlineSMOTE
+Recon-PortScan                 | Synthetic:  64,741 | ROS:       0 | BorderlineSMOTE
+SqlInjection                   | Synthetic:  22,504 | ROS:       0 | BorderlineSMOTE
+Uploading_Attack               | Synthetic:  22,690 | ROS:       0 | BorderlineSMOTE
+VulnerabilityScan              | Synthetic:  21,164 | ROS:       0 | BorderlineSMOTE
+XSS                            | Synthetic:  22,574 | ROS:       0 | BorderlineSMOTE
+
+Oversampling verification: Passed
+Total records after oversampling: 2364094
+Synthetic samples generated: 1207920
+ROS samples generated: 0
+
+Applying RandomUnderSampler...
+Discrete feature validity: Passed
+All 34 class targets: Passed
+Training provenance check: Passed
+Training classifier...
+Predicting test data...
+Seed 50 | DecisionTree | Top-40 | After | Macro-F1: 86.1159% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 50 | RandomForest | Top-40 | After | Macro-F1: 83.0713% | New_Model_Fit
+Training classifier...
+Predicting test data...
+Seed 50 | XGBoost | Top-40 | After | Macro-F1: 84.9244% | New_Model_Fit
+
+================================================================================
+SEED-LEVEL MACRO-F1 RESULTS
+================================================================================
+  Classifier  Top_K  Seed  Macro_F1_Before  Macro_F1_After  Delta_Macro_F1_pp
+DecisionTree     30    35          83.9500         85.3030             1.3530
+DecisionTree     30    42          84.2976         86.1595             1.8619
+DecisionTree     30    45          84.5531         86.4328             1.8798
+DecisionTree     30    50          83.3608         85.9867             2.6259
+DecisionTree     40    35          84.5781         85.2223             0.6442
+DecisionTree     40    42          84.6628         86.6375             1.9747
+DecisionTree     40    45          84.7045         86.2545             1.5500
+DecisionTree     40    50          83.5395         86.1159             2.5764
+RandomForest     30    35          81.9834         82.2136             0.2302
+RandomForest     30    42          83.6795         82.8249            -0.8547
+RandomForest     30    45          83.9408         83.2932            -0.6476
+RandomForest     30    50          82.9939         83.9075             0.9136
+RandomForest     40    35          82.1069         82.1440             0.0372
+RandomForest     40    42          83.0690         83.0087            -0.0603
+RandomForest     40    45          82.7889         82.8957             0.1069
+RandomForest     40    50          82.9043         83.0713             0.1670
+     XGBoost     30    35          75.1773         83.5193             8.3420
+     XGBoost     30    42          74.6762         84.6725             9.9963
+     XGBoost     30    45          74.9964         83.7676             8.7713
+     XGBoost     30    50          75.2729         84.4385             9.1655
+     XGBoost     40    35          75.5666         83.8368             8.2702
+     XGBoost     40    42          75.5313         84.8471             9.3157
+     XGBoost     40    45          75.6081         84.8278             9.2197
+     XGBoost     40    50          75.6534         84.9244             9.2709
+
+ROBUSTNESS SUMMARY
+  Classifier  Top_K  Number_of_Seeds  Before_Mean  Before_SD  After_Mean  After_SD  Mean_Improvement_pp  Improvement_SD  Minimum_Improvement_pp  Maximum_Improvement_pp  Improved_Seeds
+DecisionTree     30                4      84.0404     0.5161     85.9705    0.4814               1.9302          0.5242                  1.3530                  2.6259               4
+DecisionTree     40                4      84.3712     0.5570     86.0575    0.5990               1.6863          0.8124                  0.6442                  2.5764               4
+RandomForest     30                4      83.1494     0.8739     83.0598    0.7174              -0.0896          0.8176                 -0.8547                  0.9136               2
+RandomForest     40                4      82.7173     0.4229     82.7799    0.4301               0.0627          0.0977                 -0.0603                  0.1670               3
+     XGBoost     30                4      75.0307     0.2627     84.0995    0.5447               9.0688          0.7039                  8.3420                  9.9963               4
+     XGBoost     40                4      75.5899     0.0527     84.6090    0.5165               9.0191          0.5008                  8.2702                  9.3157               4
+
+TEST PARTITION DEPENDENCE
+ Seed_A  Seed_B  Shared_Test_Records  Test_Overlap_Percent  Jaccard_Similarity
+     42      35               148442             29.957780            0.176178
+     42      45               148256             29.920243            0.175919
+     42      50               148419             29.953139            0.176146
+     35      45               148499             29.969284            0.176258
+     35      50               149156             30.101876            0.177176
+     45      50               148902             30.050615            0.176821
+
+================================================================================
+CELL 21 COMPLETED SUCCESSFULLY
+================================================================================
+Completed_Configurations: 48
+Paired_Comparisons: 24
+New_Model_Fits: 36
+Reused_Main_Results: 12
+Recovered_Checkpoints: 0
+Classwise_Rows: 1632
+Elapsed_Seconds: 80386.74613380001
+Independent_Datasets: False
+Statistical_Test_Performed: False
+
+Elapsed minutes: 1339.78
+Results permanently saved to Google Drive:
+HFEB_Recovery\Robustness_Analysis

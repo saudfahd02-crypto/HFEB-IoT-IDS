@@ -1,0 +1,883 @@
+Saved output from the supplied notebook; not a new execution.
+
+================================================================================
+HFEB - SIX-CLASSIFIER EVALUATION AFTER AMAHB
+70% TRAINING / 30% TESTING
+================================================================================
+
+[1] EXPERIMENTAL CONFIGURATION
+Classifiers: ['DecisionTree', 'RandomForest', 'ExtraTrees', 'XGBoost', 'LightGBM', 'AdaBoost']
+Classifier random state: 42
+Feature subsets: [10, 20, 30, 40]
+Balancing method: AMAHB
+Balanced training records: 2273166
+Testing records: 495504
+Resume completed experiments: True
+One-hot encoding: False
+
+[2] BASELINE CONFIGURATION VERIFICATION
+All six classifier configurations: Identical
+Software versions: Identical
+Before-balancing experiments: 24
+Class labels: Identical
+
+[3] TEST PARTITION VERIFICATION
+Testing records: 495504
+Testing classes: 34
+Test indices match Cell 13: Passed
+Test labels match Cell 13: Passed
+Test indices match Cell 15: Passed
+Test labels match Cell 15: Passed
+Train-test index overlap: 0
+
+[4] FEATURE SUBSET VERIFICATION
+Top-10: Identical features and input order
+['header_length', 'fin_flag_number', 'psh_flag_number', 'tot_sum', 'min', 'max', 'avg', 'tot_size', 'iat', 'magnitue']
+Top-20: Identical features and input order
+['flow_duration', 'header_length', 'protocol_type', 'rate', 'srate', 'fin_flag_number', 'syn_flag_number', 'psh_flag_number', 'syn_count', 'udp', 'icmp', 'tot_sum', 'min', 'max', 'avg', 'std', 'tot_size', 'iat', 'magnitue', 'covariance']
+Top-30: Identical features and input order
+['flow_duration', 'header_length', 'protocol_type', 'duration', 'rate', 'srate', 'fin_flag_number', 'syn_flag_number', 'psh_flag_number', 'ack_flag_number', 'ack_count', 'syn_count', 'urg_count', 'rst_count', 'tcp', 'udp', 'icmp', 'tot_sum', 'min', 'max', 'avg', 'std', 'tot_size', 'iat', 'number', 'magnitue', 'radius', 'covariance', 'variance', 'weight']
+Top-40: Identical features and input order
+['flow_duration', 'header_length', 'protocol_type', 'duration', 'rate', 'srate', 'fin_flag_number', 'syn_flag_number', 'rst_flag_number', 'psh_flag_number', 'ack_flag_number', 'cwr_flag_number', 'ack_count', 'syn_count', 'fin_count', 'urg_count', 'rst_count', 'http', 'https', 'dns', 'ssh', 'tcp', 'udp', 'arp', 'icmp', 'ipv', 'llc', 'tot_sum', 'min', 'max', 'avg', 'std', 'tot_size', 'iat', 'number', 'magnitue', 'radius', 'covariance', 'variance', 'weight']
+
+[5] BALANCED TRAINING DATA VERIFICATION
+Top-10: (2273166, 10) | All 34 class counts verified | Training provenance verified
+Top-20: (2273166, 20) | All 34 class counts verified | Training provenance verified
+Top-30: (2273166, 30) | All 34 class counts verified | Training provenance verified
+Top-40: (2273166, 40) | All 34 class counts verified | Training provenance verified
+
+[6] AMAHB RESAMPLING WARNING AUDIT
+No resampling warnings recorded.
+
+[7] GENERATING DATA FINGERPRINTS
+Top-10: SHA-256 fingerprints generated
+Top-20: SHA-256 fingerprints generated
+Top-30: SHA-256 fingerprints generated
+Top-40: SHA-256 fingerprints generated
+Experiment identity verification: Passed
+
+[8] RUNNING AFTER-BALANCING EXPERIMENTS
+Total experiments: 24
+
+================================================================================
+LOADING AMAHB-BALANCED TOP-10 TRAINING DATA
+================================================================================
+Balanced training shape: (2273166, 10)
+Testing records: 495504
+Training classes: 34
+
+--------------------------------------------------------------------------------
+[1/24] DecisionTree Top-10
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.2654%
+Balanced_Accuracy: 83.4402%
+Macro_Precision: 85.1869%
+Macro_Recall: 83.4402%
+Macro_F1: 84.0955%
+Weighted_Precision: 98.3549%
+Weighted_Recall: 98.2654%
+Weighted_F1: 98.2970%
+Predicted classes: 34
+Training time: 93.42 seconds
+Prediction time: 0.1436 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[2/24] RandomForest Top-10
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.4830%
+Balanced_Accuracy: 83.0468%
+Macro_Precision: 91.7721%
+Macro_Recall: 83.0468%
+Macro_F1: 85.9228%
+Weighted_Precision: 98.5105%
+Weighted_Recall: 98.4830%
+Weighted_F1: 98.4836%
+Predicted classes: 34
+Training time: 769.49 seconds
+Prediction time: 17.8911 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[3/24] ExtraTrees Top-10
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.1819%
+Balanced_Accuracy: 80.5783%
+Macro_Precision: 89.8537%
+Macro_Recall: 80.5783%
+Macro_F1: 83.6033%
+Weighted_Precision: 98.1809%
+Weighted_Recall: 98.1819%
+Weighted_F1: 98.1673%
+Predicted classes: 34
+Training time: 384.61 seconds
+Prediction time: 121.7948 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[4/24] XGBoost Top-10
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 97.6925%
+Balanced_Accuracy: 76.8958%
+Macro_Precision: 78.5966%
+Macro_Recall: 76.8958%
+Macro_F1: 76.8639%
+Weighted_Precision: 97.9426%
+Weighted_Recall: 97.6925%
+Weighted_F1: 97.7839%
+Predicted classes: 34
+Training time: 3712.71 seconds
+Prediction time: 98.6304 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[5/24] LightGBM Top-10
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 33.2962%
+Balanced_Accuracy: 14.4540%
+Macro_Precision: 14.4288%
+Macro_Recall: 14.4540%
+Macro_F1: 11.4396%
+Weighted_Precision: 37.5318%
+Weighted_Recall: 33.2962%
+Weighted_F1: 33.4637%
+Predicted classes: 30
+Training time: 1448.41 seconds
+Prediction time: 363.0375 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[6/24] AdaBoost Top-10
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 82.7802%
+Balanced_Accuracy: 50.2764%
+Macro_Precision: 62.8669%
+Macro_Recall: 50.2764%
+Macro_F1: 49.0351%
+Weighted_Precision: 84.6456%
+Weighted_Recall: 82.7802%
+Weighted_F1: 81.2414%
+Predicted classes: 33
+Training time: 3054.29 seconds
+Prediction time: 97.8523 seconds
+Warnings: 0
+
+================================================================================
+LOADING AMAHB-BALANCED TOP-20 TRAINING DATA
+================================================================================
+Balanced training shape: (2273166, 20)
+Testing records: 495504
+Training classes: 34
+
+--------------------------------------------------------------------------------
+[7/24] DecisionTree Top-20
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.6733%
+Balanced_Accuracy: 84.7354%
+Macro_Precision: 87.2496%
+Macro_Recall: 84.7354%
+Macro_F1: 85.7767%
+Weighted_Precision: 98.7113%
+Weighted_Recall: 98.6733%
+Weighted_F1: 98.6876%
+Predicted classes: 34
+Training time: 181.39 seconds
+Prediction time: 0.1634 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[8/24] RandomForest Top-20
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.8238%
+Balanced_Accuracy: 80.8062%
+Macro_Precision: 92.1156%
+Macro_Recall: 80.8062%
+Macro_F1: 83.6405%
+Weighted_Precision: 98.8066%
+Weighted_Recall: 98.8238%
+Weighted_F1: 98.7911%
+Predicted classes: 34
+Training time: 969.05 seconds
+Prediction time: 58.8075 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[9/24] ExtraTrees Top-20
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.5572%
+Balanced_Accuracy: 77.4359%
+Macro_Precision: 88.1276%
+Macro_Recall: 77.4359%
+Macro_F1: 80.0513%
+Weighted_Precision: 98.5308%
+Weighted_Recall: 98.5572%
+Weighted_F1: 98.5069%
+Predicted classes: 34
+Training time: 523.43 seconds
+Prediction time: 81.3023 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[10/24] XGBoost Top-20
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.8083%
+Balanced_Accuracy: 81.4248%
+Macro_Precision: 87.0851%
+Macro_Recall: 81.4248%
+Macro_F1: 83.3127%
+Weighted_Precision: 98.8350%
+Weighted_Recall: 98.8083%
+Weighted_F1: 98.8129%
+Predicted classes: 34
+Training time: 4944.61 seconds
+Prediction time: 100.6505 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[11/24] LightGBM Top-20
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 52.6018%
+Balanced_Accuracy: 36.3326%
+Macro_Precision: 40.5092%
+Macro_Recall: 36.3326%
+Macro_F1: 33.5695%
+Weighted_Precision: 74.1446%
+Weighted_Recall: 52.6018%
+Weighted_F1: 55.6171%
+Predicted classes: 34
+Training time: 2054.49 seconds
+Prediction time: 573.6006 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[12/24] AdaBoost Top-20
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 93.9234%
+Balanced_Accuracy: 66.7414%
+Macro_Precision: 75.0750%
+Macro_Recall: 66.7414%
+Macro_F1: 67.6876%
+Weighted_Precision: 95.2326%
+Weighted_Recall: 93.9234%
+Weighted_F1: 94.0908%
+Predicted classes: 33
+Training time: 7191.76 seconds
+Prediction time: 95.2254 seconds
+Warnings: 0
+
+================================================================================
+LOADING AMAHB-BALANCED TOP-30 TRAINING DATA
+================================================================================
+Balanced training shape: (2273166, 30)
+Testing records: 495504
+Training classes: 34
+
+--------------------------------------------------------------------------------
+[13/24] DecisionTree Top-30
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.7923%
+Balanced_Accuracy: 85.2713%
+Macro_Precision: 87.3302%
+Macro_Recall: 85.2713%
+Macro_F1: 86.1595%
+Weighted_Precision: 98.8248%
+Weighted_Recall: 98.7923%
+Weighted_F1: 98.8048%
+Predicted classes: 34
+Training time: 251.33 seconds
+Prediction time: 0.2625 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[14/24] RandomForest Top-30
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.9110%
+Balanced_Accuracy: 79.9452%
+Macro_Precision: 92.5092%
+Macro_Recall: 79.9452%
+Macro_F1: 82.8249%
+Weighted_Precision: 98.8944%
+Weighted_Recall: 98.9110%
+Weighted_F1: 98.8730%
+Predicted classes: 34
+Training time: 1094.94 seconds
+Prediction time: 21.8048 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[15/24] ExtraTrees Top-30
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.5623%
+Balanced_Accuracy: 76.5540%
+Macro_Precision: 87.3945%
+Macro_Recall: 76.5540%
+Macro_F1: 78.6375%
+Weighted_Precision: 98.5279%
+Weighted_Recall: 98.5623%
+Weighted_F1: 98.5008%
+Predicted classes: 34
+Training time: 668.59 seconds
+Prediction time: 91.4822 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[16/24] XGBoost Top-30
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.8949%
+Balanced_Accuracy: 82.5602%
+Macro_Precision: 88.8383%
+Macro_Recall: 82.5602%
+Macro_F1: 84.6725%
+Weighted_Precision: 98.9219%
+Weighted_Recall: 98.8949%
+Weighted_F1: 98.8982%
+Predicted classes: 34
+Training time: 5074.82 seconds
+Prediction time: 143.9543 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[17/24] LightGBM Top-30
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 74.0545%
+Balanced_Accuracy: 45.0720%
+Macro_Precision: 45.8854%
+Macro_Recall: 45.0720%
+Macro_F1: 41.8828%
+Weighted_Precision: 79.2421%
+Weighted_Recall: 74.0545%
+Weighted_F1: 75.5615%
+Predicted classes: 34
+Training time: 1992.03 seconds
+Prediction time: 517.2319 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[18/24] AdaBoost Top-30
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 94.6105%
+Balanced_Accuracy: 66.1297%
+Macro_Precision: 73.6796%
+Macro_Recall: 66.1297%
+Macro_F1: 66.3127%
+Weighted_Precision: 95.8269%
+Weighted_Recall: 94.6105%
+Weighted_F1: 94.8798%
+Predicted classes: 32
+Training time: 9163.11 seconds
+Prediction time: 127.8845 seconds
+Warnings: 0
+
+================================================================================
+LOADING AMAHB-BALANCED TOP-40 TRAINING DATA
+================================================================================
+Balanced training shape: (2273166, 40)
+Testing records: 495504
+Training classes: 34
+
+--------------------------------------------------------------------------------
+[19/24] DecisionTree Top-40
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.8059%
+Balanced_Accuracy: 85.3647%
+Macro_Precision: 88.4712%
+Macro_Recall: 85.3647%
+Macro_F1: 86.6375%
+Weighted_Precision: 98.8382%
+Weighted_Recall: 98.8059%
+Weighted_F1: 98.8178%
+Predicted classes: 34
+Training time: 234.23 seconds
+Prediction time: 0.1902 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[20/24] RandomForest Top-40
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.9122%
+Balanced_Accuracy: 80.0893%
+Macro_Precision: 92.2197%
+Macro_Recall: 80.0893%
+Macro_F1: 83.0087%
+Weighted_Precision: 98.8945%
+Weighted_Recall: 98.9122%
+Weighted_F1: 98.8739%
+Predicted classes: 34
+Training time: 1159.83 seconds
+Prediction time: 16.2837 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[21/24] ExtraTrees Top-40
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.5601%
+Balanced_Accuracy: 76.7431%
+Macro_Precision: 85.8442%
+Macro_Recall: 76.7431%
+Macro_F1: 78.9401%
+Weighted_Precision: 98.5128%
+Weighted_Recall: 98.5601%
+Weighted_F1: 98.4981%
+Predicted classes: 34
+Training time: 907.08 seconds
+Prediction time: 115.7127 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[22/24] XGBoost Top-40
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 98.9159%
+Balanced_Accuracy: 82.7169%
+Macro_Precision: 88.9918%
+Macro_Recall: 82.7169%
+Macro_F1: 84.8471%
+Weighted_Precision: 98.9456%
+Weighted_Recall: 98.9159%
+Weighted_F1: 98.9200%
+Predicted classes: 34
+Training time: 6168.35 seconds
+Prediction time: 129.2167 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[23/24] LightGBM Top-40
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 52.2125%
+Balanced_Accuracy: 34.5375%
+Macro_Precision: 57.8723%
+Macro_Recall: 34.5375%
+Macro_F1: 36.1078%
+Weighted_Precision: 89.2286%
+Weighted_Recall: 52.2125%
+Weighted_F1: 62.1404%
+Predicted classes: 31
+Training time: 2171.74 seconds
+Prediction time: 495.261 seconds
+Warnings: 0
+
+--------------------------------------------------------------------------------
+[24/24] AdaBoost Top-40
+Stage: After AMAHB balancing
+Training records: 2273166
+Testing records: 495504
+Training classifier...
+Predicting test data...
+
+AFTER-BALANCING RESULTS
+Accuracy: 94.7381%
+Balanced_Accuracy: 70.3206%
+Macro_Precision: 79.9488%
+Macro_Recall: 70.3206%
+Macro_F1: 70.7954%
+Weighted_Precision: 96.2219%
+Weighted_Recall: 94.7381%
+Weighted_F1: 94.9404%
+Predicted classes: 32
+Training time: 8982.27 seconds
+Prediction time: 118.4761 seconds
+Warnings: 0
+
+[9] MATCHED EXPERIMENT VERIFICATION
+Matched classifier/subset pairs: 24
+Identical selected features: Passed
+Identical test size: Passed
+Identical per-class test support: Passed
+Identical classifier configurations: Passed
+
+================================================================================
+[10] COMPLETE AFTER-BALANCING RESULTS (%)
+================================================================================
+  Classifier  Top_K  Accuracy  Balanced_Accuracy  Macro_Precision  Macro_Recall  Macro_F1  Weighted_Precision  Weighted_Recall  Weighted_F1  Predicted_Classes
+DecisionTree     10   98.2654            83.4402          85.1869       83.4402   84.0955             98.3549          98.2654      98.2970                 34
+RandomForest     10   98.4830            83.0468          91.7721       83.0468   85.9228             98.5105          98.4830      98.4836                 34
+  ExtraTrees     10   98.1819            80.5783          89.8537       80.5783   83.6033             98.1809          98.1819      98.1673                 34
+     XGBoost     10   97.6925            76.8958          78.5966       76.8958   76.8639             97.9426          97.6925      97.7839                 34
+    LightGBM     10   33.2962            14.4540          14.4288       14.4540   11.4396             37.5318          33.2962      33.4637                 30
+    AdaBoost     10   82.7802            50.2764          62.8669       50.2764   49.0351             84.6456          82.7802      81.2414                 33
+DecisionTree     20   98.6733            84.7354          87.2496       84.7354   85.7767             98.7113          98.6733      98.6876                 34
+RandomForest     20   98.8238            80.8062          92.1156       80.8062   83.6405             98.8066          98.8238      98.7911                 34
+  ExtraTrees     20   98.5572            77.4359          88.1276       77.4359   80.0513             98.5308          98.5572      98.5069                 34
+     XGBoost     20   98.8083            81.4248          87.0851       81.4248   83.3127             98.8350          98.8083      98.8129                 34
+    LightGBM     20   52.6018            36.3326          40.5092       36.3326   33.5695             74.1446          52.6018      55.6171                 34
+    AdaBoost     20   93.9234            66.7414          75.0750       66.7414   67.6876             95.2326          93.9234      94.0908                 33
+DecisionTree     30   98.7923            85.2713          87.3302       85.2713   86.1595             98.8248          98.7923      98.8048                 34
+RandomForest     30   98.9110            79.9452          92.5092       79.9452   82.8249             98.8944          98.9110      98.8730                 34
+  ExtraTrees     30   98.5623            76.5540          87.3945       76.5540   78.6375             98.5279          98.5623      98.5008                 34
+     XGBoost     30   98.8949            82.5602          88.8383       82.5602   84.6725             98.9219          98.8949      98.8982                 34
+    LightGBM     30   74.0545            45.0720          45.8854       45.0720   41.8828             79.2421          74.0545      75.5615                 34
+    AdaBoost     30   94.6105            66.1297          73.6796       66.1297   66.3127             95.8269          94.6105      94.8798                 32
+DecisionTree     40   98.8059            85.3647          88.4712       85.3647   86.6375             98.8382          98.8059      98.8178                 34
+RandomForest     40   98.9122            80.0893          92.2197       80.0893   83.0087             98.8945          98.9122      98.8739                 34
+  ExtraTrees     40   98.5601            76.7431          85.8442       76.7431   78.9401             98.5128          98.5601      98.4981                 34
+     XGBoost     40   98.9159            82.7169          88.9918       82.7169   84.8471             98.9456          98.9159      98.9200                 34
+    LightGBM     40   52.2125            34.5375          57.8723       34.5375   36.1078             89.2286          52.2125      62.1404                 31
+    AdaBoost     40   94.7381            70.3206          79.9488       70.3206   70.7954             96.2219          94.7381      94.9404                 32
+
+--------------------------------------------------------------------------------
+AFTER BALANCING - Accuracy
+Top_K             10      20      30      40
+Classifier                                  
+DecisionTree 98.2654 98.6733 98.7923 98.8059
+RandomForest 98.4830 98.8238 98.9110 98.9122
+ExtraTrees   98.1819 98.5572 98.5623 98.5601
+XGBoost      97.6925 98.8083 98.8949 98.9159
+LightGBM     33.2962 52.6018 74.0545 52.2125
+AdaBoost     82.7802 93.9234 94.6105 94.7381
+
+--------------------------------------------------------------------------------
+AFTER BALANCING - Balanced_Accuracy
+Top_K             10      20      30      40
+Classifier                                  
+DecisionTree 83.4402 84.7354 85.2713 85.3647
+RandomForest 83.0468 80.8062 79.9452 80.0893
+ExtraTrees   80.5783 77.4359 76.5540 76.7431
+XGBoost      76.8958 81.4248 82.5602 82.7169
+LightGBM     14.4540 36.3326 45.0720 34.5375
+AdaBoost     50.2764 66.7414 66.1297 70.3206
+
+--------------------------------------------------------------------------------
+AFTER BALANCING - Macro_Precision
+Top_K             10      20      30      40
+Classifier                                  
+DecisionTree 85.1869 87.2496 87.3302 88.4712
+RandomForest 91.7721 92.1156 92.5092 92.2197
+ExtraTrees   89.8537 88.1276 87.3945 85.8442
+XGBoost      78.5966 87.0851 88.8383 88.9918
+LightGBM     14.4288 40.5092 45.8854 57.8723
+AdaBoost     62.8669 75.0750 73.6796 79.9488
+
+--------------------------------------------------------------------------------
+AFTER BALANCING - Macro_Recall
+Top_K             10      20      30      40
+Classifier                                  
+DecisionTree 83.4402 84.7354 85.2713 85.3647
+RandomForest 83.0468 80.8062 79.9452 80.0893
+ExtraTrees   80.5783 77.4359 76.5540 76.7431
+XGBoost      76.8958 81.4248 82.5602 82.7169
+LightGBM     14.4540 36.3326 45.0720 34.5375
+AdaBoost     50.2764 66.7414 66.1297 70.3206
+
+--------------------------------------------------------------------------------
+AFTER BALANCING - Macro_F1
+Top_K             10      20      30      40
+Classifier                                  
+DecisionTree 84.0955 85.7767 86.1595 86.6375
+RandomForest 85.9228 83.6405 82.8249 83.0087
+ExtraTrees   83.6033 80.0513 78.6375 78.9401
+XGBoost      76.8639 83.3127 84.6725 84.8471
+LightGBM     11.4396 33.5695 41.8828 36.1078
+AdaBoost     49.0351 67.6876 66.3127 70.7954
+
+--------------------------------------------------------------------------------
+AFTER BALANCING - Weighted_Precision
+Top_K             10      20      30      40
+Classifier                                  
+DecisionTree 98.3549 98.7113 98.8248 98.8382
+RandomForest 98.5105 98.8066 98.8944 98.8945
+ExtraTrees   98.1809 98.5308 98.5279 98.5128
+XGBoost      97.9426 98.8350 98.9219 98.9456
+LightGBM     37.5318 74.1446 79.2421 89.2286
+AdaBoost     84.6456 95.2326 95.8269 96.2219
+
+--------------------------------------------------------------------------------
+AFTER BALANCING - Weighted_Recall
+Top_K             10      20      30      40
+Classifier                                  
+DecisionTree 98.2654 98.6733 98.7923 98.8059
+RandomForest 98.4830 98.8238 98.9110 98.9122
+ExtraTrees   98.1819 98.5572 98.5623 98.5601
+XGBoost      97.6925 98.8083 98.8949 98.9159
+LightGBM     33.2962 52.6018 74.0545 52.2125
+AdaBoost     82.7802 93.9234 94.6105 94.7381
+
+--------------------------------------------------------------------------------
+AFTER BALANCING - Weighted_F1
+Top_K             10      20      30      40
+Classifier                                  
+DecisionTree 98.2970 98.6876 98.8048 98.8178
+RandomForest 98.4836 98.7911 98.8730 98.8739
+ExtraTrees   98.1673 98.5069 98.5008 98.4981
+XGBoost      97.7839 98.8129 98.8982 98.9200
+LightGBM     33.4637 55.6171 75.5615 62.1404
+AdaBoost     81.2414 94.0908 94.8798 94.9404
+
+--------------------------------------------------------------------------------
+AFTER BALANCING - Training_Time_Seconds
+Top_K               10        20        30        40
+Classifier                                          
+DecisionTree   93.4229  181.3919  251.3277  234.2268
+RandomForest  769.4877  969.0514 1094.9382 1159.8320
+ExtraTrees    384.6083  523.4271  668.5943  907.0762
+XGBoost      3712.7131 4944.6136 5074.8242 6168.3550
+LightGBM     1448.4133 2054.4872 1992.0336 2171.7437
+AdaBoost     3054.2882 7191.7597 9163.1102 8982.2727
+
+--------------------------------------------------------------------------------
+AFTER BALANCING - Prediction_Time_Seconds
+Top_K              10       20       30       40
+Classifier                                      
+DecisionTree   0.1436   0.1634   0.2625   0.1902
+RandomForest  17.8911  58.8075  21.8048  16.2837
+ExtraTrees   121.7948  81.3023  91.4822 115.7127
+XGBoost       98.6304 100.6505 143.9543 129.2167
+LightGBM     363.0375 573.6006 517.2319 495.2610
+AdaBoost      97.8523  95.2254 127.8845 118.4761
+
+[11] SELECTED RARE-ATTACK PERFORMANCE (%)
+  Classifier  Top_K  Rare_Class_Mean_Precision  Rare_Class_Mean_Recall  Rare_Class_Mean_F1  Rare_Class_Count  Total_Rare_Class_Support
+    AdaBoost     10                    87.5000                 39.1660             51.2827                 8                       731
+    AdaBoost     20                    87.5000                 46.0501             60.0844                 8                       731
+    AdaBoost     30                    75.0000                 40.0501             51.9763                 8                       731
+    AdaBoost     40                    87.5000                 46.0501             60.0844                 8                       731
+DecisionTree     10                    63.2293                 52.9025             57.2919                 8                       731
+DecisionTree     20                    67.2584                 54.9775             60.2519                 8                       731
+DecisionTree     30                    66.2897                 55.7309             60.4548                 8                       731
+DecisionTree     40                    71.0483                 56.0276             62.3935                 8                       731
+  ExtraTrees     10                    87.8864                 47.1177             60.7999                 8                       731
+  ExtraTrees     20                    75.0826                 30.6463             41.7367                 8                       731
+  ExtraTrees     30                    71.8654                 26.2088             35.5029                 8                       731
+  ExtraTrees     40                    64.6173                 26.9558             36.4475                 8                       731
+    LightGBM     10                     0.1568                  8.8241              0.3044                 8                       731
+    LightGBM     20                     1.1286                  5.8931              1.5235                 8                       731
+    LightGBM     30                     1.4948                 14.2567              2.3315                 8                       731
+    LightGBM     40                    12.5404                 10.0370              0.4822                 8                       731
+RandomForest     10                    88.6964                 49.6943             63.0127                 8                       731
+RandomForest     20                    85.3930                 37.9202             49.8425                 8                       731
+RandomForest     30                    85.1710                 32.8936             44.7845                 8                       731
+RandomForest     40                    83.8279                 33.6830             45.6293                 8                       731
+     XGBoost     10                    41.6913                 29.5421             32.2614                 8                       731
+     XGBoost     20                    66.3175                 40.1098             49.3083                 8                       731
+     XGBoost     30                    72.5525                 43.7515             53.9007                 8                       731
+     XGBoost     40                    72.8343                 44.0111             54.2611                 8                       731
+
+[12] CLASSES NEVER PREDICTED
+Classifier  Top_K                  Class  Testing_Support  Predicted_Count  Recall  F1
+  LightGBM     10 DDoS-ACK_Fragmentation             4994                0     0.0 0.0
+  LightGBM     10         DDoS-SlowLoris              423                0     0.0 0.0
+  LightGBM     10         Mirai-udpplain            16031                0     0.0 0.0
+  LightGBM     10                    XSS               68                0     0.0 0.0
+  AdaBoost     10           SqlInjection               97                0     0.0 0.0
+  AdaBoost     20      VulnerabilityScan              672                0     0.0 0.0
+  AdaBoost     30           SqlInjection               97                0     0.0 0.0
+  AdaBoost     30      VulnerabilityScan              672                0     0.0 0.0
+  LightGBM     40        Recon-PingSweep               50                0     0.0 0.0
+  LightGBM     40       Uploading_Attack               17                0     0.0 0.0
+  LightGBM     40                    XSS               68                0     0.0 0.0
+  AdaBoost     40           SqlInjection               97                0     0.0 0.0
+  AdaBoost     40      VulnerabilityScan              672                0     0.0 0.0
+
+[13] AFTER-BALANCING COMPUTATIONAL COST
+  Classifier  Experiments  Total_Training_Seconds  Total_Prediction_Seconds
+    AdaBoost            4              28391.4309                  439.4384
+DecisionTree            4                760.3693                    0.7597
+  ExtraTrees            4               2483.7060                  410.2920
+    LightGBM            4               7666.6777                 1949.1310
+RandomForest            4               3993.3093                  114.7872
+     XGBoost            4              19900.5059                  472.4519
+
+[14] CLASSIFIER WARNING AUDIT
+No Python warnings captured.
+
+
+[15] PRELIMINARY BEFORE/AFTER MACRO-F1 COMPARISON
+  Classifier  Top_K  Macro_F1_Before  Macro_F1_After  Delta_Macro_F1_pp
+DecisionTree     10          82.8794         84.0955             1.2161
+RandomForest     10          85.2127         85.9228             0.7102
+  ExtraTrees     10          82.5647         83.6033             1.0386
+     XGBoost     10          70.6343         76.8639             6.2296
+    LightGBM     10           2.7730         11.4396             8.6666
+    AdaBoost     10          52.5417         49.0351            -3.5065
+DecisionTree     20          84.0829         85.7767             1.6938
+RandomForest     20          83.2790         83.6405             0.3615
+  ExtraTrees     20          78.3337         80.0513             1.7176
+     XGBoost     20          73.9135         83.3127             9.3993
+    LightGBM     20          74.2381         33.5695           -40.6686
+    AdaBoost     20          50.9970         67.6876            16.6906
+DecisionTree     30          84.2976         86.1595             1.8619
+RandomForest     30          83.6795         82.8249            -0.8547
+  ExtraTrees     30          77.3333         78.6375             1.3042
+     XGBoost     30          74.6762         84.6725             9.9963
+    LightGBM     30          75.3614         41.8828           -33.4786
+    AdaBoost     30          54.8709         66.3127            11.4418
+DecisionTree     40          84.6628         86.6375             1.9747
+RandomForest     40          83.0690         83.0087            -0.0603
+  ExtraTrees     40          76.9410         78.9401             1.9991
+     XGBoost     40          75.5313         84.8471             9.3157
+    LightGBM     40          75.5783         36.1078           -39.4705
+    AdaBoost     40          54.9813         70.7954            15.8141
+
+Configurations with improved Macro-F1: 18
+Configurations with reduced Macro-F1: 6
+
+[16] FINAL TEST INTEGRITY VERIFICATION
+Test feature matrix unchanged during Cell 16: Passed
+Test indices unchanged: Passed
+Test labels unchanged: Passed
+Test resampling: Not applied
+
+================================================================================
+CELL 16 COMPLETED SUCCESSFULLY
+================================================================================
+Stage: After AMAHB Balancing
+Training records: 2273166
+Testing records: 495504
+Number of classes: 34
+Number of classifiers: 6
+Feature subsets: [10, 20, 30, 40]
+Completed experiments: 24
+New model fits: 24
+Recovered model fits: 0
+Class-wise result rows: 816
+Current execution elapsed seconds: 66708.25
+Current execution elapsed minutes: 1111.8
+
+All six classifier configurations preserved.
+All HFEM feature subsets preserved.
+All 24 before/after experiments matched.
+Original 30% test partition preserved.
+No internal validation.
+No one-hot encoding.
+No test resampling.
+
+Ready for Cell 17 - Before/After Comparison.
+
+Results saved to: HFEB_Reviewer_Revision\After_Balancing
+================================================================================

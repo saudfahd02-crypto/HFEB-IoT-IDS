@@ -1,0 +1,1339 @@
+Saved output from the supplied notebook; not a new execution.
+
+================================================================================
+CELL 19 - HFEM WEIGHT SENSITIVITY
+================================================================================
+                     MI        RF       XGB
+HFEM           0.300000  0.350000  0.350000
+Equal_Fusion   0.333333  0.333333  0.333333
+MI_Increased   0.400000  0.300000  0.300000
+RF_Increased   0.300000  0.400000  0.300000
+XGB_Increased  0.300000  0.300000  0.400000
+MI_Dominant    0.600000  0.200000  0.200000
+RF_Dominant    0.200000  0.600000  0.200000
+XGB_Dominant   0.200000  0.200000  0.600000
+MI_Only        1.000000  0.000000  0.000000
+RF_Only        0.000000  1.000000  0.000000
+XGB_Only       0.000000  0.000000  1.000000
+
+Data verification: Passed
+
+FEATURE OVERLAP
+                Protocol        Method  Top_K  Spearman_Rank_Correlation  Common_Features  Overlap_Percent  Jaccard  Identical_Feature_Set
+Training_Only_Validation          HFEM     10                   1.000000               10       100.000000 1.000000                   True
+Training_Only_Validation          HFEM     20                   1.000000               20       100.000000 1.000000                   True
+Training_Only_Validation          HFEM     30                   1.000000               30       100.000000 1.000000                   True
+Training_Only_Validation          HFEM     40                   1.000000               40       100.000000 1.000000                   True
+Training_Only_Validation  Equal_Fusion     10                   0.998339               10       100.000000 1.000000                   True
+Training_Only_Validation  Equal_Fusion     20                   0.998339               20       100.000000 1.000000                   True
+Training_Only_Validation  Equal_Fusion     30                   0.998339               30       100.000000 1.000000                   True
+Training_Only_Validation  Equal_Fusion     40                   0.998339               40       100.000000 1.000000                   True
+Training_Only_Validation  MI_Increased     10                   0.993658               10       100.000000 1.000000                   True
+Training_Only_Validation  MI_Increased     20                   0.993658               20       100.000000 1.000000                   True
+Training_Only_Validation  MI_Increased     30                   0.993658               30       100.000000 1.000000                   True
+Training_Only_Validation  MI_Increased     40                   0.993658               40       100.000000 1.000000                   True
+Training_Only_Validation  RF_Increased     10                   0.995772               10       100.000000 1.000000                   True
+Training_Only_Validation  RF_Increased     20                   0.995772               20       100.000000 1.000000                   True
+Training_Only_Validation  RF_Increased     30                   0.995772               30       100.000000 1.000000                   True
+Training_Only_Validation  RF_Increased     40                   0.995772               40       100.000000 1.000000                   True
+Training_Only_Validation XGB_Increased     10                   0.998792               10       100.000000 1.000000                   True
+Training_Only_Validation XGB_Increased     20                   0.998792               19        95.000000 0.904762                  False
+Training_Only_Validation XGB_Increased     30                   0.998792               30       100.000000 1.000000                   True
+Training_Only_Validation XGB_Increased     40                   0.998792               40       100.000000 1.000000                   True
+Training_Only_Validation   MI_Dominant     10                   0.969043                9        90.000000 0.818182                  False
+Training_Only_Validation   MI_Dominant     20                   0.969043               19        95.000000 0.904762                  False
+Training_Only_Validation   MI_Dominant     30                   0.969043               30       100.000000 1.000000                   True
+Training_Only_Validation   MI_Dominant     40                   0.969043               40       100.000000 1.000000                   True
+Training_Only_Validation   RF_Dominant     10                   0.981879                9        90.000000 0.818182                  False
+Training_Only_Validation   RF_Dominant     20                   0.981879               19        95.000000 0.904762                  False
+Training_Only_Validation   RF_Dominant     30                   0.981879               30       100.000000 1.000000                   True
+Training_Only_Validation   RF_Dominant     40                   0.981879               40       100.000000 1.000000                   True
+Training_Only_Validation  XGB_Dominant     10                   0.971459                8        80.000000 0.666667                  False
+Training_Only_Validation  XGB_Dominant     20                   0.971459               19        95.000000 0.904762                  False
+Training_Only_Validation  XGB_Dominant     30                   0.971459               29        96.666667 0.935484                  False
+Training_Only_Validation  XGB_Dominant     40                   0.971459               40       100.000000 1.000000                   True
+         Main_70_30_Test          HFEM     10                   1.000000               10       100.000000 1.000000                   True
+         Main_70_30_Test          HFEM     20                   1.000000               20       100.000000 1.000000                   True
+         Main_70_30_Test          HFEM     30                   1.000000               30       100.000000 1.000000                   True
+         Main_70_30_Test          HFEM     40                   1.000000               40       100.000000 1.000000                   True
+         Main_70_30_Test  Equal_Fusion     10                   0.998792               10       100.000000 1.000000                   True
+         Main_70_30_Test  Equal_Fusion     20                   0.998792               20       100.000000 1.000000                   True
+         Main_70_30_Test  Equal_Fusion     30                   0.998792               30       100.000000 1.000000                   True
+         Main_70_30_Test  Equal_Fusion     40                   0.998792               40       100.000000 1.000000                   True
+         Main_70_30_Test  MI_Increased     10                   0.993204               10       100.000000 1.000000                   True
+         Main_70_30_Test  MI_Increased     20                   0.993204               20       100.000000 1.000000                   True
+         Main_70_30_Test  MI_Increased     30                   0.993204               30       100.000000 1.000000                   True
+         Main_70_30_Test  MI_Increased     40                   0.993204               40       100.000000 1.000000                   True
+         Main_70_30_Test  RF_Increased     10                   0.996980               10       100.000000 1.000000                   True
+         Main_70_30_Test  RF_Increased     20                   0.996980               20       100.000000 1.000000                   True
+         Main_70_30_Test  RF_Increased     30                   0.996980               30       100.000000 1.000000                   True
+         Main_70_30_Test  RF_Increased     40                   0.996980               40       100.000000 1.000000                   True
+         Main_70_30_Test XGB_Increased     10                   0.998037               10       100.000000 1.000000                   True
+         Main_70_30_Test XGB_Increased     20                   0.998037               20       100.000000 1.000000                   True
+         Main_70_30_Test XGB_Increased     30                   0.998037               30       100.000000 1.000000                   True
+         Main_70_30_Test XGB_Increased     40                   0.998037               40       100.000000 1.000000                   True
+         Main_70_30_Test   MI_Dominant     10                   0.969496                9        90.000000 0.818182                  False
+         Main_70_30_Test   MI_Dominant     20                   0.969496               19        95.000000 0.904762                  False
+         Main_70_30_Test   MI_Dominant     30                   0.969496               30       100.000000 1.000000                   True
+         Main_70_30_Test   MI_Dominant     40                   0.969496               40       100.000000 1.000000                   True
+         Main_70_30_Test   RF_Dominant     10                   0.982785                9        90.000000 0.818182                  False
+         Main_70_30_Test   RF_Dominant     20                   0.982785               19        95.000000 0.904762                  False
+         Main_70_30_Test   RF_Dominant     30                   0.982785               30       100.000000 1.000000                   True
+         Main_70_30_Test   RF_Dominant     40                   0.982785               40       100.000000 1.000000                   True
+         Main_70_30_Test  XGB_Dominant     10                   0.968590                8        80.000000 0.666667                  False
+         Main_70_30_Test  XGB_Dominant     20                   0.968590               19        95.000000 0.904762                  False
+         Main_70_30_Test  XGB_Dominant     30                   0.968590               29        96.666667 0.935484                  False
+         Main_70_30_Test  XGB_Dominant     40                   0.968590               40       100.000000 1.000000                   True
+         Main_70_30_Test       MI_Only     10                   0.847176                8        80.000000 0.666667                  False
+         Main_70_30_Test       MI_Only     20                   0.847176               17        85.000000 0.739130                  False
+         Main_70_30_Test       MI_Only     30                   0.847176               30       100.000000 1.000000                   True
+         Main_70_30_Test       MI_Only     40                   0.847176               39        97.500000 0.951220                  False
+         Main_70_30_Test       RF_Only     10                   0.841740                7        70.000000 0.538462                  False
+         Main_70_30_Test       RF_Only     20                   0.841740               15        75.000000 0.600000                  False
+         Main_70_30_Test       RF_Only     30                   0.841740               29        96.666667 0.935484                  False
+         Main_70_30_Test       RF_Only     40                   0.841740               40       100.000000 1.000000                   True
+         Main_70_30_Test      XGB_Only     10                   0.643310                4        40.000000 0.250000                  False
+         Main_70_30_Test      XGB_Only     20                   0.643310               13        65.000000 0.481481                  False
+         Main_70_30_Test      XGB_Only     30                   0.643310               26        86.666667 0.764706                  False
+         Main_70_30_Test      XGB_Only     40                   0.643310               40       100.000000 1.000000                   True
+
+Protocol: Training_Only_Validation
+Nominal evaluations: 64
+Unique model/feature combinations: 24
+New fits required: 24
+
+Protocol: Main_70_30_Test
+Nominal evaluations: 90
+Unique model/feature combinations: 42
+New fits required: 34
+
+Total nominal evaluations: 154
+Total new model fits required: 58
+
+---------------------------------------------------------------------------
+[1/154] Training_Only_Validation DecisionTree HFEM Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.3437%
+Macro-F1: 82.3246%
+Balanced accuracy: 82.8208%
+
+---------------------------------------------------------------------------
+[2/154] Training_Only_Validation RandomForest HFEM Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.5664%
+Macro-F1: 83.3518%
+Balanced accuracy: 80.6150%
+
+---------------------------------------------------------------------------
+[3/154] Training_Only_Validation DecisionTree HFEM Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.6490%
+Macro-F1: 83.5328%
+Balanced accuracy: 84.1324%
+
+---------------------------------------------------------------------------
+[4/154] Training_Only_Validation RandomForest HFEM Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.7325%
+Macro-F1: 82.7009%
+Balanced accuracy: 79.5230%
+
+---------------------------------------------------------------------------
+[5/154] Training_Only_Validation DecisionTree HFEM Top-30
+Training classifier...
+Predicting test data...
+Accuracy: 98.7277%
+Macro-F1: 83.0566%
+Balanced accuracy: 83.7529%
+
+---------------------------------------------------------------------------
+[6/154] Training_Only_Validation RandomForest HFEM Top-30
+Training classifier...
+Predicting test data...
+Accuracy: 98.8678%
+Macro-F1: 82.8787%
+Balanced accuracy: 79.5907%
+
+---------------------------------------------------------------------------
+[7/154] Training_Only_Validation DecisionTree HFEM Top-40
+Training classifier...
+Predicting test data...
+Accuracy: 98.7519%
+Macro-F1: 84.1370%
+Balanced accuracy: 84.1299%
+
+---------------------------------------------------------------------------
+[8/154] Training_Only_Validation RandomForest HFEM Top-40
+Training classifier...
+Predicting test data...
+Accuracy: 98.8743%
+Macro-F1: 83.0393%
+Balanced accuracy: 79.8718%
+
+---------------------------------------------------------------------------
+[9/154] Training_Only_Validation DecisionTree Equal_Fusion Top-10
+Reusing identical feature-set result.
+Accuracy: 98.3437%
+Macro-F1: 82.3246%
+Balanced accuracy: 82.8208%
+
+---------------------------------------------------------------------------
+[10/154] Training_Only_Validation RandomForest Equal_Fusion Top-10
+Reusing identical feature-set result.
+Accuracy: 98.5664%
+Macro-F1: 83.3518%
+Balanced accuracy: 80.6150%
+
+---------------------------------------------------------------------------
+[11/154] Training_Only_Validation DecisionTree Equal_Fusion Top-20
+Reusing identical feature-set result.
+Accuracy: 98.6490%
+Macro-F1: 83.5328%
+Balanced accuracy: 84.1324%
+
+---------------------------------------------------------------------------
+[12/154] Training_Only_Validation RandomForest Equal_Fusion Top-20
+Reusing identical feature-set result.
+Accuracy: 98.7325%
+Macro-F1: 82.7009%
+Balanced accuracy: 79.5230%
+
+---------------------------------------------------------------------------
+[13/154] Training_Only_Validation DecisionTree Equal_Fusion Top-30
+Reusing identical feature-set result.
+Accuracy: 98.7277%
+Macro-F1: 83.0566%
+Balanced accuracy: 83.7529%
+
+---------------------------------------------------------------------------
+[14/154] Training_Only_Validation RandomForest Equal_Fusion Top-30
+Reusing identical feature-set result.
+Accuracy: 98.8678%
+Macro-F1: 82.8787%
+Balanced accuracy: 79.5907%
+
+---------------------------------------------------------------------------
+[15/154] Training_Only_Validation DecisionTree Equal_Fusion Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7519%
+Macro-F1: 84.1370%
+Balanced accuracy: 84.1299%
+
+---------------------------------------------------------------------------
+[16/154] Training_Only_Validation RandomForest Equal_Fusion Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8743%
+Macro-F1: 83.0393%
+Balanced accuracy: 79.8718%
+
+---------------------------------------------------------------------------
+[17/154] Training_Only_Validation DecisionTree MI_Increased Top-10
+Reusing identical feature-set result.
+Accuracy: 98.3437%
+Macro-F1: 82.3246%
+Balanced accuracy: 82.8208%
+
+---------------------------------------------------------------------------
+[18/154] Training_Only_Validation RandomForest MI_Increased Top-10
+Reusing identical feature-set result.
+Accuracy: 98.5664%
+Macro-F1: 83.3518%
+Balanced accuracy: 80.6150%
+
+---------------------------------------------------------------------------
+[19/154] Training_Only_Validation DecisionTree MI_Increased Top-20
+Reusing identical feature-set result.
+Accuracy: 98.6490%
+Macro-F1: 83.5328%
+Balanced accuracy: 84.1324%
+
+---------------------------------------------------------------------------
+[20/154] Training_Only_Validation RandomForest MI_Increased Top-20
+Reusing identical feature-set result.
+Accuracy: 98.7325%
+Macro-F1: 82.7009%
+Balanced accuracy: 79.5230%
+
+---------------------------------------------------------------------------
+[21/154] Training_Only_Validation DecisionTree MI_Increased Top-30
+Reusing identical feature-set result.
+Accuracy: 98.7277%
+Macro-F1: 83.0566%
+Balanced accuracy: 83.7529%
+
+---------------------------------------------------------------------------
+[22/154] Training_Only_Validation RandomForest MI_Increased Top-30
+Reusing identical feature-set result.
+Accuracy: 98.8678%
+Macro-F1: 82.8787%
+Balanced accuracy: 79.5907%
+
+---------------------------------------------------------------------------
+[23/154] Training_Only_Validation DecisionTree MI_Increased Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7519%
+Macro-F1: 84.1370%
+Balanced accuracy: 84.1299%
+
+---------------------------------------------------------------------------
+[24/154] Training_Only_Validation RandomForest MI_Increased Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8743%
+Macro-F1: 83.0393%
+Balanced accuracy: 79.8718%
+
+---------------------------------------------------------------------------
+[25/154] Training_Only_Validation DecisionTree RF_Increased Top-10
+Reusing identical feature-set result.
+Accuracy: 98.3437%
+Macro-F1: 82.3246%
+Balanced accuracy: 82.8208%
+
+---------------------------------------------------------------------------
+[26/154] Training_Only_Validation RandomForest RF_Increased Top-10
+Reusing identical feature-set result.
+Accuracy: 98.5664%
+Macro-F1: 83.3518%
+Balanced accuracy: 80.6150%
+
+---------------------------------------------------------------------------
+[27/154] Training_Only_Validation DecisionTree RF_Increased Top-20
+Reusing identical feature-set result.
+Accuracy: 98.6490%
+Macro-F1: 83.5328%
+Balanced accuracy: 84.1324%
+
+---------------------------------------------------------------------------
+[28/154] Training_Only_Validation RandomForest RF_Increased Top-20
+Reusing identical feature-set result.
+Accuracy: 98.7325%
+Macro-F1: 82.7009%
+Balanced accuracy: 79.5230%
+
+---------------------------------------------------------------------------
+[29/154] Training_Only_Validation DecisionTree RF_Increased Top-30
+Reusing identical feature-set result.
+Accuracy: 98.7277%
+Macro-F1: 83.0566%
+Balanced accuracy: 83.7529%
+
+---------------------------------------------------------------------------
+[30/154] Training_Only_Validation RandomForest RF_Increased Top-30
+Reusing identical feature-set result.
+Accuracy: 98.8678%
+Macro-F1: 82.8787%
+Balanced accuracy: 79.5907%
+
+---------------------------------------------------------------------------
+[31/154] Training_Only_Validation DecisionTree RF_Increased Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7519%
+Macro-F1: 84.1370%
+Balanced accuracy: 84.1299%
+
+---------------------------------------------------------------------------
+[32/154] Training_Only_Validation RandomForest RF_Increased Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8743%
+Macro-F1: 83.0393%
+Balanced accuracy: 79.8718%
+
+---------------------------------------------------------------------------
+[33/154] Training_Only_Validation DecisionTree XGB_Increased Top-10
+Reusing identical feature-set result.
+Accuracy: 98.3437%
+Macro-F1: 82.3246%
+Balanced accuracy: 82.8208%
+
+---------------------------------------------------------------------------
+[34/154] Training_Only_Validation RandomForest XGB_Increased Top-10
+Reusing identical feature-set result.
+Accuracy: 98.5664%
+Macro-F1: 83.3518%
+Balanced accuracy: 80.6150%
+
+---------------------------------------------------------------------------
+[35/154] Training_Only_Validation DecisionTree XGB_Increased Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.6486%
+Macro-F1: 83.2473%
+Balanced accuracy: 84.0384%
+
+---------------------------------------------------------------------------
+[36/154] Training_Only_Validation RandomForest XGB_Increased Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.7087%
+Macro-F1: 82.7070%
+Balanced accuracy: 79.4409%
+
+---------------------------------------------------------------------------
+[37/154] Training_Only_Validation DecisionTree XGB_Increased Top-30
+Reusing identical feature-set result.
+Accuracy: 98.7277%
+Macro-F1: 83.0566%
+Balanced accuracy: 83.7529%
+
+---------------------------------------------------------------------------
+[38/154] Training_Only_Validation RandomForest XGB_Increased Top-30
+Reusing identical feature-set result.
+Accuracy: 98.8678%
+Macro-F1: 82.8787%
+Balanced accuracy: 79.5907%
+
+---------------------------------------------------------------------------
+[39/154] Training_Only_Validation DecisionTree XGB_Increased Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7519%
+Macro-F1: 84.1370%
+Balanced accuracy: 84.1299%
+
+---------------------------------------------------------------------------
+[40/154] Training_Only_Validation RandomForest XGB_Increased Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8743%
+Macro-F1: 83.0393%
+Balanced accuracy: 79.8718%
+
+---------------------------------------------------------------------------
+[41/154] Training_Only_Validation DecisionTree MI_Dominant Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.3640%
+Macro-F1: 82.3728%
+Balanced accuracy: 82.8928%
+
+---------------------------------------------------------------------------
+[42/154] Training_Only_Validation RandomForest MI_Dominant Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.5928%
+Macro-F1: 84.3015%
+Balanced accuracy: 81.0952%
+
+---------------------------------------------------------------------------
+[43/154] Training_Only_Validation DecisionTree MI_Dominant Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.6416%
+Macro-F1: 83.5295%
+Balanced accuracy: 84.1536%
+
+---------------------------------------------------------------------------
+[44/154] Training_Only_Validation RandomForest MI_Dominant Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.7216%
+Macro-F1: 82.6288%
+Balanced accuracy: 79.6131%
+
+---------------------------------------------------------------------------
+[45/154] Training_Only_Validation DecisionTree MI_Dominant Top-30
+Reusing identical feature-set result.
+Accuracy: 98.7277%
+Macro-F1: 83.0566%
+Balanced accuracy: 83.7529%
+
+---------------------------------------------------------------------------
+[46/154] Training_Only_Validation RandomForest MI_Dominant Top-30
+Reusing identical feature-set result.
+Accuracy: 98.8678%
+Macro-F1: 82.8787%
+Balanced accuracy: 79.5907%
+
+---------------------------------------------------------------------------
+[47/154] Training_Only_Validation DecisionTree MI_Dominant Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7519%
+Macro-F1: 84.1370%
+Balanced accuracy: 84.1299%
+
+---------------------------------------------------------------------------
+[48/154] Training_Only_Validation RandomForest MI_Dominant Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8743%
+Macro-F1: 83.0393%
+Balanced accuracy: 79.8718%
+
+---------------------------------------------------------------------------
+[49/154] Training_Only_Validation DecisionTree RF_Dominant Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.5266%
+Macro-F1: 83.3595%
+Balanced accuracy: 83.6696%
+
+---------------------------------------------------------------------------
+[50/154] Training_Only_Validation RandomForest RF_Dominant Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.7714%
+Macro-F1: 83.9857%
+Balanced accuracy: 80.9689%
+
+---------------------------------------------------------------------------
+[51/154] Training_Only_Validation DecisionTree RF_Dominant Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.6183%
+Macro-F1: 83.2677%
+Balanced accuracy: 83.5296%
+
+---------------------------------------------------------------------------
+[52/154] Training_Only_Validation RandomForest RF_Dominant Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.7385%
+Macro-F1: 82.2217%
+Balanced accuracy: 79.1869%
+
+---------------------------------------------------------------------------
+[53/154] Training_Only_Validation DecisionTree RF_Dominant Top-30
+Reusing identical feature-set result.
+Accuracy: 98.7277%
+Macro-F1: 83.0566%
+Balanced accuracy: 83.7529%
+
+---------------------------------------------------------------------------
+[54/154] Training_Only_Validation RandomForest RF_Dominant Top-30
+Reusing identical feature-set result.
+Accuracy: 98.8678%
+Macro-F1: 82.8787%
+Balanced accuracy: 79.5907%
+
+---------------------------------------------------------------------------
+[55/154] Training_Only_Validation DecisionTree RF_Dominant Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7519%
+Macro-F1: 84.1370%
+Balanced accuracy: 84.1299%
+
+---------------------------------------------------------------------------
+[56/154] Training_Only_Validation RandomForest RF_Dominant Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8743%
+Macro-F1: 83.0393%
+Balanced accuracy: 79.8718%
+
+---------------------------------------------------------------------------
+[57/154] Training_Only_Validation DecisionTree XGB_Dominant Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.3316%
+Macro-F1: 82.3182%
+Balanced accuracy: 83.0625%
+
+---------------------------------------------------------------------------
+[58/154] Training_Only_Validation RandomForest XGB_Dominant Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.5724%
+Macro-F1: 83.6372%
+Balanced accuracy: 80.6965%
+
+---------------------------------------------------------------------------
+[59/154] Training_Only_Validation DecisionTree XGB_Dominant Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.6598%
+Macro-F1: 83.7234%
+Balanced accuracy: 84.3117%
+
+---------------------------------------------------------------------------
+[60/154] Training_Only_Validation RandomForest XGB_Dominant Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.7446%
+Macro-F1: 83.1012%
+Balanced accuracy: 79.8694%
+
+---------------------------------------------------------------------------
+[61/154] Training_Only_Validation DecisionTree XGB_Dominant Top-30
+Training classifier...
+Predicting test data...
+Accuracy: 98.7126%
+Macro-F1: 83.0164%
+Balanced accuracy: 83.6945%
+
+---------------------------------------------------------------------------
+[62/154] Training_Only_Validation RandomForest XGB_Dominant Top-30
+Training classifier...
+Predicting test data...
+Accuracy: 98.8414%
+Macro-F1: 82.5856%
+Balanced accuracy: 79.4530%
+
+---------------------------------------------------------------------------
+[63/154] Training_Only_Validation DecisionTree XGB_Dominant Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7519%
+Macro-F1: 84.1370%
+Balanced accuracy: 84.1299%
+
+---------------------------------------------------------------------------
+[64/154] Training_Only_Validation RandomForest XGB_Dominant Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8743%
+Macro-F1: 83.0393%
+Balanced accuracy: 79.8718%
+
+---------------------------------------------------------------------------
+[65/154] Main_70_30_Test DecisionTree HFEM Top-10
+Reusing identical feature-set result.
+Accuracy: 98.3936%
+Macro-F1: 82.8794%
+Balanced accuracy: 83.3649%
+
+---------------------------------------------------------------------------
+[66/154] Main_70_30_Test RandomForest HFEM Top-10
+Reusing identical feature-set result.
+Accuracy: 98.6420%
+Macro-F1: 85.2127%
+Balanced accuracy: 82.0001%
+
+---------------------------------------------------------------------------
+[67/154] Main_70_30_Test DecisionTree HFEM Top-20
+Reusing identical feature-set result.
+Accuracy: 98.6826%
+Macro-F1: 84.0829%
+Balanced accuracy: 84.3951%
+
+---------------------------------------------------------------------------
+[68/154] Main_70_30_Test RandomForest HFEM Top-20
+Reusing identical feature-set result.
+Accuracy: 98.7750%
+Macro-F1: 83.2790%
+Balanced accuracy: 80.2424%
+
+---------------------------------------------------------------------------
+[69/154] Main_70_30_Test DecisionTree HFEM Top-30
+Reusing identical feature-set result.
+Accuracy: 98.7586%
+Macro-F1: 84.2976%
+Balanced accuracy: 84.8953%
+
+---------------------------------------------------------------------------
+[70/154] Main_70_30_Test RandomForest HFEM Top-30
+Reusing identical feature-set result.
+Accuracy: 98.9124%
+Macro-F1: 83.6795%
+Balanced accuracy: 80.4428%
+
+---------------------------------------------------------------------------
+[71/154] Main_70_30_Test DecisionTree HFEM Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7837%
+Macro-F1: 84.6628%
+Balanced accuracy: 85.0130%
+
+---------------------------------------------------------------------------
+[72/154] Main_70_30_Test RandomForest HFEM Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8993%
+Macro-F1: 83.0690%
+Balanced accuracy: 79.8023%
+
+---------------------------------------------------------------------------
+[73/154] Main_70_30_Test DecisionTree Equal_Fusion Top-10
+Reusing identical feature-set result.
+Accuracy: 98.3936%
+Macro-F1: 82.8794%
+Balanced accuracy: 83.3649%
+
+---------------------------------------------------------------------------
+[74/154] Main_70_30_Test RandomForest Equal_Fusion Top-10
+Reusing identical feature-set result.
+Accuracy: 98.6420%
+Macro-F1: 85.2127%
+Balanced accuracy: 82.0001%
+
+---------------------------------------------------------------------------
+[75/154] Main_70_30_Test DecisionTree Equal_Fusion Top-20
+Reusing identical feature-set result.
+Accuracy: 98.6826%
+Macro-F1: 84.0829%
+Balanced accuracy: 84.3951%
+
+---------------------------------------------------------------------------
+[76/154] Main_70_30_Test RandomForest Equal_Fusion Top-20
+Reusing identical feature-set result.
+Accuracy: 98.7750%
+Macro-F1: 83.2790%
+Balanced accuracy: 80.2424%
+
+---------------------------------------------------------------------------
+[77/154] Main_70_30_Test DecisionTree Equal_Fusion Top-30
+Reusing identical feature-set result.
+Accuracy: 98.7586%
+Macro-F1: 84.2976%
+Balanced accuracy: 84.8953%
+
+---------------------------------------------------------------------------
+[78/154] Main_70_30_Test RandomForest Equal_Fusion Top-30
+Reusing identical feature-set result.
+Accuracy: 98.9124%
+Macro-F1: 83.6795%
+Balanced accuracy: 80.4428%
+
+---------------------------------------------------------------------------
+[79/154] Main_70_30_Test DecisionTree Equal_Fusion Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7837%
+Macro-F1: 84.6628%
+Balanced accuracy: 85.0130%
+
+---------------------------------------------------------------------------
+[80/154] Main_70_30_Test RandomForest Equal_Fusion Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8993%
+Macro-F1: 83.0690%
+Balanced accuracy: 79.8023%
+
+---------------------------------------------------------------------------
+[81/154] Main_70_30_Test DecisionTree MI_Increased Top-10
+Reusing identical feature-set result.
+Accuracy: 98.3936%
+Macro-F1: 82.8794%
+Balanced accuracy: 83.3649%
+
+---------------------------------------------------------------------------
+[82/154] Main_70_30_Test RandomForest MI_Increased Top-10
+Reusing identical feature-set result.
+Accuracy: 98.6420%
+Macro-F1: 85.2127%
+Balanced accuracy: 82.0001%
+
+---------------------------------------------------------------------------
+[83/154] Main_70_30_Test DecisionTree MI_Increased Top-20
+Reusing identical feature-set result.
+Accuracy: 98.6826%
+Macro-F1: 84.0829%
+Balanced accuracy: 84.3951%
+
+---------------------------------------------------------------------------
+[84/154] Main_70_30_Test RandomForest MI_Increased Top-20
+Reusing identical feature-set result.
+Accuracy: 98.7750%
+Macro-F1: 83.2790%
+Balanced accuracy: 80.2424%
+
+---------------------------------------------------------------------------
+[85/154] Main_70_30_Test DecisionTree MI_Increased Top-30
+Reusing identical feature-set result.
+Accuracy: 98.7586%
+Macro-F1: 84.2976%
+Balanced accuracy: 84.8953%
+
+---------------------------------------------------------------------------
+[86/154] Main_70_30_Test RandomForest MI_Increased Top-30
+Reusing identical feature-set result.
+Accuracy: 98.9124%
+Macro-F1: 83.6795%
+Balanced accuracy: 80.4428%
+
+---------------------------------------------------------------------------
+[87/154] Main_70_30_Test DecisionTree MI_Increased Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7837%
+Macro-F1: 84.6628%
+Balanced accuracy: 85.0130%
+
+---------------------------------------------------------------------------
+[88/154] Main_70_30_Test RandomForest MI_Increased Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8993%
+Macro-F1: 83.0690%
+Balanced accuracy: 79.8023%
+
+---------------------------------------------------------------------------
+[89/154] Main_70_30_Test DecisionTree RF_Increased Top-10
+Reusing identical feature-set result.
+Accuracy: 98.3936%
+Macro-F1: 82.8794%
+Balanced accuracy: 83.3649%
+
+---------------------------------------------------------------------------
+[90/154] Main_70_30_Test RandomForest RF_Increased Top-10
+Reusing identical feature-set result.
+Accuracy: 98.6420%
+Macro-F1: 85.2127%
+Balanced accuracy: 82.0001%
+
+---------------------------------------------------------------------------
+[91/154] Main_70_30_Test DecisionTree RF_Increased Top-20
+Reusing identical feature-set result.
+Accuracy: 98.6826%
+Macro-F1: 84.0829%
+Balanced accuracy: 84.3951%
+
+---------------------------------------------------------------------------
+[92/154] Main_70_30_Test RandomForest RF_Increased Top-20
+Reusing identical feature-set result.
+Accuracy: 98.7750%
+Macro-F1: 83.2790%
+Balanced accuracy: 80.2424%
+
+---------------------------------------------------------------------------
+[93/154] Main_70_30_Test DecisionTree RF_Increased Top-30
+Reusing identical feature-set result.
+Accuracy: 98.7586%
+Macro-F1: 84.2976%
+Balanced accuracy: 84.8953%
+
+---------------------------------------------------------------------------
+[94/154] Main_70_30_Test RandomForest RF_Increased Top-30
+Reusing identical feature-set result.
+Accuracy: 98.9124%
+Macro-F1: 83.6795%
+Balanced accuracy: 80.4428%
+
+---------------------------------------------------------------------------
+[95/154] Main_70_30_Test DecisionTree RF_Increased Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7837%
+Macro-F1: 84.6628%
+Balanced accuracy: 85.0130%
+
+---------------------------------------------------------------------------
+[96/154] Main_70_30_Test RandomForest RF_Increased Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8993%
+Macro-F1: 83.0690%
+Balanced accuracy: 79.8023%
+
+---------------------------------------------------------------------------
+[97/154] Main_70_30_Test DecisionTree XGB_Increased Top-10
+Reusing identical feature-set result.
+Accuracy: 98.3936%
+Macro-F1: 82.8794%
+Balanced accuracy: 83.3649%
+
+---------------------------------------------------------------------------
+[98/154] Main_70_30_Test RandomForest XGB_Increased Top-10
+Reusing identical feature-set result.
+Accuracy: 98.6420%
+Macro-F1: 85.2127%
+Balanced accuracy: 82.0001%
+
+---------------------------------------------------------------------------
+[99/154] Main_70_30_Test DecisionTree XGB_Increased Top-20
+Reusing identical feature-set result.
+Accuracy: 98.6826%
+Macro-F1: 84.0829%
+Balanced accuracy: 84.3951%
+
+---------------------------------------------------------------------------
+[100/154] Main_70_30_Test RandomForest XGB_Increased Top-20
+Reusing identical feature-set result.
+Accuracy: 98.7750%
+Macro-F1: 83.2790%
+Balanced accuracy: 80.2424%
+
+---------------------------------------------------------------------------
+[101/154] Main_70_30_Test DecisionTree XGB_Increased Top-30
+Reusing identical feature-set result.
+Accuracy: 98.7586%
+Macro-F1: 84.2976%
+Balanced accuracy: 84.8953%
+
+---------------------------------------------------------------------------
+[102/154] Main_70_30_Test RandomForest XGB_Increased Top-30
+Reusing identical feature-set result.
+Accuracy: 98.9124%
+Macro-F1: 83.6795%
+Balanced accuracy: 80.4428%
+
+---------------------------------------------------------------------------
+[103/154] Main_70_30_Test DecisionTree XGB_Increased Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7837%
+Macro-F1: 84.6628%
+Balanced accuracy: 85.0130%
+
+---------------------------------------------------------------------------
+[104/154] Main_70_30_Test RandomForest XGB_Increased Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8993%
+Macro-F1: 83.0690%
+Balanced accuracy: 79.8023%
+
+---------------------------------------------------------------------------
+[105/154] Main_70_30_Test DecisionTree MI_Dominant Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.4194%
+Macro-F1: 82.8612%
+Balanced accuracy: 83.3773%
+
+---------------------------------------------------------------------------
+[106/154] Main_70_30_Test RandomForest MI_Dominant Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.6408%
+Macro-F1: 84.8174%
+Balanced accuracy: 81.5392%
+
+---------------------------------------------------------------------------
+[107/154] Main_70_30_Test DecisionTree MI_Dominant Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.6706%
+Macro-F1: 84.2183%
+Balanced accuracy: 84.4665%
+
+---------------------------------------------------------------------------
+[108/154] Main_70_30_Test RandomForest MI_Dominant Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.7800%
+Macro-F1: 83.6053%
+Balanced accuracy: 80.4972%
+
+---------------------------------------------------------------------------
+[109/154] Main_70_30_Test DecisionTree MI_Dominant Top-30
+Reusing identical feature-set result.
+Accuracy: 98.7586%
+Macro-F1: 84.2976%
+Balanced accuracy: 84.8953%
+
+---------------------------------------------------------------------------
+[110/154] Main_70_30_Test RandomForest MI_Dominant Top-30
+Reusing identical feature-set result.
+Accuracy: 98.9124%
+Macro-F1: 83.6795%
+Balanced accuracy: 80.4428%
+
+---------------------------------------------------------------------------
+[111/154] Main_70_30_Test DecisionTree MI_Dominant Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7837%
+Macro-F1: 84.6628%
+Balanced accuracy: 85.0130%
+
+---------------------------------------------------------------------------
+[112/154] Main_70_30_Test RandomForest MI_Dominant Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8993%
+Macro-F1: 83.0690%
+Balanced accuracy: 79.8023%
+
+---------------------------------------------------------------------------
+[113/154] Main_70_30_Test DecisionTree RF_Dominant Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.5960%
+Macro-F1: 84.0209%
+Balanced accuracy: 83.9817%
+
+---------------------------------------------------------------------------
+[114/154] Main_70_30_Test RandomForest RF_Dominant Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.8125%
+Macro-F1: 86.0979%
+Balanced accuracy: 82.9023%
+
+---------------------------------------------------------------------------
+[115/154] Main_70_30_Test DecisionTree RF_Dominant Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.6892%
+Macro-F1: 84.3937%
+Balanced accuracy: 84.7449%
+
+---------------------------------------------------------------------------
+[116/154] Main_70_30_Test RandomForest RF_Dominant Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.7788%
+Macro-F1: 82.9245%
+Balanced accuracy: 80.0916%
+
+---------------------------------------------------------------------------
+[117/154] Main_70_30_Test DecisionTree RF_Dominant Top-30
+Reusing identical feature-set result.
+Accuracy: 98.7586%
+Macro-F1: 84.2976%
+Balanced accuracy: 84.8953%
+
+---------------------------------------------------------------------------
+[118/154] Main_70_30_Test RandomForest RF_Dominant Top-30
+Reusing identical feature-set result.
+Accuracy: 98.9124%
+Macro-F1: 83.6795%
+Balanced accuracy: 80.4428%
+
+---------------------------------------------------------------------------
+[119/154] Main_70_30_Test DecisionTree RF_Dominant Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7837%
+Macro-F1: 84.6628%
+Balanced accuracy: 85.0130%
+
+---------------------------------------------------------------------------
+[120/154] Main_70_30_Test RandomForest RF_Dominant Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8993%
+Macro-F1: 83.0690%
+Balanced accuracy: 79.8023%
+
+---------------------------------------------------------------------------
+[121/154] Main_70_30_Test DecisionTree XGB_Dominant Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.3855%
+Macro-F1: 83.0047%
+Balanced accuracy: 83.3322%
+
+---------------------------------------------------------------------------
+[122/154] Main_70_30_Test RandomForest XGB_Dominant Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.5709%
+Macro-F1: 84.5858%
+Balanced accuracy: 81.4444%
+
+---------------------------------------------------------------------------
+[123/154] Main_70_30_Test DecisionTree XGB_Dominant Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.7019%
+Macro-F1: 84.4132%
+Balanced accuracy: 84.5366%
+
+---------------------------------------------------------------------------
+[124/154] Main_70_30_Test RandomForest XGB_Dominant Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.7915%
+Macro-F1: 83.3580%
+Balanced accuracy: 80.2481%
+
+---------------------------------------------------------------------------
+[125/154] Main_70_30_Test DecisionTree XGB_Dominant Top-30
+Training classifier...
+Predicting test data...
+Accuracy: 98.7601%
+Macro-F1: 84.5381%
+Balanced accuracy: 84.9643%
+
+---------------------------------------------------------------------------
+[126/154] Main_70_30_Test RandomForest XGB_Dominant Top-30
+Training classifier...
+Predicting test data...
+Accuracy: 98.8771%
+Macro-F1: 82.5135%
+Balanced accuracy: 79.5567%
+
+---------------------------------------------------------------------------
+[127/154] Main_70_30_Test DecisionTree XGB_Dominant Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7837%
+Macro-F1: 84.6628%
+Balanced accuracy: 85.0130%
+
+---------------------------------------------------------------------------
+[128/154] Main_70_30_Test RandomForest XGB_Dominant Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8993%
+Macro-F1: 83.0690%
+Balanced accuracy: 79.8023%
+
+---------------------------------------------------------------------------
+[129/154] Main_70_30_Test DecisionTree MI_Only Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.5314%
+Macro-F1: 83.4552%
+Balanced accuracy: 84.0847%
+
+---------------------------------------------------------------------------
+[130/154] Main_70_30_Test RandomForest MI_Only Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.7986%
+Macro-F1: 85.9842%
+Balanced accuracy: 82.3941%
+
+---------------------------------------------------------------------------
+[131/154] Main_70_30_Test DecisionTree MI_Only Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.6648%
+Macro-F1: 84.2613%
+Balanced accuracy: 84.5818%
+
+---------------------------------------------------------------------------
+[132/154] Main_70_30_Test RandomForest MI_Only Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.8230%
+Macro-F1: 84.2450%
+Balanced accuracy: 80.8978%
+
+---------------------------------------------------------------------------
+[133/154] Main_70_30_Test DecisionTree MI_Only Top-30
+Reusing identical feature-set result.
+Accuracy: 98.7586%
+Macro-F1: 84.2976%
+Balanced accuracy: 84.8953%
+
+---------------------------------------------------------------------------
+[134/154] Main_70_30_Test RandomForest MI_Only Top-30
+Reusing identical feature-set result.
+Accuracy: 98.9124%
+Macro-F1: 83.6795%
+Balanced accuracy: 80.4428%
+
+---------------------------------------------------------------------------
+[135/154] Main_70_30_Test DecisionTree MI_Only Top-40
+Training classifier...
+Predicting test data...
+Accuracy: 98.7970%
+Macro-F1: 84.6887%
+Balanced accuracy: 85.0283%
+
+---------------------------------------------------------------------------
+[136/154] Main_70_30_Test RandomForest MI_Only Top-40
+Training classifier...
+Predicting test data...
+Accuracy: 98.8937%
+Macro-F1: 83.4490%
+Balanced accuracy: 80.2350%
+
+---------------------------------------------------------------------------
+[137/154] Main_70_30_Test DecisionTree RF_Only Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.6759%
+Macro-F1: 83.4272%
+Balanced accuracy: 84.0871%
+
+---------------------------------------------------------------------------
+[138/154] Main_70_30_Test RandomForest RF_Only Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.8725%
+Macro-F1: 85.8711%
+Balanced accuracy: 82.5829%
+
+---------------------------------------------------------------------------
+[139/154] Main_70_30_Test DecisionTree RF_Only Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.7276%
+Macro-F1: 84.0743%
+Balanced accuracy: 84.7074%
+
+---------------------------------------------------------------------------
+[140/154] Main_70_30_Test RandomForest RF_Only Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.8805%
+Macro-F1: 84.2104%
+Balanced accuracy: 80.9987%
+
+---------------------------------------------------------------------------
+[141/154] Main_70_30_Test DecisionTree RF_Only Top-30
+Training classifier...
+Predicting test data...
+Accuracy: 98.7929%
+Macro-F1: 84.4815%
+Balanced accuracy: 85.0081%
+
+---------------------------------------------------------------------------
+[142/154] Main_70_30_Test RandomForest RF_Only Top-30
+Training classifier...
+Predicting test data...
+Accuracy: 98.9324%
+Macro-F1: 84.1251%
+Balanced accuracy: 80.6309%
+
+---------------------------------------------------------------------------
+[143/154] Main_70_30_Test DecisionTree RF_Only Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7837%
+Macro-F1: 84.6628%
+Balanced accuracy: 85.0130%
+
+---------------------------------------------------------------------------
+[144/154] Main_70_30_Test RandomForest RF_Only Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8993%
+Macro-F1: 83.0690%
+Balanced accuracy: 79.8023%
+
+---------------------------------------------------------------------------
+[145/154] Main_70_30_Test DecisionTree XGB_Only Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.3786%
+Macro-F1: 83.2909%
+Balanced accuracy: 83.4195%
+
+---------------------------------------------------------------------------
+[146/154] Main_70_30_Test RandomForest XGB_Only Top-10
+Training classifier...
+Predicting test data...
+Accuracy: 98.3229%
+Macro-F1: 82.0233%
+Balanced accuracy: 81.1525%
+
+---------------------------------------------------------------------------
+[147/154] Main_70_30_Test DecisionTree XGB_Only Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.6493%
+Macro-F1: 84.2089%
+Balanced accuracy: 84.5078%
+
+---------------------------------------------------------------------------
+[148/154] Main_70_30_Test RandomForest XGB_Only Top-20
+Training classifier...
+Predicting test data...
+Accuracy: 98.8369%
+Macro-F1: 84.3528%
+Balanced accuracy: 81.0579%
+
+---------------------------------------------------------------------------
+[149/154] Main_70_30_Test DecisionTree XGB_Only Top-30
+Training classifier...
+Predicting test data...
+Accuracy: 98.8075%
+Macro-F1: 84.5251%
+Balanced accuracy: 84.7593%
+
+---------------------------------------------------------------------------
+[150/154] Main_70_30_Test RandomForest XGB_Only Top-30
+Training classifier...
+Predicting test data...
+Accuracy: 98.9399%
+Macro-F1: 84.8387%
+Balanced accuracy: 81.4848%
+
+---------------------------------------------------------------------------
+[151/154] Main_70_30_Test DecisionTree XGB_Only Top-40
+Reusing identical feature-set result.
+Accuracy: 98.7837%
+Macro-F1: 84.6628%
+Balanced accuracy: 85.0130%
+
+---------------------------------------------------------------------------
+[152/154] Main_70_30_Test RandomForest XGB_Only Top-40
+Reusing identical feature-set result.
+Accuracy: 98.8993%
+Macro-F1: 83.0690%
+Balanced accuracy: 79.8023%
+
+---------------------------------------------------------------------------
+[153/154] Main_70_30_Test DecisionTree Full_Features Top-43
+Training classifier...
+Predicting test data...
+Accuracy: 98.7966%
+Macro-F1: 84.6705%
+Balanced accuracy: 85.0139%
+
+---------------------------------------------------------------------------
+[154/154] Main_70_30_Test RandomForest Full_Features Top-43
+Training classifier...
+Predicting test data...
+Accuracy: 98.8610%
+Macro-F1: 82.8135%
+Balanced accuracy: 79.6863%
+
+WEIGHT SENSITIVITY RANGE
+                Protocol   Classifier  Top_K  Minimum_Macro_F1  Maximum_Macro_F1  Mean_Macro_F1  Std_Macro_F1  Unique_Feature_Sets  Macro_F1_Range_pp
+         Main_70_30_Test DecisionTree     10           82.8612           84.0209        83.0355        0.4008                    4             1.1597
+         Main_70_30_Test DecisionTree     20           84.0829           84.4132        84.1800        0.1457                    4             0.3303
+         Main_70_30_Test DecisionTree     30           84.2976           84.5381        84.3276        0.0850                    2             0.2405
+         Main_70_30_Test DecisionTree     40           84.6628           84.6628        84.6628        0.0000                    1             0.0000
+         Main_70_30_Test RandomForest     10           84.5858           86.0979        85.1956        0.4360                    4             1.5121
+         Main_70_30_Test RandomForest     20           82.9245           83.6053        83.2854        0.1844                    4             0.6808
+         Main_70_30_Test RandomForest     30           82.5135           83.6795        83.5338        0.4123                    2             1.1660
+         Main_70_30_Test RandomForest     40           83.0690           83.0690        83.0690        0.0000                    1             0.0000
+Training_Only_Validation DecisionTree     10           82.3182           83.3595        82.4592        0.3642                    4             1.0413
+Training_Only_Validation DecisionTree     20           83.2473           83.7234        83.4874        0.1566                    5             0.4761
+Training_Only_Validation DecisionTree     30           83.0164           83.0566        83.0516        0.0142                    2             0.0402
+Training_Only_Validation DecisionTree     40           84.1370           84.1370        84.1370        0.0000                    1             0.0000
+Training_Only_Validation RandomForest     10           83.3518           84.3015        83.5854        0.3681                    4             0.9497
+Training_Only_Validation RandomForest     20           82.2217           83.1012        82.6828        0.2368                    5             0.8794
+Training_Only_Validation RandomForest     30           82.5856           82.8787        82.8420        0.1036                    2             0.2931
+Training_Only_Validation RandomForest     40           83.0393           83.0393        83.0393        0.0000                    1             0.0000
+
+MAIN 70/30 FEATURE-SELECTION ABLATION
+Method              MI_Only  RF_Only  XGB_Only  Equal_Fusion    HFEM  Full_Features
+Classifier   Top_K                                                                 
+DecisionTree 10     83.4552  83.4272   83.2909       82.8794 82.8794            NaN
+             20     84.2613  84.0743   84.2089       84.0829 84.0829            NaN
+             30     84.2976  84.4815   84.5251       84.2976 84.2976            NaN
+             40     84.6887  84.6628   84.6628       84.6628 84.6628            NaN
+             43         NaN      NaN       NaN           NaN     NaN        84.6705
+RandomForest 10     85.9842  85.8711   82.0233       85.2127 85.2127            NaN
+             20     84.2450  84.2104   84.3528       83.2790 83.2790            NaN
+             30     83.6795  84.1251   84.8387       83.6795 83.6795            NaN
+             40     83.4490  83.0690   83.0690       83.0690 83.0690            NaN
+             43         NaN      NaN       NaN           NaN     NaN        82.8135
+
+HFEM VS FULL 43 FEATURES
+  Classifier  Top_K  Macro_F1  Full_Features_Macro_F1  HFEM_Minus_Full_pp  Feature_Reduction_Percent
+DecisionTree     10 82.879413               84.670456           -1.791043                  76.744186
+RandomForest     10 85.212665               82.813548            2.399117                  76.744186
+DecisionTree     20 84.082897               84.670456           -0.587559                  53.488372
+RandomForest     20 83.279017               82.813548            0.465469                  53.488372
+DecisionTree     30 84.297567               84.670456           -0.372889                  30.232558
+RandomForest     30 83.679546               82.813548            0.865998                  30.232558
+DecisionTree     40 84.662834               84.670456           -0.007622                   6.976744
+RandomForest     40 83.069038               82.813548            0.255490                   6.976744
+
+ Training_Only_Validation - MACRO-F1 (%)
+Method                HFEM  Equal_Fusion  MI_Increased  RF_Increased  XGB_Increased  MI_Dominant  RF_Dominant  XGB_Dominant
+Classifier   Top_K                                                                                                         
+DecisionTree 10    82.3246       82.3246       82.3246       82.3246        82.3246      82.3728      83.3595       82.3182
+             20    83.5328       83.5328       83.5328       83.5328        83.2473      83.5295      83.2677       83.7234
+             30    83.0566       83.0566       83.0566       83.0566        83.0566      83.0566      83.0566       83.0164
+             40    84.1370       84.1370       84.1370       84.1370        84.1370      84.1370      84.1370       84.1370
+RandomForest 10    83.3518       83.3518       83.3518       83.3518        83.3518      84.3015      83.9857       83.6372
+             20    82.7009       82.7009       82.7009       82.7009        82.7070      82.6288      82.2217       83.1012
+             30    82.8787       82.8787       82.8787       82.8787        82.8787      82.8787      82.8787       82.5856
+             40    83.0393       83.0393       83.0393       83.0393        83.0393      83.0393      83.0393       83.0393
+
+
+ Main_70_30_Test - MACRO-F1 (%)
+Method                HFEM  Equal_Fusion  MI_Increased  RF_Increased  XGB_Increased  MI_Dominant  RF_Dominant  XGB_Dominant
+Classifier   Top_K                                                                                                         
+DecisionTree 10    82.8794       82.8794       82.8794       82.8794        82.8794      82.8612      84.0209       83.0047
+             20    84.0829       84.0829       84.0829       84.0829        84.0829      84.2183      84.3937       84.4132
+             30    84.2976       84.2976       84.2976       84.2976        84.2976      84.2976      84.2976       84.5381
+             40    84.6628       84.6628       84.6628       84.6628        84.6628      84.6628      84.6628       84.6628
+RandomForest 10    85.2127       85.2127       85.2127       85.2127        85.2127      84.8174      86.0979       84.5858
+             20    83.2790       83.2790       83.2790       83.2790        83.2790      83.6053      82.9245       83.3580
+             30    83.6795       83.6795       83.6795       83.6795        83.6795      83.6795      83.6795       82.5135
+             40    83.0690       83.0690       83.0690       83.0690        83.0690      83.0690      83.0690       83.0690
+
+
+================================================================================
+CELL 19 COMPLETED SUCCESSFULLY
+================================================================================
+nominal_evaluations: 154
+training_only_validation_evaluations: 64
+main_70_30_test_evaluations: 90
+new_model_fits: 58
+reused_evaluations: 96
+classwise_rows: 5236
+original_weights_changed: False
+elapsed_seconds: 9916.389523299993
+
+Original HFEM weights preserved.
+Main evaluation: complete 70/30 split.
+Training-only validation reported separately.
+No one-hot encoding.
+No resampling.
+No automatic weight optimization.
+
+Elapsed minutes: 165.27
+Results saved to: HFEB_Reviewer_Revision\HFEM_Weight_Sensitivity

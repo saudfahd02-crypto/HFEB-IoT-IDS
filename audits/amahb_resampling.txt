@@ -1,0 +1,559 @@
+Saved output from the supplied notebook; not a new execution.
+
+================================================================================
+HFEB - ACTUAL AMAHB ADAPTIVE BALANCING
+================================================================================
+
+[1] AMAHB CONFIGURATION
+Imbalanced-learn version: 0.14.2
+Resampling seed: 45
+Borderline-SMOTE variant: borderline-1
+k_neighbors: 3
+m_neighbors: 10
+Neighbor algorithm: kd_tree
+Distance metric: Euclidean
+Scaling: Not applied
+One-hot encoding: Not applied
+Discrete projection: Enabled
+ROS fallback: Class-specific
+RUS replacement: False
+
+[2] DATA VERIFICATION
+Original training records: 1156174
+Original testing records: 495504
+Expected balanced records: 2273166
+Allocation verification: Passed
+Original test indices: Preserved
+Original test labels: Preserved
+
+[3] DISCRETE FEATURES
+Boolean features: ['fin_flag_number', 'syn_flag_number', 'rst_flag_number', 'psh_flag_number', 'ack_flag_number', 'ece_flag_number', 'cwr_flag_number', 'http', 'https', 'dns', 'ssh', 'tcp', 'udp', 'dhcp', 'arp', 'icmp', 'ipv', 'llc']
+Categorical features: ['protocol_type']
+Number of discrete features: 19
+Discrete projection unit tests: Passed
+
+[4] STORAGE VERIFICATION
+Estimated array storage: 0.957 GiB
+Available disk space: 118.251 GiB
+
+[5] RUNNING ACTUAL AMAHB RESAMPLING
+
+================================================================================
+AMAHB - HFEM TOP-10
+================================================================================
+
+Original training shape: (1156174, 10)
+Selected features: ['header_length', 'fin_flag_number', 'psh_flag_number', 'tot_sum', 'min', 'max', 'avg', 'tot_size', 'iat', 'magnitue']
+Discrete features in subset: ['fin_flag_number', 'psh_flag_number']
+
+Running Borderline-SMOTE...
+Eligible classes: 33
+Backdoor_Malware               | Synthetic:  22,595 | ROS:       0 | BorderlineSMOTE
+BenignTraffic                  | Synthetic:  44,800 | ROS:       0 | BorderlineSMOTE
+BrowserHijacking               | Synthetic:  22,480 | ROS:       0 | BorderlineSMOTE
+CommandInjection               | Synthetic:  22,499 | ROS:       0 | BorderlineSMOTE
+DDoS-ACK_Fragmentation         | Synthetic:  56,541 | ROS:       0 | BorderlineSMOTE
+DDoS-HTTP_Flood                | Synthetic:  21,524 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Flood                | Synthetic:  15,575 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Fragmentation        | Synthetic:  49,460 | ROS:       0 | BorderlineSMOTE
+DDoS-PSHACK_Flood              | Synthetic:  26,309 | ROS:       0 | BorderlineSMOTE
+DDoS-RSTFINFlood               | Synthetic:  48,483 | ROS:       0 | BorderlineSMOTE
+DDoS-SYN_Flood                 | Synthetic:  17,634 | ROS:       0 | BorderlineSMOTE
+DDoS-SlowLoris                 | Synthetic:  21,744 | ROS:       0 | BorderlineSMOTE
+DDoS-SynonymousIP_Flood        | Synthetic:   9,371 | ROS:       0 | BorderlineSMOTE
+DDoS-TCP_Flood                 | Synthetic:  29,884 | ROS:       0 | BorderlineSMOTE
+DDoS-UDP_Fragmentation         | Synthetic:  56,141 | ROS:       0 | BorderlineSMOTE
+DNS_Spoofing                   | Synthetic:  60,681 | ROS:       0 | BorderlineSMOTE
+DictionaryBruteForce           | Synthetic:  22,186 | ROS:       0 | BorderlineSMOTE
+DoS-HTTP_Flood                 | Synthetic:  65,184 | ROS:       0 | BorderlineSMOTE
+DoS-SYN_Flood                  | Synthetic:  23,932 | ROS:       0 | BorderlineSMOTE
+DoS-TCP_Flood                  | Synthetic:  16,466 | ROS:       0 | BorderlineSMOTE
+DoS-UDP_Flood                  | Synthetic:  13,707 | ROS:       0 | BorderlineSMOTE
+MITM-ArpSpoofing               | Synthetic:  55,277 | ROS:       0 | BorderlineSMOTE
+Mirai-greeth_flood             | Synthetic:  62,048 | ROS:       0 | BorderlineSMOTE
+Mirai-greip_flood              | Synthetic:  66,966 | ROS:       0 | BorderlineSMOTE
+Mirai-udpplain                 | Synthetic:  53,522 | ROS:       0 | BorderlineSMOTE
+Recon-HostDiscovery            | Synthetic:  62,554 | ROS:       0 | BorderlineSMOTE
+Recon-OSScan                   | Synthetic:  64,068 | ROS:       0 | BorderlineSMOTE
+Recon-PingSweep                | Synthetic:  22,616 | ROS:       0 | BorderlineSMOTE
+Recon-PortScan                 | Synthetic:  64,741 | ROS:       0 | BorderlineSMOTE
+SqlInjection                   | Synthetic:  22,504 | ROS:       0 | BorderlineSMOTE
+Uploading_Attack               | Synthetic:  22,690 | ROS:       0 | BorderlineSMOTE
+VulnerabilityScan              | Synthetic:  21,164 | ROS:       0 | BorderlineSMOTE
+XSS                            | Synthetic:  22,574 | ROS:       0 | BorderlineSMOTE
+
+Oversampling verification: Passed
+Total records after oversampling: 2364094
+Synthetic samples generated: 1207920
+ROS samples generated: 0
+
+Applying RandomUnderSampler...
+Discrete feature validity: Passed
+All 34 class targets: Passed
+Training provenance check: Passed
+
+REALIZED CLASS DISTRIBUTION
+                  Class  Original_Count  Synthetic_Samples  ROS_Samples  RUS_Removed  Target_Count  Final_Count  Target_Achieved
+       Backdoor_Malware             136              22595            0            0         22731        22731             True
+          BenignTraffic           46127              44800            0            0         90927        90927             True
+       BrowserHijacking             251              22480            0            0         22731        22731             True
+       CommandInjection             232              22499            0            0         22731        22731             True
+ DDoS-ACK_Fragmentation           11654              56541            0            0         68195        68195             True
+        DDoS-HTTP_Flood            1207              21524            0            0         22731        22731             True
+        DDoS-ICMP_Flood           75352              15575            0            0         90927        90927             True
+DDoS-ICMP_Fragmentation           18735              49460            0            0         68195        68195             True
+      DDoS-PSHACK_Flood           64618              26309            0            0         90927        90927             True
+       DDoS-RSTFINFlood           42444              48483            0            0         90927        90927             True
+         DDoS-SYN_Flood           73293              17634            0            0         90927        90927             True
+         DDoS-SlowLoris             987              21744            0            0         22731        22731             True
+DDoS-SynonymousIP_Flood          127020               9371            0            0        136391       136391             True
+         DDoS-TCP_Flood           61043              29884            0            0         90927        90927             True
+         DDoS-UDP_Flood          227319                  0            0        90928        136391       136391             True
+ DDoS-UDP_Fragmentation           12054              56141            0            0         68195        68195             True
+           DNS_Spoofing            7514              60681            0            0         68195        68195             True
+   DictionaryBruteForce             545              22186            0            0         22731        22731             True
+         DoS-HTTP_Flood            3011              65184            0            0         68195        68195             True
+          DoS-SYN_Flood           66995              23932            0            0         90927        90927             True
+          DoS-TCP_Flood           74461              16466            0            0         90927        90927             True
+          DoS-UDP_Flood          122684              13707            0            0        136391       136391             True
+       MITM-ArpSpoofing           12918              55277            0            0         68195        68195             True
+     Mirai-greeth_flood           28879              62048            0            0         90927        90927             True
+      Mirai-greip_flood           23961              66966            0            0         90927        90927             True
+         Mirai-udpplain           37405              53522            0            0         90927        90927             True
+    Recon-HostDiscovery            5641              62554            0            0         68195        68195             True
+           Recon-OSScan            4127              64068            0            0         68195        68195             True
+        Recon-PingSweep             115              22616            0            0         22731        22731             True
+         Recon-PortScan            3454              64741            0            0         68195        68195             True
+           SqlInjection             227              22504            0            0         22731        22731             True
+       Uploading_Attack              41              22690            0            0         22731        22731             True
+      VulnerabilityScan            1567              21164            0            0         22731        22731             True
+                    XSS             157              22574            0            0         22731        22731             True
+
+TOP-K RESAMPLING SUMMARY
+Top_K: 10
+Original_Training_Records: 1156174
+After_Oversampling_Records: 2364094
+Final_Training_Records: 2273166
+Original_Records_Retained: 1065246
+Synthetic_Records_Added: 1207920
+ROS_Records_Added: 0
+RUS_Records_Removed: 90928
+Number_of_Features: 10
+Number_of_Classes: 34
+Classes_Using_BorderlineSMOTE: 33
+Classes_Using_ROS: 0
+Classes_Using_RUS: 1
+Discrete_Values_Projected: 54343
+Bulk_BorderlineSMOTE_Failed: False
+Recorded_Exceptions: 0
+Recorded_Warnings: 0
+All_Targets_Achieved: True
+Final_Imbalance_Ratio: 6.000219963925916
+Bulk_SMOTE_Seconds: 513.0349674000172
+SMOTE_Retry_Seconds: 0.0
+ROS_Seconds: 0.0
+RUS_Seconds: 2.9836425999819767
+Total_Resampling_Seconds: 517.9469740999921
+
+================================================================================
+AMAHB - HFEM TOP-20
+================================================================================
+
+Original training shape: (1156174, 20)
+Selected features: ['flow_duration', 'header_length', 'protocol_type', 'rate', 'srate', 'fin_flag_number', 'syn_flag_number', 'psh_flag_number', 'syn_count', 'udp', 'icmp', 'tot_sum', 'min', 'max', 'avg', 'std', 'tot_size', 'iat', 'magnitue', 'covariance']
+Discrete features in subset: ['protocol_type', 'fin_flag_number', 'syn_flag_number', 'psh_flag_number', 'udp', 'icmp']
+
+Running Borderline-SMOTE...
+Eligible classes: 33
+Backdoor_Malware               | Synthetic:  22,595 | ROS:       0 | BorderlineSMOTE
+BenignTraffic                  | Synthetic:  44,800 | ROS:       0 | BorderlineSMOTE
+BrowserHijacking               | Synthetic:  22,480 | ROS:       0 | BorderlineSMOTE
+CommandInjection               | Synthetic:  22,499 | ROS:       0 | BorderlineSMOTE
+DDoS-ACK_Fragmentation         | Synthetic:  56,541 | ROS:       0 | BorderlineSMOTE
+DDoS-HTTP_Flood                | Synthetic:  21,524 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Flood                | Synthetic:  15,575 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Fragmentation        | Synthetic:  49,460 | ROS:       0 | BorderlineSMOTE
+DDoS-PSHACK_Flood              | Synthetic:  26,309 | ROS:       0 | BorderlineSMOTE
+DDoS-RSTFINFlood               | Synthetic:  48,483 | ROS:       0 | BorderlineSMOTE
+DDoS-SYN_Flood                 | Synthetic:  17,634 | ROS:       0 | BorderlineSMOTE
+DDoS-SlowLoris                 | Synthetic:  21,744 | ROS:       0 | BorderlineSMOTE
+DDoS-SynonymousIP_Flood        | Synthetic:   9,371 | ROS:       0 | BorderlineSMOTE
+DDoS-TCP_Flood                 | Synthetic:  29,884 | ROS:       0 | BorderlineSMOTE
+DDoS-UDP_Fragmentation         | Synthetic:  56,141 | ROS:       0 | BorderlineSMOTE
+DNS_Spoofing                   | Synthetic:  60,681 | ROS:       0 | BorderlineSMOTE
+DictionaryBruteForce           | Synthetic:  22,186 | ROS:       0 | BorderlineSMOTE
+DoS-HTTP_Flood                 | Synthetic:  65,184 | ROS:       0 | BorderlineSMOTE
+DoS-SYN_Flood                  | Synthetic:  23,932 | ROS:       0 | BorderlineSMOTE
+DoS-TCP_Flood                  | Synthetic:  16,466 | ROS:       0 | BorderlineSMOTE
+DoS-UDP_Flood                  | Synthetic:  13,707 | ROS:       0 | BorderlineSMOTE
+MITM-ArpSpoofing               | Synthetic:  55,277 | ROS:       0 | BorderlineSMOTE
+Mirai-greeth_flood             | Synthetic:  62,048 | ROS:       0 | BorderlineSMOTE
+Mirai-greip_flood              | Synthetic:  66,966 | ROS:       0 | BorderlineSMOTE
+Mirai-udpplain                 | Synthetic:  53,522 | ROS:       0 | BorderlineSMOTE
+Recon-HostDiscovery            | Synthetic:  62,554 | ROS:       0 | BorderlineSMOTE
+Recon-OSScan                   | Synthetic:  64,068 | ROS:       0 | BorderlineSMOTE
+Recon-PingSweep                | Synthetic:  22,616 | ROS:       0 | BorderlineSMOTE
+Recon-PortScan                 | Synthetic:  64,741 | ROS:       0 | BorderlineSMOTE
+SqlInjection                   | Synthetic:  22,504 | ROS:       0 | BorderlineSMOTE
+Uploading_Attack               | Synthetic:  22,690 | ROS:       0 | BorderlineSMOTE
+VulnerabilityScan              | Synthetic:  21,164 | ROS:       0 | BorderlineSMOTE
+XSS                            | Synthetic:  22,574 | ROS:       0 | BorderlineSMOTE
+
+Oversampling verification: Passed
+Total records after oversampling: 2364094
+Synthetic samples generated: 1207920
+ROS samples generated: 0
+
+Applying RandomUnderSampler...
+Discrete feature validity: Passed
+All 34 class targets: Passed
+Training provenance check: Passed
+
+REALIZED CLASS DISTRIBUTION
+                  Class  Original_Count  Synthetic_Samples  ROS_Samples  RUS_Removed  Target_Count  Final_Count  Target_Achieved
+       Backdoor_Malware             136              22595            0            0         22731        22731             True
+          BenignTraffic           46127              44800            0            0         90927        90927             True
+       BrowserHijacking             251              22480            0            0         22731        22731             True
+       CommandInjection             232              22499            0            0         22731        22731             True
+ DDoS-ACK_Fragmentation           11654              56541            0            0         68195        68195             True
+        DDoS-HTTP_Flood            1207              21524            0            0         22731        22731             True
+        DDoS-ICMP_Flood           75352              15575            0            0         90927        90927             True
+DDoS-ICMP_Fragmentation           18735              49460            0            0         68195        68195             True
+      DDoS-PSHACK_Flood           64618              26309            0            0         90927        90927             True
+       DDoS-RSTFINFlood           42444              48483            0            0         90927        90927             True
+         DDoS-SYN_Flood           73293              17634            0            0         90927        90927             True
+         DDoS-SlowLoris             987              21744            0            0         22731        22731             True
+DDoS-SynonymousIP_Flood          127020               9371            0            0        136391       136391             True
+         DDoS-TCP_Flood           61043              29884            0            0         90927        90927             True
+         DDoS-UDP_Flood          227319                  0            0        90928        136391       136391             True
+ DDoS-UDP_Fragmentation           12054              56141            0            0         68195        68195             True
+           DNS_Spoofing            7514              60681            0            0         68195        68195             True
+   DictionaryBruteForce             545              22186            0            0         22731        22731             True
+         DoS-HTTP_Flood            3011              65184            0            0         68195        68195             True
+          DoS-SYN_Flood           66995              23932            0            0         90927        90927             True
+          DoS-TCP_Flood           74461              16466            0            0         90927        90927             True
+          DoS-UDP_Flood          122684              13707            0            0        136391       136391             True
+       MITM-ArpSpoofing           12918              55277            0            0         68195        68195             True
+     Mirai-greeth_flood           28879              62048            0            0         90927        90927             True
+      Mirai-greip_flood           23961              66966            0            0         90927        90927             True
+         Mirai-udpplain           37405              53522            0            0         90927        90927             True
+    Recon-HostDiscovery            5641              62554            0            0         68195        68195             True
+           Recon-OSScan            4127              64068            0            0         68195        68195             True
+        Recon-PingSweep             115              22616            0            0         22731        22731             True
+         Recon-PortScan            3454              64741            0            0         68195        68195             True
+           SqlInjection             227              22504            0            0         22731        22731             True
+       Uploading_Attack              41              22690            0            0         22731        22731             True
+      VulnerabilityScan            1567              21164            0            0         22731        22731             True
+                    XSS             157              22574            0            0         22731        22731             True
+
+TOP-K RESAMPLING SUMMARY
+Top_K: 20
+Original_Training_Records: 1156174
+After_Oversampling_Records: 2364094
+Final_Training_Records: 2273166
+Original_Records_Retained: 1065246
+Synthetic_Records_Added: 1207920
+ROS_Records_Added: 0
+RUS_Records_Removed: 90928
+Number_of_Features: 20
+Number_of_Classes: 34
+Classes_Using_BorderlineSMOTE: 33
+Classes_Using_ROS: 0
+Classes_Using_RUS: 1
+Discrete_Values_Projected: 970615
+Bulk_BorderlineSMOTE_Failed: False
+Recorded_Exceptions: 0
+Recorded_Warnings: 0
+All_Targets_Achieved: True
+Final_Imbalance_Ratio: 6.000219963925916
+Bulk_SMOTE_Seconds: 929.801878600003
+SMOTE_Retry_Seconds: 0.0
+ROS_Seconds: 0.0
+RUS_Seconds: 3.3711611999897286
+Total_Resampling_Seconds: 935.5562226000184
+
+================================================================================
+AMAHB - HFEM TOP-30
+================================================================================
+
+Original training shape: (1156174, 30)
+Selected features: ['flow_duration', 'header_length', 'protocol_type', 'duration', 'rate', 'srate', 'fin_flag_number', 'syn_flag_number', 'psh_flag_number', 'ack_flag_number', 'ack_count', 'syn_count', 'urg_count', 'rst_count', 'tcp', 'udp', 'icmp', 'tot_sum', 'min', 'max', 'avg', 'std', 'tot_size', 'iat', 'number', 'magnitue', 'radius', 'covariance', 'variance', 'weight']
+Discrete features in subset: ['protocol_type', 'fin_flag_number', 'syn_flag_number', 'psh_flag_number', 'ack_flag_number', 'tcp', 'udp', 'icmp']
+
+Running Borderline-SMOTE...
+Eligible classes: 33
+Backdoor_Malware               | Synthetic:  22,595 | ROS:       0 | BorderlineSMOTE
+BenignTraffic                  | Synthetic:  44,800 | ROS:       0 | BorderlineSMOTE
+BrowserHijacking               | Synthetic:  22,480 | ROS:       0 | BorderlineSMOTE
+CommandInjection               | Synthetic:  22,499 | ROS:       0 | BorderlineSMOTE
+DDoS-ACK_Fragmentation         | Synthetic:  56,541 | ROS:       0 | BorderlineSMOTE
+DDoS-HTTP_Flood                | Synthetic:  21,524 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Flood                | Synthetic:  15,575 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Fragmentation        | Synthetic:  49,460 | ROS:       0 | BorderlineSMOTE
+DDoS-PSHACK_Flood              | Synthetic:  26,309 | ROS:       0 | BorderlineSMOTE
+DDoS-RSTFINFlood               | Synthetic:  48,483 | ROS:       0 | BorderlineSMOTE
+DDoS-SYN_Flood                 | Synthetic:  17,634 | ROS:       0 | BorderlineSMOTE
+DDoS-SlowLoris                 | Synthetic:  21,744 | ROS:       0 | BorderlineSMOTE
+DDoS-SynonymousIP_Flood        | Synthetic:   9,371 | ROS:       0 | BorderlineSMOTE
+DDoS-TCP_Flood                 | Synthetic:  29,884 | ROS:       0 | BorderlineSMOTE
+DDoS-UDP_Fragmentation         | Synthetic:  56,141 | ROS:       0 | BorderlineSMOTE
+DNS_Spoofing                   | Synthetic:  60,681 | ROS:       0 | BorderlineSMOTE
+DictionaryBruteForce           | Synthetic:  22,186 | ROS:       0 | BorderlineSMOTE
+DoS-HTTP_Flood                 | Synthetic:  65,184 | ROS:       0 | BorderlineSMOTE
+DoS-SYN_Flood                  | Synthetic:  23,932 | ROS:       0 | BorderlineSMOTE
+DoS-TCP_Flood                  | Synthetic:  16,466 | ROS:       0 | BorderlineSMOTE
+DoS-UDP_Flood                  | Synthetic:  13,707 | ROS:       0 | BorderlineSMOTE
+MITM-ArpSpoofing               | Synthetic:  55,277 | ROS:       0 | BorderlineSMOTE
+Mirai-greeth_flood             | Synthetic:  62,048 | ROS:       0 | BorderlineSMOTE
+Mirai-greip_flood              | Synthetic:  66,966 | ROS:       0 | BorderlineSMOTE
+Mirai-udpplain                 | Synthetic:  53,522 | ROS:       0 | BorderlineSMOTE
+Recon-HostDiscovery            | Synthetic:  62,554 | ROS:       0 | BorderlineSMOTE
+Recon-OSScan                   | Synthetic:  64,068 | ROS:       0 | BorderlineSMOTE
+Recon-PingSweep                | Synthetic:  22,616 | ROS:       0 | BorderlineSMOTE
+Recon-PortScan                 | Synthetic:  64,741 | ROS:       0 | BorderlineSMOTE
+SqlInjection                   | Synthetic:  22,504 | ROS:       0 | BorderlineSMOTE
+Uploading_Attack               | Synthetic:  22,690 | ROS:       0 | BorderlineSMOTE
+VulnerabilityScan              | Synthetic:  21,164 | ROS:       0 | BorderlineSMOTE
+XSS                            | Synthetic:  22,574 | ROS:       0 | BorderlineSMOTE
+
+Oversampling verification: Passed
+Total records after oversampling: 2364094
+Synthetic samples generated: 1207920
+ROS samples generated: 0
+
+Applying RandomUnderSampler...
+Discrete feature validity: Passed
+All 34 class targets: Passed
+Training provenance check: Passed
+
+REALIZED CLASS DISTRIBUTION
+                  Class  Original_Count  Synthetic_Samples  ROS_Samples  RUS_Removed  Target_Count  Final_Count  Target_Achieved
+       Backdoor_Malware             136              22595            0            0         22731        22731             True
+          BenignTraffic           46127              44800            0            0         90927        90927             True
+       BrowserHijacking             251              22480            0            0         22731        22731             True
+       CommandInjection             232              22499            0            0         22731        22731             True
+ DDoS-ACK_Fragmentation           11654              56541            0            0         68195        68195             True
+        DDoS-HTTP_Flood            1207              21524            0            0         22731        22731             True
+        DDoS-ICMP_Flood           75352              15575            0            0         90927        90927             True
+DDoS-ICMP_Fragmentation           18735              49460            0            0         68195        68195             True
+      DDoS-PSHACK_Flood           64618              26309            0            0         90927        90927             True
+       DDoS-RSTFINFlood           42444              48483            0            0         90927        90927             True
+         DDoS-SYN_Flood           73293              17634            0            0         90927        90927             True
+         DDoS-SlowLoris             987              21744            0            0         22731        22731             True
+DDoS-SynonymousIP_Flood          127020               9371            0            0        136391       136391             True
+         DDoS-TCP_Flood           61043              29884            0            0         90927        90927             True
+         DDoS-UDP_Flood          227319                  0            0        90928        136391       136391             True
+ DDoS-UDP_Fragmentation           12054              56141            0            0         68195        68195             True
+           DNS_Spoofing            7514              60681            0            0         68195        68195             True
+   DictionaryBruteForce             545              22186            0            0         22731        22731             True
+         DoS-HTTP_Flood            3011              65184            0            0         68195        68195             True
+          DoS-SYN_Flood           66995              23932            0            0         90927        90927             True
+          DoS-TCP_Flood           74461              16466            0            0         90927        90927             True
+          DoS-UDP_Flood          122684              13707            0            0        136391       136391             True
+       MITM-ArpSpoofing           12918              55277            0            0         68195        68195             True
+     Mirai-greeth_flood           28879              62048            0            0         90927        90927             True
+      Mirai-greip_flood           23961              66966            0            0         90927        90927             True
+         Mirai-udpplain           37405              53522            0            0         90927        90927             True
+    Recon-HostDiscovery            5641              62554            0            0         68195        68195             True
+           Recon-OSScan            4127              64068            0            0         68195        68195             True
+        Recon-PingSweep             115              22616            0            0         22731        22731             True
+         Recon-PortScan            3454              64741            0            0         68195        68195             True
+           SqlInjection             227              22504            0            0         22731        22731             True
+       Uploading_Attack              41              22690            0            0         22731        22731             True
+      VulnerabilityScan            1567              21164            0            0         22731        22731             True
+                    XSS             157              22574            0            0         22731        22731             True
+
+TOP-K RESAMPLING SUMMARY
+Top_K: 30
+Original_Training_Records: 1156174
+After_Oversampling_Records: 2364094
+Final_Training_Records: 2273166
+Original_Records_Retained: 1065246
+Synthetic_Records_Added: 1207920
+ROS_Records_Added: 0
+RUS_Records_Removed: 90928
+Number_of_Features: 30
+Number_of_Classes: 34
+Classes_Using_BorderlineSMOTE: 33
+Classes_Using_ROS: 0
+Classes_Using_RUS: 1
+Discrete_Values_Projected: 1471460
+Bulk_BorderlineSMOTE_Failed: False
+Recorded_Exceptions: 0
+Recorded_Warnings: 0
+All_Targets_Achieved: True
+Final_Imbalance_Ratio: 6.000219963925916
+Bulk_SMOTE_Seconds: 1331.046223500016
+SMOTE_Retry_Seconds: 0.0
+ROS_Seconds: 0.0
+RUS_Seconds: 3.2659310000017285
+Total_Resampling_Seconds: 1336.5444226000109
+
+================================================================================
+AMAHB - HFEM TOP-40
+================================================================================
+
+Original training shape: (1156174, 40)
+Selected features: ['flow_duration', 'header_length', 'protocol_type', 'duration', 'rate', 'srate', 'fin_flag_number', 'syn_flag_number', 'rst_flag_number', 'psh_flag_number', 'ack_flag_number', 'cwr_flag_number', 'ack_count', 'syn_count', 'fin_count', 'urg_count', 'rst_count', 'http', 'https', 'dns', 'ssh', 'tcp', 'udp', 'arp', 'icmp', 'ipv', 'llc', 'tot_sum', 'min', 'max', 'avg', 'std', 'tot_size', 'iat', 'number', 'magnitue', 'radius', 'covariance', 'variance', 'weight']
+Discrete features in subset: ['protocol_type', 'fin_flag_number', 'syn_flag_number', 'rst_flag_number', 'psh_flag_number', 'ack_flag_number', 'cwr_flag_number', 'http', 'https', 'dns', 'ssh', 'tcp', 'udp', 'arp', 'icmp', 'ipv', 'llc']
+
+Running Borderline-SMOTE...
+Eligible classes: 33
+Backdoor_Malware               | Synthetic:  22,595 | ROS:       0 | BorderlineSMOTE
+BenignTraffic                  | Synthetic:  44,800 | ROS:       0 | BorderlineSMOTE
+BrowserHijacking               | Synthetic:  22,480 | ROS:       0 | BorderlineSMOTE
+CommandInjection               | Synthetic:  22,499 | ROS:       0 | BorderlineSMOTE
+DDoS-ACK_Fragmentation         | Synthetic:  56,541 | ROS:       0 | BorderlineSMOTE
+DDoS-HTTP_Flood                | Synthetic:  21,524 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Flood                | Synthetic:  15,575 | ROS:       0 | BorderlineSMOTE
+DDoS-ICMP_Fragmentation        | Synthetic:  49,460 | ROS:       0 | BorderlineSMOTE
+DDoS-PSHACK_Flood              | Synthetic:  26,309 | ROS:       0 | BorderlineSMOTE
+DDoS-RSTFINFlood               | Synthetic:  48,483 | ROS:       0 | BorderlineSMOTE
+DDoS-SYN_Flood                 | Synthetic:  17,634 | ROS:       0 | BorderlineSMOTE
+DDoS-SlowLoris                 | Synthetic:  21,744 | ROS:       0 | BorderlineSMOTE
+DDoS-SynonymousIP_Flood        | Synthetic:   9,371 | ROS:       0 | BorderlineSMOTE
+DDoS-TCP_Flood                 | Synthetic:  29,884 | ROS:       0 | BorderlineSMOTE
+DDoS-UDP_Fragmentation         | Synthetic:  56,141 | ROS:       0 | BorderlineSMOTE
+DNS_Spoofing                   | Synthetic:  60,681 | ROS:       0 | BorderlineSMOTE
+DictionaryBruteForce           | Synthetic:  22,186 | ROS:       0 | BorderlineSMOTE
+DoS-HTTP_Flood                 | Synthetic:  65,184 | ROS:       0 | BorderlineSMOTE
+DoS-SYN_Flood                  | Synthetic:  23,932 | ROS:       0 | BorderlineSMOTE
+DoS-TCP_Flood                  | Synthetic:  16,466 | ROS:       0 | BorderlineSMOTE
+DoS-UDP_Flood                  | Synthetic:  13,707 | ROS:       0 | BorderlineSMOTE
+MITM-ArpSpoofing               | Synthetic:  55,277 | ROS:       0 | BorderlineSMOTE
+Mirai-greeth_flood             | Synthetic:  62,048 | ROS:       0 | BorderlineSMOTE
+Mirai-greip_flood              | Synthetic:  66,966 | ROS:       0 | BorderlineSMOTE
+Mirai-udpplain                 | Synthetic:  53,522 | ROS:       0 | BorderlineSMOTE
+Recon-HostDiscovery            | Synthetic:  62,554 | ROS:       0 | BorderlineSMOTE
+Recon-OSScan                   | Synthetic:  64,068 | ROS:       0 | BorderlineSMOTE
+Recon-PingSweep                | Synthetic:  22,616 | ROS:       0 | BorderlineSMOTE
+Recon-PortScan                 | Synthetic:  64,741 | ROS:       0 | BorderlineSMOTE
+SqlInjection                   | Synthetic:  22,504 | ROS:       0 | BorderlineSMOTE
+Uploading_Attack               | Synthetic:  22,690 | ROS:       0 | BorderlineSMOTE
+VulnerabilityScan              | Synthetic:  21,164 | ROS:       0 | BorderlineSMOTE
+XSS                            | Synthetic:  22,574 | ROS:       0 | BorderlineSMOTE
+
+Oversampling verification: Passed
+Total records after oversampling: 2364094
+Synthetic samples generated: 1207920
+ROS samples generated: 0
+
+Applying RandomUnderSampler...
+Discrete feature validity: Passed
+All 34 class targets: Passed
+Training provenance check: Passed
+
+REALIZED CLASS DISTRIBUTION
+                  Class  Original_Count  Synthetic_Samples  ROS_Samples  RUS_Removed  Target_Count  Final_Count  Target_Achieved
+       Backdoor_Malware             136              22595            0            0         22731        22731             True
+          BenignTraffic           46127              44800            0            0         90927        90927             True
+       BrowserHijacking             251              22480            0            0         22731        22731             True
+       CommandInjection             232              22499            0            0         22731        22731             True
+ DDoS-ACK_Fragmentation           11654              56541            0            0         68195        68195             True
+        DDoS-HTTP_Flood            1207              21524            0            0         22731        22731             True
+        DDoS-ICMP_Flood           75352              15575            0            0         90927        90927             True
+DDoS-ICMP_Fragmentation           18735              49460            0            0         68195        68195             True
+      DDoS-PSHACK_Flood           64618              26309            0            0         90927        90927             True
+       DDoS-RSTFINFlood           42444              48483            0            0         90927        90927             True
+         DDoS-SYN_Flood           73293              17634            0            0         90927        90927             True
+         DDoS-SlowLoris             987              21744            0            0         22731        22731             True
+DDoS-SynonymousIP_Flood          127020               9371            0            0        136391       136391             True
+         DDoS-TCP_Flood           61043              29884            0            0         90927        90927             True
+         DDoS-UDP_Flood          227319                  0            0        90928        136391       136391             True
+ DDoS-UDP_Fragmentation           12054              56141            0            0         68195        68195             True
+           DNS_Spoofing            7514              60681            0            0         68195        68195             True
+   DictionaryBruteForce             545              22186            0            0         22731        22731             True
+         DoS-HTTP_Flood            3011              65184            0            0         68195        68195             True
+          DoS-SYN_Flood           66995              23932            0            0         90927        90927             True
+          DoS-TCP_Flood           74461              16466            0            0         90927        90927             True
+          DoS-UDP_Flood          122684              13707            0            0        136391       136391             True
+       MITM-ArpSpoofing           12918              55277            0            0         68195        68195             True
+     Mirai-greeth_flood           28879              62048            0            0         90927        90927             True
+      Mirai-greip_flood           23961              66966            0            0         90927        90927             True
+         Mirai-udpplain           37405              53522            0            0         90927        90927             True
+    Recon-HostDiscovery            5641              62554            0            0         68195        68195             True
+           Recon-OSScan            4127              64068            0            0         68195        68195             True
+        Recon-PingSweep             115              22616            0            0         22731        22731             True
+         Recon-PortScan            3454              64741            0            0         68195        68195             True
+           SqlInjection             227              22504            0            0         22731        22731             True
+       Uploading_Attack              41              22690            0            0         22731        22731             True
+      VulnerabilityScan            1567              21164            0            0         22731        22731             True
+                    XSS             157              22574            0            0         22731        22731             True
+
+TOP-K RESAMPLING SUMMARY
+Top_K: 40
+Original_Training_Records: 1156174
+After_Oversampling_Records: 2364094
+Final_Training_Records: 2273166
+Original_Records_Retained: 1065246
+Synthetic_Records_Added: 1207920
+ROS_Records_Added: 0
+RUS_Records_Removed: 90928
+Number_of_Features: 40
+Number_of_Classes: 34
+Classes_Using_BorderlineSMOTE: 33
+Classes_Using_ROS: 0
+Classes_Using_RUS: 1
+Discrete_Values_Projected: 1891132
+Bulk_BorderlineSMOTE_Failed: False
+Recorded_Exceptions: 0
+Recorded_Warnings: 0
+All_Targets_Achieved: True
+Final_Imbalance_Ratio: 6.000219963925916
+Bulk_SMOTE_Seconds: 1717.8236144999973
+SMOTE_Retry_Seconds: 0.0
+ROS_Seconds: 0.0
+RUS_Seconds: 3.216652699979022
+Total_Resampling_Seconds: 1724.3171182000078
+
+[6] COMPLETE AMAHB RESAMPLING SUMMARY
+ Top_K  Original_Training_Records  After_Oversampling_Records  Final_Training_Records  Original_Records_Retained  Synthetic_Records_Added  ROS_Records_Added  RUS_Records_Removed  Number_of_Features  Number_of_Classes  Classes_Using_BorderlineSMOTE  Classes_Using_ROS  Classes_Using_RUS  Discrete_Values_Projected  Bulk_BorderlineSMOTE_Failed  Recorded_Exceptions  Recorded_Warnings  All_Targets_Achieved  Final_Imbalance_Ratio  Bulk_SMOTE_Seconds  SMOTE_Retry_Seconds  ROS_Seconds  RUS_Seconds  Total_Resampling_Seconds
+    10                    1156174                     2364094                 2273166                    1065246                  1207920                  0                90928                  10                 34                             33                  0                  1                      54343                        False                    0                  0                  True                 6.0002            513.0350               0.0000       0.0000       2.9836                  517.9470
+    20                    1156174                     2364094                 2273166                    1065246                  1207920                  0                90928                  20                 34                             33                  0                  1                     970615                        False                    0                  0                  True                 6.0002            929.8019               0.0000       0.0000       3.3712                  935.5562
+    30                    1156174                     2364094                 2273166                    1065246                  1207920                  0                90928                  30                 34                             33                  0                  1                    1471460                        False                    0                  0                  True                 6.0002           1331.0462               0.0000       0.0000       3.2659                 1336.5444
+    40                    1156174                     2364094                 2273166                    1065246                  1207920                  0                90928                  40                 34                             33                  0                  1                    1891132                        False                    0                  0                  True                 6.0002           1717.8236               0.0000       0.0000       3.2167                 1724.3171
+
+[7] ROS FALLBACK AUDIT
+No ROS fallback was required.
+
+[8] EXCEPTION AUDIT
+No resampling exceptions occurred.
+
+[9] VERIFY SAVED TRAINING DATASETS
+Top-10: (2273166, 10) | All class targets verified.
+Top-20: (2273166, 20) | All class targets verified.
+Top-30: (2273166, 30) | All class targets verified.
+Top-40: (2273166, 40) | All class targets verified.
+
+[10] FINAL TEST VERIFICATION
+Test records: 495504
+Test indices unchanged: Passed
+Test labels unchanged: Passed
+Test resampling: Not applied
+
+
+================================================================================
+CELL 15 COMPLETED SUCCESSFULLY
+================================================================================
+Original training records: 1,156,174
+Balanced records per feature subset: 2,273,166
+Unchanged testing records: 495,504
+Completed feature subsets: [10, 20, 30, 40]
+All class targets achieved: Yes
+One-hot encoding: No
+Discrete feature validity: Passed
+Resampling exceptions: 0
+Elapsed seconds: 4543.72
+Elapsed minutes: 75.73
+
+BALANCED DATASET DIMENSIONS
+Top-10: (2,273,166, 10)
+Top-20: (2,273,166, 20)
+Top-30: (2,273,166, 30)
+Top-40: (2,273,166, 40)
+
+No classifiers trained in this cell.
+Ready for Cell 16 - After Balancing.
+
+Results saved to: HFEB_Reviewer_Revision\AMAHB\Balanced_Training_Data
+================================================================================

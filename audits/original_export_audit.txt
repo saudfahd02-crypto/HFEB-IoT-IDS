@@ -1,0 +1,123 @@
+Saved output from the supplied notebook; not a new execution.
+
+================================================================================
+CELL 23 - FINAL REPRODUCIBILITY PACKAGE
+================================================================================
+Main results: HFEB_Reviewer_Revision
+Robustness results: HFEB_Recovery\Robustness_Analysis
+Export directory: HFEB_Final_Export
+
+[1] REQUIRED ARTIFACTS
+                       Artifact  Available  Size_MB
+  Main before-balancing results       True 0.007106
+   Main after-balancing results       True 0.007224
+ Before-balancing class reports       True 0.098497
+  After-balancing class reports       True 0.099321
+        Before/after comparison       True 0.018663
+         AMAHB class allocation       True 0.005495
+            Resampling ablation       True 0.022056
+       Class-weight interaction       True 0.000730
+        HFEM weight sensitivity       True 0.050089
+     Feature-selection ablation       True 0.013702
+         Classifier diagnostics       True 0.003874
+             Robustness results       True 0.012448
+       Robustness class reports       True 0.189107
+               Revised Table 14       True 0.000664
+               Revised Table 15       True 0.001731
+Rare-class confidence intervals       True 0.061625
+           Partition dependence       True 0.000675
+              Ranking stability       True 0.001179
+ Statistical completion summary       True 0.000405
+
+Missing required files: 0
+
+Calculating dataset SHA-256...
+
+[2] REPRODUCIBILITY AUDIT
+                                            Check  Passed                                                                                        Details
+                 Before_Balancing_All_Results.csv    True                                                                     Observed: 24; Expected: 24
+                  After_Balancing_All_Results.csv    True                                                                     Observed: 24; Expected: 24
+           Before_Balancing_Classwise_Results.csv    True                                                                   Observed: 816; Expected: 816
+            After_Balancing_Classwise_Results.csv    True                                                                   Observed: 816; Expected: 816
+              Resampling_Ablation_All_Results.csv    True                                                                     Observed: 50; Expected: 50
+               All_Weight_Sensitivity_Results.csv    True                                                                   Observed: 154; Expected: 154
+                Diagnostic_Validation_Results.csv    True                                                                     Observed: 16; Expected: 16
+                       Robustness_All_Results.csv    True                                                                     Observed: 48; Expected: 48
+                     Robustness_All_Classwise.csv    True                                                                 Observed: 1632; Expected: 1632
+                Table14_Publication_Formatted.csv    True                                                                       Observed: 6; Expected: 6
+                  Table15_Seed_Level_Macro_F1.csv    True                                                                     Observed: 24; Expected: 24
+                 Rare_Attack_Recall_Intervals.csv    True                                                                   Observed: 192; Expected: 192
+                    All 48 main prediction arrays    True                                                                            Verified arrays: 48
+                             test_true_labels.npy    True                                                                                               
+                          test_record_indices.npy    True                                                                                               
+                   Robustness seed-42 consistency    True                                                                          Matched scores: 12/12
+                  Resampling ablation consistency    True                                                                          Matched scores: 12/12
+                HFEM feature ablation consistency    True                                                                            Matched scores: 8/8
+               Classifier diagnostics consistency    True                                                                          Matched scores: 16/16
+Before/after configuration: classifier_parameters    True                                                                                               
+    Before/after configuration: software_versions    True                                                                                               
+          Before/after configuration: class_names    True                                                                                               
+        Resampling ablation classifier parameters    True                                                                                               
+     Resampling ablation shared software versions    True Compared: ['lightgbm', 'numpy', 'pandas', 'python', 'scikit_learn', 'xgboost']; Mismatches: []
+           HFEM sensitivity classifier parameters    True                                                                                               
+        HFEM sensitivity shared software versions    True Compared: ['lightgbm', 'numpy', 'pandas', 'python', 'scikit_learn', 'xgboost']; Mismatches: []
+                 Robustness classifier parameters    True                                                                                               
+              Robustness shared software versions    True             Compared: ['numpy', 'pandas', 'python', 'scikit_learn', 'xgboost']; Mismatches: []
+                Seed 35 ranking and split indices    True                                                                                               
+                        Seed 35 saved predictions    True                                                                                      Found: 12
+                Seed 42 ranking and split indices    True                                                                                               
+                        Seed 42 saved predictions    True                                                                                      Found: 12
+                Seed 45 ranking and split indices    True                                                                                               
+                        Seed 45 saved predictions    True                                                                                      Found: 12
+                Seed 50 ranking and split indices    True                                                                                               
+                        Seed 50 saved predictions    True                                                                                      Found: 12
+   Latest executable notebook explicitly supplied   False                                                                                               
+
+Passed checks: 36
+Failed or unresolved checks: 1
+
+ATTENTION: UNRESOLVED CHECKS
+                                         Check  Passed Details
+Latest executable notebook explicitly supplied   False        
+
+[3] COMPRESSING EXPERIMENTAL FILES
+Archived 100/1793 files
+Archived 200/1793 files
+Archived 300/1793 files
+Archived 400/1793 files
+Archived 500/1793 files
+Archived 600/1793 files
+Archived 700/1793 files
+Archived 800/1793 files
+Archived 900/1793 files
+Archived 1000/1793 files
+Archived 1100/1793 files
+Archived 1200/1793 files
+Archived 1300/1793 files
+Archived 1400/1793 files
+Archived 1500/1793 files
+Archived 1600/1793 files
+Archived 1700/1793 files
+
+[4] VERIFYING ZIP INTEGRITY
+
+================================================================================
+CELL 23 - REPRODUCIBILITY BACKUP CREATED
+================================================================================
+Archived files: 1794
+ZIP integrity: Passed
+ZIP size (MB): 228.71
+Main predictions verified: True
+Missing required artifacts: 0
+Failed or unresolved checks: 1
+Excluded balanced feature matrices: 10
+Elapsed seconds: 295.78
+
+FINAL ZIP FILE:
+HFEB_Final_Export\HFEB_Reproducibility_20261203_143305.zip
+
+Backup created, but unresolved checks remain.
+Inspect Reproducibility_Audit.csv before submission.
+
+The ZIP file is saved locally on your computer.
+================================================================================
