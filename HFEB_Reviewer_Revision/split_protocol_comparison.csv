@@ -1,0 +1,4 @@
+Protocol,Total_Records,Training_Records,Testing_Records,Test_Fraction,Random_Seed,Training_Classes,Testing_Classes,Paper_Test_Size_Match,Paper_Support_Matches,Support_Classes_Checked,All_Test_Checks_Match
+A_Sampled_80_20,2801229,2240983,560246,0.2,42,34,34,False,0,8,False
+B_Deduplicated_80_20,1651678,1321342,330336,0.2,42,34,34,False,0,8,False
+C_Deduplicated_70_30,1651678,1156174,495504,0.3,42,34,34,True,8,8,True

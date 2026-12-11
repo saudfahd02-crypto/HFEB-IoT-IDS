@@ -1,0 +1,9 @@
+Parameter,Value
+Sampled records before preprocessing,2801229.0
+Exact duplicate records,1149551.0
+Unique records,1651678.0
+Duplicate percentage,41.0373803783982
+Number of classes,34.0
+Original features,46.0
+Constant features,3.0
+Candidate retained features,43.0

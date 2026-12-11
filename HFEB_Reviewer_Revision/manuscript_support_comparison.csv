@@ -1,0 +1,9 @@
+Class,Manuscript,A_Sampled_80_20,B_Deduplicated_80_20,C_Deduplicated_70_30
+Backdoor_Malware,59,39,39,59
+BrowserHijacking,107,72,72,107
+DNS_Spoofing,3221,2147,2147,3221
+DictionaryBruteForce,233,156,156,233
+Recon-PingSweep,50,33,33,50
+SqlInjection,97,65,65,97
+Uploading_Attack,17,12,11,17
+XSS,68,45,45,68

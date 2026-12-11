@@ -1,0 +1,108 @@
+{
+    "method": "HFEM",
+    "fusion_equation": "0.30*MI_normalized + 0.35*RF_normalized + 0.35*XGB_normalized",
+    "proposed_weights": {
+        "MI": 0.3,
+        "RF": 0.35,
+        "XGB": 0.35
+    },
+    "equal_weights": {
+        "MI": 0.3333333333333333,
+        "RF": 0.3333333333333333,
+        "XGB": 0.3333333333333333
+    },
+    "all_feature_selection_methods": {
+        "MI_Only": {
+            "MI": 1.0,
+            "RF": 0.0,
+            "XGB": 0.0
+        },
+        "RF_Only": {
+            "MI": 0.0,
+            "RF": 1.0,
+            "XGB": 0.0
+        },
+        "XGB_Only": {
+            "MI": 0.0,
+            "RF": 0.0,
+            "XGB": 1.0
+        },
+        "Equal_Fusion": {
+            "MI": 0.3333333333333333,
+            "RF": 0.3333333333333333,
+            "XGB": 0.3333333333333333
+        },
+        "HFEM": {
+            "MI": 0.3,
+            "RF": 0.35,
+            "XGB": 0.35
+        }
+    },
+    "original_features": [
+        "flow_duration",
+        "header_length",
+        "protocol_type",
+        "duration",
+        "rate",
+        "srate",
+        "drate",
+        "fin_flag_number",
+        "syn_flag_number",
+        "rst_flag_number",
+        "psh_flag_number",
+        "ack_flag_number",
+        "ece_flag_number",
+        "cwr_flag_number",
+        "ack_count",
+        "syn_count",
+        "fin_count",
+        "urg_count",
+        "rst_count",
+        "http",
+        "https",
+        "dns",
+        "ssh",
+        "tcp",
+        "udp",
+        "dhcp",
+        "arp",
+        "icmp",
+        "ipv",
+        "llc",
+        "tot_sum",
+        "min",
+        "max",
+        "avg",
+        "std",
+        "tot_size",
+        "iat",
+        "number",
+        "magnitue",
+        "radius",
+        "covariance",
+        "variance",
+        "weight"
+    ],
+    "number_of_features": 43,
+    "main_training_records": 1156174,
+    "internal_fitting_records": 924939,
+    "internal_validation_records": 231235,
+    "final_testing_records": 495504,
+    "component_normalization": "min_max",
+    "zero_denominator_handling": "all_zeros",
+    "fused_score_renormalization": false,
+    "tie_breaking": "alphabetical_feature_name",
+    "top_k_values": [
+        10,
+        20,
+        30,
+        40
+    ],
+    "full_feature_baseline": 43,
+    "one_hot_encoding": false,
+    "resampling_applied": false,
+    "proposed_weights_status": "original_prespecified_configuration",
+    "weight_sensitivity_completed": false,
+    "final_test_used_for_weight_selection": false,
+    "rank_correlation_main_inner": 0.9987919057686501
+}

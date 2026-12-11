@@ -1,0 +1,11 @@
+Experiment,Method,Ranked_Features,Top_Feature,Maximum_Score,Minimum_Score,Mean_Score,Zero_Scores,Features_Involved_In_Ties
+Main_70_30,MI_Only,43,iat,1.0,0.0,0.20829994375234684,1,2
+Main_70_30,RF_Only,43,iat,1.0,0.0,0.11414721048294006,1,0
+Main_70_30,XGB_Only,43,fin_flag_number,1.0,0.0,0.06941876754112207,4,4
+Main_70_30,Equal_Fusion,43,iat,0.7237946508384033,0.0,0.13062197392546962,1,0
+Main_70_30,HFEM,43,iat,0.7099843833803234,0.0,0.12673807543412577,1,0
+Internal_Validation,MI_Only,43,iat,1.0,0.0,0.2078778397290041,1,2
+Internal_Validation,RF_Only,43,iat,1.0,0.0,0.11566877192952034,1,0
+Internal_Validation,XGB_Only,43,fin_flag_number,1.0,0.0,0.0708956181108041,4,4
+Internal_Validation,Equal_Fusion,43,iat,0.7252128013191331,0.0,0.13148074325644282,1,0
+Internal_Validation,HFEM,43,iat,0.7114734413850897,0.0,0.12766088843281478,1,0

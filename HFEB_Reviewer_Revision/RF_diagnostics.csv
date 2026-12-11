@@ -1,0 +1,3 @@
+Experiment,Fitting_Records,Input_Features,Ranked_Features,Number_of_Trees,Minimum_RF,Maximum_RF,Mean_RF,Importance_Sum,Normalization_Denominator,Zero_Denominator,Zero_Score_Features,Features_Involved_In_Ties,Top_Feature,Mean_Tree_Depth,Maximum_Tree_Depth,Mean_Tree_Nodes,Total_Tree_Nodes,Training_Time_Seconds
+Main_70_30,1156174,43,43,100,5.969431562030501e-09,0.2037352342388295,0.02325581395348837,0.9999999999999998,0.20373522826939794,False,0,0,iat,45.93,66,47037.94,4703794,354.444745899993
+Internal_Validation,924939,43,43,100,2.0671752483700783e-10,0.20105524924957202,0.023255813953488372,1.0,0.2010552490428545,False,0,0,iat,44.13,57,38575.28,3857528,254.23016609999468

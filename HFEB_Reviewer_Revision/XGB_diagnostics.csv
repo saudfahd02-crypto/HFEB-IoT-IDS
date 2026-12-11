@@ -1,0 +1,3 @@
+Experiment,Fitting_Records,Input_Features,Ranked_Features,Boosting_Rounds,Minimum_XGB,Maximum_XGB,Mean_XGB,Importance_Sum,Normalization_Denominator,Zero_Denominator,Zero_Score_Features,Features_Involved_In_Ties,Unused_Features,Top_Feature,Captured_Python_Warnings,Training_Time_Seconds
+Main_70_30,1156174,43,43,300,0.0,0.33500757813453674,0.023255813191035698,0.999999967214535,0.33500757813453674,False,4,4,4,fin_flag_number,0,2903.005585099978
+Internal_Validation,924939,43,43,300,0.0,0.32802891731262207,0.02325581285109619,0.9999999525971361,0.32802891731262207,False,4,4,4,fin_flag_number,0,2214.4833282000036

@@ -1,0 +1,47 @@
+Filename,Path,Test_Records,Classes,Label_Mapping,Test_Size_Match,Support_Matches,Support_Total,All_Checks_Match
+DecisionTree_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\DecisionTree_Top10_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+ExtraTrees_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\ExtraTrees_Top10_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+LightGBM_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\LightGBM_Top10_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+RandomForest_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\RandomForest_Top10_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+XGBoost_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\XGBoost_Top10_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\DecisionTree_Top30_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\RandomForest_Top30_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\XGBoost_Top30_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\DecisionTree_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\RandomForest_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\XGBoost_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\DecisionTree_Top30_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\RandomForest_Top30_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\XGBoost_Top30_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\DecisionTree_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\RandomForest_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\XGBoost_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\DecisionTree_Top30_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\RandomForest_Top30_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\XGBoost_Top30_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\DecisionTree_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\RandomForest_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\XGBoost_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+DecisionTree_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\DecisionTree_Top_30_predictions.csv,330336,34,Class names,False,0,8,False
+RandomForest_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\RandomForest_Top_30_predictions.csv,330336,34,Class names,False,0,8,False
+XGBoost_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\XGBoost_Top_30_predictions.csv,330336,34,Class names,False,0,8,False
+DecisionTree_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\DecisionTree_Top_40_predictions.csv,330336,34,Class names,False,0,8,False
+RandomForest_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\RandomForest_Top_40_predictions.csv,330336,34,Class names,False,0,8,False
+XGBoost_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\XGBoost_Top_40_predictions.csv,330336,34,Class names,False,0,8,False
+AdaBoost_Top20_predictions.csv,\newdownload\AdaBoost_Top20_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+AdaBoost_Top40_predictions.csv,\newdownload\AdaBoost_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+DecisionTree_Top30_predictions.csv,\newdownload\DecisionTree_Top30_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+DecisionTree_Top40_predictions (1).csv,\newdownload\DecisionTree_Top40_predictions (1).csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+DecisionTree_Top40_predictions.csv,\newdownload\DecisionTree_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+ExtraTrees_Top30_predictions.csv,\newdownload\ExtraTrees_Top30_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+ExtraTrees_Top40_predictions.csv,\newdownload\ExtraTrees_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+HistGradientBoosting_Top30_predictions.csv,\newdownload\HistGradientBoosting_Top30_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+LightGBM_Top10_predictions.csv,\newdownload\LightGBM_Top10_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+LightGBM_Top20_predictions.csv,\newdownload\LightGBM_Top20_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+LightGBM_Top40_predictions.csv,\newdownload\LightGBM_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+RandomForest_Top20_predictions.csv,\newdownload\RandomForest_Top20_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+RandomForest_Top30_predictions.csv,\newdownload\RandomForest_Top30_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+RandomForest_Top40_predictions.csv,\newdownload\RandomForest_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+XGBoost_Top20_predictions.csv,\newdownload\XGBoost_Top20_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+XGBoost_Top30_predictions.csv,\newdownload\XGBoost_Top30_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False
+XGBoost_Top40_predictions.csv,\newdownload\XGBoost_Top40_predictions.csv,560246,34,Numeric IDs - mapping assumed,False,0,8,False

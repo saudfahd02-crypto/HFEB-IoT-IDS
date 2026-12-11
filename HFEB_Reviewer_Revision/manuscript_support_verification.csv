@@ -1,0 +1,369 @@
+Filename,Path,Class,Manuscript_Support,Observed_Support,Match,Label_Mapping
+DecisionTree_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\DecisionTree_Top10_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+DecisionTree_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\DecisionTree_Top10_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+DecisionTree_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\DecisionTree_Top10_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+DecisionTree_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\DecisionTree_Top10_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+DecisionTree_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\DecisionTree_Top10_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+DecisionTree_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\DecisionTree_Top10_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+DecisionTree_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\DecisionTree_Top10_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+DecisionTree_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\DecisionTree_Top10_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+ExtraTrees_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\ExtraTrees_Top10_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+ExtraTrees_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\ExtraTrees_Top10_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+ExtraTrees_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\ExtraTrees_Top10_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+ExtraTrees_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\ExtraTrees_Top10_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+ExtraTrees_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\ExtraTrees_Top10_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+ExtraTrees_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\ExtraTrees_Top10_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+ExtraTrees_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\ExtraTrees_Top10_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+ExtraTrees_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\ExtraTrees_Top10_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\LightGBM_Top10_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\LightGBM_Top10_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\LightGBM_Top10_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\LightGBM_Top10_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\LightGBM_Top10_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\LightGBM_Top10_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\LightGBM_Top10_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\LightGBM_Top10_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+RandomForest_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\RandomForest_Top10_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+RandomForest_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\RandomForest_Top10_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+RandomForest_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\RandomForest_Top10_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+RandomForest_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\RandomForest_Top10_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+RandomForest_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\RandomForest_Top10_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+RandomForest_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\RandomForest_Top10_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+RandomForest_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\RandomForest_Top10_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+RandomForest_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\RandomForest_Top10_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+XGBoost_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\XGBoost_Top10_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+XGBoost_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\XGBoost_Top10_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+XGBoost_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\XGBoost_Top10_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+XGBoost_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\XGBoost_Top10_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+XGBoost_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\XGBoost_Top10_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+XGBoost_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\XGBoost_Top10_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+XGBoost_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\XGBoost_Top10_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+XGBoost_Top10_predictions.csv,\NEWAI1\phd\fahd\Model_Results\Top_10\XGBoost_Top10_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\DecisionTree_Top30_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\DecisionTree_Top30_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\DecisionTree_Top30_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\DecisionTree_Top30_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\DecisionTree_Top30_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\DecisionTree_Top30_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\DecisionTree_Top30_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\DecisionTree_Top30_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\RandomForest_Top30_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\RandomForest_Top30_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\RandomForest_Top30_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\RandomForest_Top30_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\RandomForest_Top30_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\RandomForest_Top30_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\RandomForest_Top30_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\RandomForest_Top30_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\XGBoost_Top30_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\XGBoost_Top30_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\XGBoost_Top30_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\XGBoost_Top30_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\XGBoost_Top30_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\XGBoost_Top30_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\XGBoost_Top30_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_30\XGBoost_Top30_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\DecisionTree_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\DecisionTree_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\DecisionTree_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\DecisionTree_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\DecisionTree_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\DecisionTree_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\DecisionTree_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\DecisionTree_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\RandomForest_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\RandomForest_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\RandomForest_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\RandomForest_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\RandomForest_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\RandomForest_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\RandomForest_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\RandomForest_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\XGBoost_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\XGBoost_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\XGBoost_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\XGBoost_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\XGBoost_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\XGBoost_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\XGBoost_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed35\Top_40\XGBoost_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\DecisionTree_Top30_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\DecisionTree_Top30_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\DecisionTree_Top30_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\DecisionTree_Top30_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\DecisionTree_Top30_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\DecisionTree_Top30_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\DecisionTree_Top30_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\DecisionTree_Top30_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\RandomForest_Top30_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\RandomForest_Top30_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\RandomForest_Top30_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\RandomForest_Top30_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\RandomForest_Top30_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\RandomForest_Top30_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\RandomForest_Top30_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\RandomForest_Top30_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\XGBoost_Top30_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\XGBoost_Top30_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\XGBoost_Top30_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\XGBoost_Top30_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\XGBoost_Top30_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\XGBoost_Top30_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\XGBoost_Top30_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_30\XGBoost_Top30_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\DecisionTree_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\DecisionTree_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\DecisionTree_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\DecisionTree_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\DecisionTree_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\DecisionTree_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\DecisionTree_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\DecisionTree_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\RandomForest_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\RandomForest_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\RandomForest_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\RandomForest_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\RandomForest_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\RandomForest_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\RandomForest_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\RandomForest_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\XGBoost_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\XGBoost_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\XGBoost_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\XGBoost_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\XGBoost_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\XGBoost_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\XGBoost_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed45\Top_40\XGBoost_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\DecisionTree_Top30_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\DecisionTree_Top30_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\DecisionTree_Top30_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\DecisionTree_Top30_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\DecisionTree_Top30_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\DecisionTree_Top30_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\DecisionTree_Top30_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\DecisionTree_Top30_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\RandomForest_Top30_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\RandomForest_Top30_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\RandomForest_Top30_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\RandomForest_Top30_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\RandomForest_Top30_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\RandomForest_Top30_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\RandomForest_Top30_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\RandomForest_Top30_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\XGBoost_Top30_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\XGBoost_Top30_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\XGBoost_Top30_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\XGBoost_Top30_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\XGBoost_Top30_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\XGBoost_Top30_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\XGBoost_Top30_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_30\XGBoost_Top30_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\DecisionTree_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\DecisionTree_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\DecisionTree_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\DecisionTree_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\DecisionTree_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\DecisionTree_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\DecisionTree_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\DecisionTree_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\RandomForest_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\RandomForest_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\RandomForest_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\RandomForest_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\RandomForest_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\RandomForest_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\RandomForest_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\RandomForest_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\XGBoost_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\XGBoost_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\XGBoost_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\XGBoost_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\XGBoost_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\XGBoost_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\XGBoost_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\NEWAI1\phd\fahd\Model_Results-seed50\Top_40\XGBoost_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+DecisionTree_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\DecisionTree_Top_30_predictions.csv,Recon-PingSweep,50,33,False,Class names
+DecisionTree_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\DecisionTree_Top_30_predictions.csv,XSS,68,45,False,Class names
+DecisionTree_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\DecisionTree_Top_30_predictions.csv,BrowserHijacking,107,72,False,Class names
+DecisionTree_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\DecisionTree_Top_30_predictions.csv,DictionaryBruteForce,233,156,False,Class names
+DecisionTree_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\DecisionTree_Top_30_predictions.csv,SqlInjection,97,65,False,Class names
+DecisionTree_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\DecisionTree_Top_30_predictions.csv,Backdoor_Malware,59,39,False,Class names
+DecisionTree_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\DecisionTree_Top_30_predictions.csv,Uploading_Attack,17,11,False,Class names
+DecisionTree_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\DecisionTree_Top_30_predictions.csv,DNS_Spoofing,3221,2147,False,Class names
+RandomForest_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\RandomForest_Top_30_predictions.csv,Recon-PingSweep,50,33,False,Class names
+RandomForest_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\RandomForest_Top_30_predictions.csv,XSS,68,45,False,Class names
+RandomForest_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\RandomForest_Top_30_predictions.csv,BrowserHijacking,107,72,False,Class names
+RandomForest_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\RandomForest_Top_30_predictions.csv,DictionaryBruteForce,233,156,False,Class names
+RandomForest_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\RandomForest_Top_30_predictions.csv,SqlInjection,97,65,False,Class names
+RandomForest_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\RandomForest_Top_30_predictions.csv,Backdoor_Malware,59,39,False,Class names
+RandomForest_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\RandomForest_Top_30_predictions.csv,Uploading_Attack,17,11,False,Class names
+RandomForest_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\RandomForest_Top_30_predictions.csv,DNS_Spoofing,3221,2147,False,Class names
+XGBoost_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\XGBoost_Top_30_predictions.csv,Recon-PingSweep,50,33,False,Class names
+XGBoost_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\XGBoost_Top_30_predictions.csv,XSS,68,45,False,Class names
+XGBoost_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\XGBoost_Top_30_predictions.csv,BrowserHijacking,107,72,False,Class names
+XGBoost_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\XGBoost_Top_30_predictions.csv,DictionaryBruteForce,233,156,False,Class names
+XGBoost_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\XGBoost_Top_30_predictions.csv,SqlInjection,97,65,False,Class names
+XGBoost_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\XGBoost_Top_30_predictions.csv,Backdoor_Malware,59,39,False,Class names
+XGBoost_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\XGBoost_Top_30_predictions.csv,Uploading_Attack,17,11,False,Class names
+XGBoost_Top_30_predictions.csv,\NEWAI1\phd\fahd\Top_30\XGBoost_Top_30_predictions.csv,DNS_Spoofing,3221,2147,False,Class names
+DecisionTree_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\DecisionTree_Top_40_predictions.csv,Recon-PingSweep,50,33,False,Class names
+DecisionTree_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\DecisionTree_Top_40_predictions.csv,XSS,68,45,False,Class names
+DecisionTree_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\DecisionTree_Top_40_predictions.csv,BrowserHijacking,107,72,False,Class names
+DecisionTree_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\DecisionTree_Top_40_predictions.csv,DictionaryBruteForce,233,156,False,Class names
+DecisionTree_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\DecisionTree_Top_40_predictions.csv,SqlInjection,97,65,False,Class names
+DecisionTree_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\DecisionTree_Top_40_predictions.csv,Backdoor_Malware,59,39,False,Class names
+DecisionTree_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\DecisionTree_Top_40_predictions.csv,Uploading_Attack,17,11,False,Class names
+DecisionTree_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\DecisionTree_Top_40_predictions.csv,DNS_Spoofing,3221,2147,False,Class names
+RandomForest_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\RandomForest_Top_40_predictions.csv,Recon-PingSweep,50,33,False,Class names
+RandomForest_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\RandomForest_Top_40_predictions.csv,XSS,68,45,False,Class names
+RandomForest_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\RandomForest_Top_40_predictions.csv,BrowserHijacking,107,72,False,Class names
+RandomForest_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\RandomForest_Top_40_predictions.csv,DictionaryBruteForce,233,156,False,Class names
+RandomForest_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\RandomForest_Top_40_predictions.csv,SqlInjection,97,65,False,Class names
+RandomForest_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\RandomForest_Top_40_predictions.csv,Backdoor_Malware,59,39,False,Class names
+RandomForest_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\RandomForest_Top_40_predictions.csv,Uploading_Attack,17,11,False,Class names
+RandomForest_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\RandomForest_Top_40_predictions.csv,DNS_Spoofing,3221,2147,False,Class names
+XGBoost_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\XGBoost_Top_40_predictions.csv,Recon-PingSweep,50,33,False,Class names
+XGBoost_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\XGBoost_Top_40_predictions.csv,XSS,68,45,False,Class names
+XGBoost_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\XGBoost_Top_40_predictions.csv,BrowserHijacking,107,72,False,Class names
+XGBoost_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\XGBoost_Top_40_predictions.csv,DictionaryBruteForce,233,156,False,Class names
+XGBoost_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\XGBoost_Top_40_predictions.csv,SqlInjection,97,65,False,Class names
+XGBoost_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\XGBoost_Top_40_predictions.csv,Backdoor_Malware,59,39,False,Class names
+XGBoost_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\XGBoost_Top_40_predictions.csv,Uploading_Attack,17,11,False,Class names
+XGBoost_Top_40_predictions.csv,\NEWAI1\phd\fahd\Top_40\XGBoost_Top_40_predictions.csv,DNS_Spoofing,3221,2147,False,Class names
+AdaBoost_Top20_predictions.csv,\newdownload\AdaBoost_Top20_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+AdaBoost_Top20_predictions.csv,\newdownload\AdaBoost_Top20_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+AdaBoost_Top20_predictions.csv,\newdownload\AdaBoost_Top20_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+AdaBoost_Top20_predictions.csv,\newdownload\AdaBoost_Top20_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+AdaBoost_Top20_predictions.csv,\newdownload\AdaBoost_Top20_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+AdaBoost_Top20_predictions.csv,\newdownload\AdaBoost_Top20_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+AdaBoost_Top20_predictions.csv,\newdownload\AdaBoost_Top20_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+AdaBoost_Top20_predictions.csv,\newdownload\AdaBoost_Top20_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+AdaBoost_Top40_predictions.csv,\newdownload\AdaBoost_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+AdaBoost_Top40_predictions.csv,\newdownload\AdaBoost_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+AdaBoost_Top40_predictions.csv,\newdownload\AdaBoost_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+AdaBoost_Top40_predictions.csv,\newdownload\AdaBoost_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+AdaBoost_Top40_predictions.csv,\newdownload\AdaBoost_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+AdaBoost_Top40_predictions.csv,\newdownload\AdaBoost_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+AdaBoost_Top40_predictions.csv,\newdownload\AdaBoost_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+AdaBoost_Top40_predictions.csv,\newdownload\AdaBoost_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\newdownload\DecisionTree_Top30_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\newdownload\DecisionTree_Top30_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\newdownload\DecisionTree_Top30_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\newdownload\DecisionTree_Top30_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\newdownload\DecisionTree_Top30_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\newdownload\DecisionTree_Top30_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\newdownload\DecisionTree_Top30_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+DecisionTree_Top30_predictions.csv,\newdownload\DecisionTree_Top30_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions (1).csv,\newdownload\DecisionTree_Top40_predictions (1).csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions (1).csv,\newdownload\DecisionTree_Top40_predictions (1).csv,XSS,68,45,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions (1).csv,\newdownload\DecisionTree_Top40_predictions (1).csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions (1).csv,\newdownload\DecisionTree_Top40_predictions (1).csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions (1).csv,\newdownload\DecisionTree_Top40_predictions (1).csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions (1).csv,\newdownload\DecisionTree_Top40_predictions (1).csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions (1).csv,\newdownload\DecisionTree_Top40_predictions (1).csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions (1).csv,\newdownload\DecisionTree_Top40_predictions (1).csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\newdownload\DecisionTree_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\newdownload\DecisionTree_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\newdownload\DecisionTree_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\newdownload\DecisionTree_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\newdownload\DecisionTree_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\newdownload\DecisionTree_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\newdownload\DecisionTree_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+DecisionTree_Top40_predictions.csv,\newdownload\DecisionTree_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+ExtraTrees_Top30_predictions.csv,\newdownload\ExtraTrees_Top30_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+ExtraTrees_Top30_predictions.csv,\newdownload\ExtraTrees_Top30_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+ExtraTrees_Top30_predictions.csv,\newdownload\ExtraTrees_Top30_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+ExtraTrees_Top30_predictions.csv,\newdownload\ExtraTrees_Top30_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+ExtraTrees_Top30_predictions.csv,\newdownload\ExtraTrees_Top30_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+ExtraTrees_Top30_predictions.csv,\newdownload\ExtraTrees_Top30_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+ExtraTrees_Top30_predictions.csv,\newdownload\ExtraTrees_Top30_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+ExtraTrees_Top30_predictions.csv,\newdownload\ExtraTrees_Top30_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+ExtraTrees_Top40_predictions.csv,\newdownload\ExtraTrees_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+ExtraTrees_Top40_predictions.csv,\newdownload\ExtraTrees_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+ExtraTrees_Top40_predictions.csv,\newdownload\ExtraTrees_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+ExtraTrees_Top40_predictions.csv,\newdownload\ExtraTrees_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+ExtraTrees_Top40_predictions.csv,\newdownload\ExtraTrees_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+ExtraTrees_Top40_predictions.csv,\newdownload\ExtraTrees_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+ExtraTrees_Top40_predictions.csv,\newdownload\ExtraTrees_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+ExtraTrees_Top40_predictions.csv,\newdownload\ExtraTrees_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+HistGradientBoosting_Top30_predictions.csv,\newdownload\HistGradientBoosting_Top30_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+HistGradientBoosting_Top30_predictions.csv,\newdownload\HistGradientBoosting_Top30_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+HistGradientBoosting_Top30_predictions.csv,\newdownload\HistGradientBoosting_Top30_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+HistGradientBoosting_Top30_predictions.csv,\newdownload\HistGradientBoosting_Top30_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+HistGradientBoosting_Top30_predictions.csv,\newdownload\HistGradientBoosting_Top30_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+HistGradientBoosting_Top30_predictions.csv,\newdownload\HistGradientBoosting_Top30_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+HistGradientBoosting_Top30_predictions.csv,\newdownload\HistGradientBoosting_Top30_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+HistGradientBoosting_Top30_predictions.csv,\newdownload\HistGradientBoosting_Top30_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\newdownload\LightGBM_Top10_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\newdownload\LightGBM_Top10_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\newdownload\LightGBM_Top10_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\newdownload\LightGBM_Top10_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\newdownload\LightGBM_Top10_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\newdownload\LightGBM_Top10_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\newdownload\LightGBM_Top10_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+LightGBM_Top10_predictions.csv,\newdownload\LightGBM_Top10_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+LightGBM_Top20_predictions.csv,\newdownload\LightGBM_Top20_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+LightGBM_Top20_predictions.csv,\newdownload\LightGBM_Top20_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+LightGBM_Top20_predictions.csv,\newdownload\LightGBM_Top20_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+LightGBM_Top20_predictions.csv,\newdownload\LightGBM_Top20_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+LightGBM_Top20_predictions.csv,\newdownload\LightGBM_Top20_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+LightGBM_Top20_predictions.csv,\newdownload\LightGBM_Top20_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+LightGBM_Top20_predictions.csv,\newdownload\LightGBM_Top20_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+LightGBM_Top20_predictions.csv,\newdownload\LightGBM_Top20_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+LightGBM_Top40_predictions.csv,\newdownload\LightGBM_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+LightGBM_Top40_predictions.csv,\newdownload\LightGBM_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+LightGBM_Top40_predictions.csv,\newdownload\LightGBM_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+LightGBM_Top40_predictions.csv,\newdownload\LightGBM_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+LightGBM_Top40_predictions.csv,\newdownload\LightGBM_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+LightGBM_Top40_predictions.csv,\newdownload\LightGBM_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+LightGBM_Top40_predictions.csv,\newdownload\LightGBM_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+LightGBM_Top40_predictions.csv,\newdownload\LightGBM_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+RandomForest_Top20_predictions.csv,\newdownload\RandomForest_Top20_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+RandomForest_Top20_predictions.csv,\newdownload\RandomForest_Top20_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+RandomForest_Top20_predictions.csv,\newdownload\RandomForest_Top20_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+RandomForest_Top20_predictions.csv,\newdownload\RandomForest_Top20_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+RandomForest_Top20_predictions.csv,\newdownload\RandomForest_Top20_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+RandomForest_Top20_predictions.csv,\newdownload\RandomForest_Top20_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+RandomForest_Top20_predictions.csv,\newdownload\RandomForest_Top20_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+RandomForest_Top20_predictions.csv,\newdownload\RandomForest_Top20_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\newdownload\RandomForest_Top30_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\newdownload\RandomForest_Top30_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\newdownload\RandomForest_Top30_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\newdownload\RandomForest_Top30_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\newdownload\RandomForest_Top30_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\newdownload\RandomForest_Top30_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\newdownload\RandomForest_Top30_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+RandomForest_Top30_predictions.csv,\newdownload\RandomForest_Top30_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\newdownload\RandomForest_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\newdownload\RandomForest_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\newdownload\RandomForest_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\newdownload\RandomForest_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\newdownload\RandomForest_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\newdownload\RandomForest_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\newdownload\RandomForest_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+RandomForest_Top40_predictions.csv,\newdownload\RandomForest_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+XGBoost_Top20_predictions.csv,\newdownload\XGBoost_Top20_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+XGBoost_Top20_predictions.csv,\newdownload\XGBoost_Top20_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+XGBoost_Top20_predictions.csv,\newdownload\XGBoost_Top20_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+XGBoost_Top20_predictions.csv,\newdownload\XGBoost_Top20_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+XGBoost_Top20_predictions.csv,\newdownload\XGBoost_Top20_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+XGBoost_Top20_predictions.csv,\newdownload\XGBoost_Top20_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+XGBoost_Top20_predictions.csv,\newdownload\XGBoost_Top20_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+XGBoost_Top20_predictions.csv,\newdownload\XGBoost_Top20_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\newdownload\XGBoost_Top30_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\newdownload\XGBoost_Top30_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\newdownload\XGBoost_Top30_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\newdownload\XGBoost_Top30_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\newdownload\XGBoost_Top30_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\newdownload\XGBoost_Top30_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\newdownload\XGBoost_Top30_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+XGBoost_Top30_predictions.csv,\newdownload\XGBoost_Top30_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\newdownload\XGBoost_Top40_predictions.csv,Recon-PingSweep,50,33,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\newdownload\XGBoost_Top40_predictions.csv,XSS,68,45,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\newdownload\XGBoost_Top40_predictions.csv,BrowserHijacking,107,72,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\newdownload\XGBoost_Top40_predictions.csv,DictionaryBruteForce,233,156,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\newdownload\XGBoost_Top40_predictions.csv,SqlInjection,97,65,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\newdownload\XGBoost_Top40_predictions.csv,Backdoor_Malware,59,39,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\newdownload\XGBoost_Top40_predictions.csv,Uploading_Attack,17,12,False,Numeric IDs - mapping assumed
+XGBoost_Top40_predictions.csv,\newdownload\XGBoost_Top40_predictions.csv,DNS_Spoofing,3221,2147,False,Numeric IDs - mapping assumed

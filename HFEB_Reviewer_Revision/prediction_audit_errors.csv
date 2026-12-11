@@ -1,0 +1,41 @@
+Path,Reason
+\2\AI_env\Lib\site-packages\statsmodels\gam\tests\results\prediction_from_mgcv.csv,True-label column not found
+\NEWAI\Lib\site-packages\statsmodels\gam\tests\results\prediction_from_mgcv.csv,True-label column not found
+\NEWAI1\ccle$gdsc\best_models_from_xy_predictions.csv,Invalid numeric class IDs
+\NEWAI1\ccle$gdsc\complex_cnn_predictions.csv,Invalid numeric class IDs
+\NEWAI1\ccle$gdsc\complex_seen_predictions.csv,Invalid numeric class IDs
+\NEWAI1\ccle$gdsc\drug_discovery_predictions.csv,True-label column not found
+\NEWAI1\ccle$gdsc\drug_repositioning_threshold_output\sample_level_predictions_with_threshold.csv,True-label column not found
+\NEWAI1\ccle$gdsc\fnn_feature_selected_predictions.csv,Invalid numeric class IDs
+\NEWAI1\ccle$gdsc\fnn_predictions.csv,Invalid numeric class IDs
+\NEWAI1\ccle$gdsc\fnn_test_predictions.csv,True-label column not found
+\NEWAI1\ccle$gdsc\fnn_validation_predictions.csv,True-label column not found
+\NEWAI1\ccle$gdsc\lodo_predictions_fuzzy.csv,Invalid numeric class IDs
+\NEWAI1\ccle$gdsc\lodo_predictions_fuzzy_keras.csv,Invalid numeric class IDs
+\NEWAI1\ccle$gdsc\new_sensitive_drug_repositioning_output\sample_level_sensitive_resistant_predictions.csv,True-label column not found
+\NEWAI1\ccle$gdsc\optimized_seen_predictions.csv,Invalid numeric class IDs
+\NEWAI1\ccle$gdsc\predictions_cell_std.csv,Invalid numeric class IDs
+\NEWAI1\ccle$gdsc\predictions_complex_dnn_all_features_cell_split.csv,Invalid numeric class IDs
+\NEWAI1\ccle$gdsc\predictions_drug_std.csv,Invalid numeric class IDs
+\NEWAI1\ccle$gdsc\seen_multimodal_predictions.csv,Invalid numeric class IDs
+\NEWAI1\ccle$gdsc\xgb_or_hgb_predictions.csv,Invalid numeric class IDs
+\NEWAI1\drug\new\integration\CTRP2\multiomics_per_cell_predictions.csv,True-label column not found
+\NEWAI1\lamya\rossman\rossmann_report_assets\validation_predictions_all_models.csv,True-label column not found
+\NEWAI1\lamya\wolmart\walmart_report_assets\validation_predictions_all_models.csv,True-label column not found
+\NEWAI1\Lib\site-packages\statsmodels\gam\tests\results\prediction_from_mgcv.csv,True-label column not found
+\NEWAI1\uplink code\dataset deeplearning\stageB_variable_rich_huge_dataset\dnn_model\predictions\test_predictions_RMSE_MAE_R2_sample.csv,True-label column not found
+\NEWAI1\uplink code\dataset deeplearning\stageB_variable_rich_huge_dataset\eda_ml_baseline\predictions\best_classifier_test_predictions.csv,True-label column not found
+\NEWAI1\uplink code\dataset deeplearning\stageB_variable_rich_huge_dataset\eda_ml_baseline\predictions\best_regressor_test_power_predictions.csv,True-label column not found
+\NEWAI1\uplink code\dataset deeplearning\stageB_variable_rich_huge_dataset\stageF_ai_joint_kpi_evaluation\predictions\ai_surrogate_KPI_predictions.csv,True-label column not found
+\NEWAI1\uplink code\dataset deeplearning\stageB_variable_rich_huge_dataset\stageG2_deep_adaptive_joint_kpi_count_head_modified\predictions\stageG2_test_prediction_sample.csv,True-label column not found
+\NEWAI1\uplink code\dataset deeplearning\stageB_variable_rich_huge_dataset\stageG_deep_adaptive_joint_kpi_optimizer\predictions\stageG_test_prediction_sample.csv,True-label column not found
+\NEWAI1\جدري القرود\controlled_aug_classweighted_test_predictions.csv,Unable to parse string 'Chickenpox' at position 0
+\NEWAI1\جدري القرود\controlled_aug_trainsplit_test_predictions.csv,Unable to parse string 'Chickenpox' at position 0
+\NEWAI1\جدري القرود\controlled_aug_trainsplit_val_predictions.csv,Unable to parse string 'Measles' at position 0
+\NEWAI1\جدري القرود\convnext_base_test_predictions.csv,Unable to parse string 'Chickenpox' at position 0
+\NEWAI1\جدري القرود\efficientb3_test_predictions.csv,Unable to parse string 'Chickenpox' at position 0
+\NEWAI1\جدري القرود\evaluation_outputs\test_predictions.csv,Unable to parse string 'Chickenpox' at position 0
+\NEWAI1\جدري القرود\experiment1_report\correct_predictions.csv,Unable to parse string 'Cowpox' at position 0
+\NEWAI1\جدري القرود\experiment1_report\test_predictions.csv,Unable to parse string 'Chickenpox' at position 0
+\NEWAI1\جدري القرود\experiment1_report\wrong_predictions.csv,Unable to parse string 'Chickenpox' at position 0
+\NEWAI1\جدري القرود\tta_evaluation_outputs\tta_ensemble_predictions.csv,Unable to parse string 'Chickenpox' at position 0
