@@ -1,0 +1,198 @@
+ ================================================================================
+HFEB - AMAHB CLASS-TIER ALLOCATION
+================================================================================
+
+[1] AMAHB CONFIGURATION
+Resampling random state: 45
+Extreme minority threshold: 0.01
+Minority threshold: 0.1
+Medium threshold: 0.5
+
+Target fractions:
+Extreme minority: 0.1
+Minority: 0.3
+Medium: 0.4
+Majority: 0.6
+
+Planned Borderline-SMOTE configuration:
+Variant: borderline-1
+k_neighbors: 3
+m_neighbors: 10
+Integer rounding: Floor
+
+[2] DATA VERIFICATION
+Original training records: 1156174
+Original testing records: 495504
+Number of training classes: 34
+Number of testing classes: 34
+Train-test index overlap: 0
+Original test indices preserved: Passed
+Original test labels preserved: Passed
+Before-balancing experiments: 24
+
+[3] AMAHB UNIT TESTS
+Extreme minority boundary: Passed
+Minority boundary: Passed
+Medium boundary: Passed
+Majority boundary: Passed
+Target preservation: Passed
+Oversampling action: Passed
+Undersampling action: Passed
+
+[4] ORIGINAL MAXIMUM CLASS
+Largest class: DDoS-UDP_Flood
+Maximum class count: 227319
+
+Integer tier target counts:
+Extreme Minority: 22,731
+Minority: 68,195
+Medium: 90,927
+Majority: 136,391
+
+[5] COMPLETE AMAHB CLASS ALLOCATION
+ Class_ID                   Class  Original_Count  Relative_Frequency             Tier  Target_Count Planned_Action  Samples_To_Add  Samples_To_Remove
+        0        Backdoor_Malware             136            0.000598 Extreme Minority         22731   Oversampling           22595                  0
+        1           BenignTraffic           46127            0.202917           Medium         90927   Oversampling           44800                  0
+        2        BrowserHijacking             251            0.001104 Extreme Minority         22731   Oversampling           22480                  0
+        3        CommandInjection             232            0.001021 Extreme Minority         22731   Oversampling           22499                  0
+        4  DDoS-ACK_Fragmentation           11654            0.051267         Minority         68195   Oversampling           56541                  0
+        5         DDoS-HTTP_Flood            1207            0.005310 Extreme Minority         22731   Oversampling           21524                  0
+        6         DDoS-ICMP_Flood           75352            0.331481           Medium         90927   Oversampling           15575                  0
+        7 DDoS-ICMP_Fragmentation           18735            0.082417         Minority         68195   Oversampling           49460                  0
+        8       DDoS-PSHACK_Flood           64618            0.284261           Medium         90927   Oversampling           26309                  0
+        9        DDoS-RSTFINFlood           42444            0.186716           Medium         90927   Oversampling           48483                  0
+       10          DDoS-SYN_Flood           73293            0.322424           Medium         90927   Oversampling           17634                  0
+       11          DDoS-SlowLoris             987            0.004342 Extreme Minority         22731   Oversampling           21744                  0
+       12 DDoS-SynonymousIP_Flood          127020            0.558774         Majority        136391   Oversampling            9371                  0
+       13          DDoS-TCP_Flood           61043            0.268535           Medium         90927   Oversampling           29884                  0
+       14          DDoS-UDP_Flood          227319            1.000000         Majority        136391  Undersampling               0              90928
+       15  DDoS-UDP_Fragmentation           12054            0.053027         Minority         68195   Oversampling           56141                  0
+       16            DNS_Spoofing            7514            0.033055         Minority         68195   Oversampling           60681                  0
+       17    DictionaryBruteForce             545            0.002398 Extreme Minority         22731   Oversampling           22186                  0
+       18          DoS-HTTP_Flood            3011            0.013246         Minority         68195   Oversampling           65184                  0
+       19           DoS-SYN_Flood           66995            0.294718           Medium         90927   Oversampling           23932                  0
+       20           DoS-TCP_Flood           74461            0.327562           Medium         90927   Oversampling           16466                  0
+       21           DoS-UDP_Flood          122684            0.539700         Majority        136391   Oversampling           13707                  0
+       22        MITM-ArpSpoofing           12918            0.056828         Minority         68195   Oversampling           55277                  0
+       23      Mirai-greeth_flood           28879            0.127042           Medium         90927   Oversampling           62048                  0
+       24       Mirai-greip_flood           23961            0.105407           Medium         90927   Oversampling           66966                  0
+       25          Mirai-udpplain           37405            0.164548           Medium         90927   Oversampling           53522                  0
+       26     Recon-HostDiscovery            5641            0.024815         Minority         68195   Oversampling           62554                  0
+       27            Recon-OSScan            4127            0.018155         Minority         68195   Oversampling           64068                  0
+       28         Recon-PingSweep             115            0.000506 Extreme Minority         22731   Oversampling           22616                  0
+       29          Recon-PortScan            3454            0.015195         Minority         68195   Oversampling           64741                  0
+       30            SqlInjection             227            0.000999 Extreme Minority         22731   Oversampling           22504                  0
+       31        Uploading_Attack              41            0.000180 Extreme Minority         22731   Oversampling           22690                  0
+       32       VulnerabilityScan            1567            0.006893 Extreme Minority         22731   Oversampling           21164                  0
+       33                     XSS             157            0.000691 Extreme Minority         22731   Oversampling           22574                  0
+
+[6] AMAHB TIER SUMMARY
+            Tier  Number_of_Classes  Original_Count  Target_Count  Samples_To_Add  Samples_To_Remove  Net_Change  Target_Change_Percent
+Extreme Minority                 11            5465        250041          244576                  0      244576              4475.3156
+        Minority                  9           79108        613755          534647                  0      534647               675.8444
+          Medium                 11          594578       1000197          405619                  0      405619                68.2196
+        Majority                  3          477023        409173           23078              90928      -67850               -14.2236
+
+[7] OVERSAMPLING STRATEGY
+Backdoor_Malware                     136 ->     22,731 | Add:     22,595
+BenignTraffic                     46,127 ->     90,927 | Add:     44,800
+BrowserHijacking                     251 ->     22,731 | Add:     22,480
+CommandInjection                     232 ->     22,731 | Add:     22,499
+DDoS-ACK_Fragmentation            11,654 ->     68,195 | Add:     56,541
+DDoS-HTTP_Flood                    1,207 ->     22,731 | Add:     21,524
+DDoS-ICMP_Flood                   75,352 ->     90,927 | Add:     15,575
+DDoS-ICMP_Fragmentation           18,735 ->     68,195 | Add:     49,460
+DDoS-PSHACK_Flood                 64,618 ->     90,927 | Add:     26,309
+DDoS-RSTFINFlood                  42,444 ->     90,927 | Add:     48,483
+DDoS-SYN_Flood                    73,293 ->     90,927 | Add:     17,634
+DDoS-SlowLoris                       987 ->     22,731 | Add:     21,744
+DDoS-SynonymousIP_Flood          127,020 ->    136,391 | Add:      9,371
+DDoS-TCP_Flood                    61,043 ->     90,927 | Add:     29,884
+DDoS-UDP_Fragmentation            12,054 ->     68,195 | Add:     56,141
+DNS_Spoofing                       7,514 ->     68,195 | Add:     60,681
+DictionaryBruteForce                 545 ->     22,731 | Add:     22,186
+DoS-HTTP_Flood                     3,011 ->     68,195 | Add:     65,184
+DoS-SYN_Flood                     66,995 ->     90,927 | Add:     23,932
+DoS-TCP_Flood                     74,461 ->     90,927 | Add:     16,466
+DoS-UDP_Flood                    122,684 ->    136,391 | Add:     13,707
+MITM-ArpSpoofing                  12,918 ->     68,195 | Add:     55,277
+Mirai-greeth_flood                28,879 ->     90,927 | Add:     62,048
+Mirai-greip_flood                 23,961 ->     90,927 | Add:     66,966
+Mirai-udpplain                    37,405 ->     90,927 | Add:     53,522
+Recon-HostDiscovery                5,641 ->     68,195 | Add:     62,554
+Recon-OSScan                       4,127 ->     68,195 | Add:     64,068
+Recon-PingSweep                      115 ->     22,731 | Add:     22,616
+Recon-PortScan                     3,454 ->     68,195 | Add:     64,741
+SqlInjection                         227 ->     22,731 | Add:     22,504
+Uploading_Attack                      41 ->     22,731 | Add:     22,690
+VulnerabilityScan                  1,567 ->     22,731 | Add:     21,164
+XSS                                  157 ->     22,731 | Add:     22,574
+
+[8] UNDERSAMPLING STRATEGY
+DDoS-UDP_Flood                   227,319 ->    136,391 | Remove:     90,928
+
+[9] GLOBAL AMAHB TARGET DISTRIBUTION
+Original training total: 1,156,174
+Target training total: 2,273,166
+Planned samples to add: 1,207,920
+Planned samples to remove: 90,928
+Net increase: 1,116,992
+Training expansion: 96.6111%
+Classes requiring oversampling: 33
+Classes requiring undersampling: 1
+Classes unchanged: 0
+
+Original imbalance ratio: 5544.365854
+Target imbalance ratio: 6.00022
+Unchanged testing records: 495,504
+
+[10] EXPECTED TARGET VERIFICATION
+All expected training targets: Passed
+
+[11] MAJORITY CLASS AUDIT
+                  Class  Original_Count  Relative_Frequency  Target_Count Planned_Action  Samples_To_Add  Samples_To_Remove
+DDoS-SynonymousIP_Flood          127020            0.558774        136391   Oversampling            9371                  0
+         DDoS-UDP_Flood          227319            1.000000        136391  Undersampling               0              90928
+          DoS-UDP_Flood          122684            0.539700        136391   Oversampling           13707                  0
+
+[12] SELECTED RARE-ATTACK TARGETS
+               Class             Tier  Original_Count  Target_Count  Samples_To_Add  Target_to_Original_Ratio
+    Backdoor_Malware Extreme Minority             136         22731           22595                  167.1397
+    BrowserHijacking Extreme Minority             251         22731           22480                   90.5618
+    CommandInjection Extreme Minority             232         22731           22499                   97.9784
+DictionaryBruteForce Extreme Minority             545         22731           22186                   41.7083
+     Recon-PingSweep Extreme Minority             115         22731           22616                  197.6609
+        SqlInjection Extreme Minority             227         22731           22504                  100.1366
+    Uploading_Attack Extreme Minority              41         22731           22690                  554.4146
+                 XSS Extreme Minority             157         22731           22574                  144.7834
+
+[13] HFEM SUBSET RESAMPLING PLANS
+Top-10: Training 1,156,174 -> 2,273,166 | Test: 495,504
+Top-20: Training 1,156,174 -> 2,273,166 | Test: 495,504
+Top-30: Training 1,156,174 -> 2,273,166 | Test: 495,504
+Top-40: Training 1,156,174 -> 2,273,166 | Test: 495,504
+
+================================================================================
+CELL 14 COMPLETED SUCCESSFULLY
+================================================================================
+Original training records: 1,156,174
+Target training records: 2,273,166
+Testing records: 495,504
+Original maximum class count: 227,319
+Number of classes: 34
+Classes requiring oversampling: 33
+Classes requiring undersampling: 1
+Planned samples to add: 1,207,920
+Planned samples to remove: 90,928
+Target imbalance ratio: 6.0002
+Top-K plans: [10, 20, 30, 40]
+Elapsed seconds: 3.17
+
+No synthetic samples generated yet.
+No original training samples removed yet.
+No classifier training performed.
+No one-hot encoding.
+Original 30% test partition preserved.
+
+Results saved to: /content/HFEB_Reviewer_Revision/AMAHB
+================================================================================

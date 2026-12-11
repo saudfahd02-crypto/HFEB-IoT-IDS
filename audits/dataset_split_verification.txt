@@ -1,0 +1,1084 @@
+ ===========================================================================
+HFEB - ORIGINAL SPLIT VERIFICATION
+===========================================================================
+
+[1] DATASET VERIFICATION
+Original sampled records: 2,801,229
+Duplicate records: 1,149,551
+Unique records: 1,651,678
+
+---------------------------------------------------------------------------
+PROTOCOL: A_Sampled_80_20
+---------------------------------------------------------------------------
+Total records: 2,801,229
+Training records: 2,240,983
+Testing records: 560,246
+Training classes: 34
+Testing classes: 34
+Matched manuscript class supports: 0/8
+Test size matches manuscript: False
+
+---------------------------------------------------------------------------
+PROTOCOL: B_Deduplicated_80_20
+---------------------------------------------------------------------------
+Total records: 1,651,678
+Training records: 1,321,342
+Testing records: 330,336
+Training classes: 34
+Testing classes: 34
+Matched manuscript class supports: 0/8
+Test size matches manuscript: False
+
+---------------------------------------------------------------------------
+PROTOCOL: C_Deduplicated_70_30
+---------------------------------------------------------------------------
+Total records: 1,651,678
+Training records: 1,156,174
+Testing records: 495,504
+Training classes: 34
+Testing classes: 34
+Matched manuscript class supports: 8/8
+Test size matches manuscript: True
+
+[2] EXPERIMENTAL PROTOCOL COMPARISON
+
+  
+    
+
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+
+
+  
+    
+      
+      Protocol
+      Total_Records
+      Training_Records
+      Testing_Records
+      Test_Fraction
+      Random_Seed
+      Training_Classes
+      Testing_Classes
+      Paper_Test_Size_Match
+      Paper_Support_Matches
+      Support_Classes_Checked
+      All_Test_Checks_Match
+    
+  
+  
+    
+      0
+      A_Sampled_80_20
+      2801229
+      2240983
+      560246
+      0.2
+      42
+      34
+      34
+      False
+      0
+      8
+      False
+    
+    
+      1
+      B_Deduplicated_80_20
+      1651678
+      1321342
+      330336
+      0.2
+      42
+      34
+      34
+      False
+      0
+      8
+      False
+    
+    
+      2
+      C_Deduplicated_70_30
+      1651678
+      1156174
+      495504
+      0.3
+      42
+      34
+      34
+      True
+      8
+      8
+      True
+    
+  
+
+
+    
+
+  
+    
+
+  
+    
+  
+    
+
+  
+    .colab-df-container {
+      display:flex;
+      gap: 12px;
+    }
+
+    .colab-df-convert {
+      background-color: #E8F0FE;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      fill: #1967D2;
+      height: 32px;
+      padding: 0 0 0 0;
+      width: 32px;
+    }
+
+    .colab-df-convert:hover {
+      background-color: #E2EBFA;
+      box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);
+      fill: #174EA6;
+    }
+
+    .colab-df-buttons div {
+      margin-bottom: 4px;
+    }
+
+    [theme=dark] .colab-df-convert {
+      background-color: #3B4455;
+      fill: #D2E3FC;
+    }
+
+    [theme=dark] .colab-df-convert:hover {
+      background-color: #434B5C;
+      box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+      filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));
+      fill: #FFFFFF;
+    }
+  
+
+    
+      const buttonEl =
+        document.querySelector('#df-a465ec16-2a5c-4463-a986-8be07581d221 button.colab-df-convert');
+      buttonEl.style.display =
+        google.colab.kernel.accessAllowed ? 'block' : 'none';
+
+      async function convertToInteractive(key) {
+        const element = document.querySelector('#df-a465ec16-2a5c-4463-a986-8be07581d221');
+        const dataTable =
+          await google.colab.kernel.invokeFunction('convertToInteractive',
+                                                    [key], {});
+        if (!dataTable) return;
+
+        const docLinkHtml = 'Like what you see? Visit the ' +
+          '<a target="_blank" href=https://colab.research.google.com/notebooks/data_table.ipynb>data table notebook</a>'
+          + ' to learn more about interactive tables.';
+        element.innerHTML = '';
+        dataTable['output_type'] = 'display_data';
+        await google.colab.output.renderOutput(dataTable, element);
+        const docLink = document.createElement('div');
+        docLink.innerHTML = docLinkHtml;
+        element.appendChild(docLink);
+      }
+    
+  
+
+
+  
+    
+      .colab-df-generate {
+        background-color: #E8F0FE;
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        display: none;
+        fill: #1967D2;
+        height: 32px;
+        padding: 0 0 0 0;
+        width: 32px;
+      }
+
+      .colab-df-generate:hover {
+        background-color: #E2EBFA;
+        box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);
+        fill: #174EA6;
+      }
+
+      [theme=dark] .colab-df-generate {
+        background-color: #3B4455;
+        fill: #D2E3FC;
+      }
+
+      [theme=dark] .colab-df-generate:hover {
+        background-color: #434B5C;
+        box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+        filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));
+        fill: #FFFFFF;
+      }
+    
+    
+
+  
+    
+  
+    
+    
+      (() => {
+      const buttonEl =
+        document.querySelector('#id_ae2d5da3-bf2b-46aa-9a4e-cbfbf6ff637a button.colab-df-generate');
+      buttonEl.style.display =
+        google.colab.kernel.accessAllowed ? 'block' : 'none';
+
+      buttonEl.onclick = () => {
+        google.colab.notebook.generateWithVariable('split_summary');
+      }
+      })();
+    
+  
+
+    
+  
+
+[3] MANUSCRIPT CLASS SUPPORT COMPARISON
+
+  
+    
+
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+
+
+  
+    
+      Protocol
+      Manuscript
+      A_Sampled_80_20
+      B_Deduplicated_80_20
+      C_Deduplicated_70_30
+    
+    
+      Class
+      
+      
+      
+      
+    
+  
+  
+    
+      Backdoor_Malware
+      59
+      39
+      39
+      59
+    
+    
+      BrowserHijacking
+      107
+      72
+      72
+      107
+    
+    
+      DNS_Spoofing
+      3221
+      2147
+      2147
+      3221
+    
+    
+      DictionaryBruteForce
+      233
+      156
+      156
+      233
+    
+    
+      Recon-PingSweep
+      50
+      33
+      33
+      50
+    
+    
+      SqlInjection
+      97
+      65
+      65
+      97
+    
+    
+      Uploading_Attack
+      17
+      12
+      11
+      17
+    
+    
+      XSS
+      68
+      45
+      45
+      68
+    
+  
+
+
+    
+
+  
+    
+
+  
+    
+  
+    
+
+  
+    .colab-df-container {
+      display:flex;
+      gap: 12px;
+    }
+
+    .colab-df-convert {
+      background-color: #E8F0FE;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      fill: #1967D2;
+      height: 32px;
+      padding: 0 0 0 0;
+      width: 32px;
+    }
+
+    .colab-df-convert:hover {
+      background-color: #E2EBFA;
+      box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);
+      fill: #174EA6;
+    }
+
+    .colab-df-buttons div {
+      margin-bottom: 4px;
+    }
+
+    [theme=dark] .colab-df-convert {
+      background-color: #3B4455;
+      fill: #D2E3FC;
+    }
+
+    [theme=dark] .colab-df-convert:hover {
+      background-color: #434B5C;
+      box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+      filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));
+      fill: #FFFFFF;
+    }
+  
+
+    
+      const buttonEl =
+        document.querySelector('#df-671c206f-56ad-47e5-b6c6-883b281a6203 button.colab-df-convert');
+      buttonEl.style.display =
+        google.colab.kernel.accessAllowed ? 'block' : 'none';
+
+      async function convertToInteractive(key) {
+        const element = document.querySelector('#df-671c206f-56ad-47e5-b6c6-883b281a6203');
+        const dataTable =
+          await google.colab.kernel.invokeFunction('convertToInteractive',
+                                                    [key], {});
+        if (!dataTable) return;
+
+        const docLinkHtml = 'Like what you see? Visit the ' +
+          '<a target="_blank" href=https://colab.research.google.com/notebooks/data_table.ipynb>data table notebook</a>'
+          + ' to learn more about interactive tables.';
+        element.innerHTML = '';
+        dataTable['output_type'] = 'display_data';
+        await google.colab.output.renderOutput(dataTable, element);
+        const docLink = document.createElement('div');
+        docLink.innerHTML = docLinkHtml;
+        element.appendChild(docLink);
+      }
+    
+  
+
+
+  
+    
+      .colab-df-generate {
+        background-color: #E8F0FE;
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        display: none;
+        fill: #1967D2;
+        height: 32px;
+        padding: 0 0 0 0;
+        width: 32px;
+      }
+
+      .colab-df-generate:hover {
+        background-color: #E2EBFA;
+        box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);
+        fill: #174EA6;
+      }
+
+      [theme=dark] .colab-df-generate {
+        background-color: #3B4455;
+        fill: #D2E3FC;
+      }
+
+      [theme=dark] .colab-df-generate:hover {
+        background-color: #434B5C;
+        box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+        filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));
+        fill: #FFFFFF;
+      }
+    
+    
+
+  
+    
+  
+    
+    
+      (() => {
+      const buttonEl =
+        document.querySelector('#id_98c0c9e7-ef6d-4ee7-9677-70ac6b0d4d55 button.colab-df-generate');
+      buttonEl.style.display =
+        google.colab.kernel.accessAllowed ? 'block' : 'none';
+
+      buttonEl.onclick = () => {
+        google.colab.notebook.generateWithVariable('support_pivot');
+      }
+      })();
+    
+  
+
+    
+  
+
+[4] CANDIDATE 70/30 CLASS DISTRIBUTION
+
+  
+    
+
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+
+
+  
+    
+      
+      Class
+      Total_Count
+      Training_Count
+      Testing_Count
+    
+  
+  
+    
+      0
+      Backdoor_Malware
+      195
+      136
+      59
+    
+    
+      1
+      BenignTraffic
+      65896
+      46127
+      19769
+    
+    
+      2
+      BrowserHijacking
+      358
+      251
+      107
+    
+    
+      3
+      CommandInjection
+      332
+      232
+      100
+    
+    
+      4
+      DDoS-ACK_Fragmentation
+      16648
+      11654
+      4994
+    
+    
+      5
+      DDoS-HTTP_Flood
+      1724
+      1207
+      517
+    
+    
+      6
+      DDoS-ICMP_Flood
+      107646
+      75352
+      32294
+    
+    
+      7
+      DDoS-ICMP_Fragmentation
+      26764
+      18735
+      8029
+    
+    
+      8
+      DDoS-PSHACK_Flood
+      92311
+      64618
+      27693
+    
+    
+      9
+      DDoS-RSTFINFlood
+      60634
+      42444
+      18190
+    
+    
+      10
+      DDoS-SYN_Flood
+      104704
+      73293
+      31411
+    
+    
+      11
+      DDoS-SlowLoris
+      1410
+      987
+      423
+    
+    
+      12
+      DDoS-SynonymousIP_Flood
+      181457
+      127020
+      54437
+    
+    
+      13
+      DDoS-TCP_Flood
+      87204
+      61043
+      26161
+    
+    
+      14
+      DDoS-UDP_Flood
+      324742
+      227319
+      97423
+    
+    
+      15
+      DDoS-UDP_Fragmentation
+      17220
+      12054
+      5166
+    
+    
+      16
+      DNS_Spoofing
+      10735
+      7514
+      3221
+    
+    
+      17
+      DictionaryBruteForce
+      778
+      545
+      233
+    
+    
+      18
+      DoS-HTTP_Flood
+      4301
+      3011
+      1290
+    
+    
+      19
+      DoS-SYN_Flood
+      95707
+      66995
+      28712
+    
+    
+      20
+      DoS-TCP_Flood
+      106373
+      74461
+      31912
+    
+    
+      21
+      DoS-UDP_Flood
+      175263
+      122684
+      52579
+    
+    
+      22
+      MITM-ArpSpoofing
+      18454
+      12918
+      5536
+    
+    
+      23
+      Mirai-greeth_flood
+      41256
+      28879
+      12377
+    
+    
+      24
+      Mirai-greip_flood
+      34230
+      23961
+      10269
+    
+    
+      25
+      Mirai-udpplain
+      53436
+      37405
+      16031
+    
+    
+      26
+      Recon-HostDiscovery
+      8059
+      5641
+      2418
+    
+    
+      27
+      Recon-OSScan
+      5896
+      4127
+      1769
+    
+    
+      28
+      Recon-PingSweep
+      165
+      115
+      50
+    
+    
+      29
+      Recon-PortScan
+      4934
+      3454
+      1480
+    
+    
+      30
+      SqlInjection
+      324
+      227
+      97
+    
+    
+      31
+      Uploading_Attack
+      58
+      41
+      17
+    
+    
+      32
+      VulnerabilityScan
+      2239
+      1567
+      672
+    
+    
+      33
+      XSS
+      225
+      157
+      68
+    
+  
+
+
+    
+
+  
+    
+
+  
+    
+  
+    
+
+  
+    .colab-df-container {
+      display:flex;
+      gap: 12px;
+    }
+
+    .colab-df-convert {
+      background-color: #E8F0FE;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      fill: #1967D2;
+      height: 32px;
+      padding: 0 0 0 0;
+      width: 32px;
+    }
+
+    .colab-df-convert:hover {
+      background-color: #E2EBFA;
+      box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);
+      fill: #174EA6;
+    }
+
+    .colab-df-buttons div {
+      margin-bottom: 4px;
+    }
+
+    [theme=dark] .colab-df-convert {
+      background-color: #3B4455;
+      fill: #D2E3FC;
+    }
+
+    [theme=dark] .colab-df-convert:hover {
+      background-color: #434B5C;
+      box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+      filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));
+      fill: #FFFFFF;
+    }
+  
+
+    
+      const buttonEl =
+        document.querySelector('#df-9a92628d-171d-441a-8f9d-542f807a3b38 button.colab-df-convert');
+      buttonEl.style.display =
+        google.colab.kernel.accessAllowed ? 'block' : 'none';
+
+      async function convertToInteractive(key) {
+        const element = document.querySelector('#df-9a92628d-171d-441a-8f9d-542f807a3b38');
+        const dataTable =
+          await google.colab.kernel.invokeFunction('convertToInteractive',
+                                                    [key], {});
+        if (!dataTable) return;
+
+        const docLinkHtml = 'Like what you see? Visit the ' +
+          '<a target="_blank" href=https://colab.research.google.com/notebooks/data_table.ipynb>data table notebook</a>'
+          + ' to learn more about interactive tables.';
+        element.innerHTML = '';
+        dataTable['output_type'] = 'display_data';
+        await google.colab.output.renderOutput(dataTable, element);
+        const docLink = document.createElement('div');
+        docLink.innerHTML = docLinkHtml;
+        element.appendChild(docLink);
+      }
+    
+  
+
+
+  
+    
+      .colab-df-generate {
+        background-color: #E8F0FE;
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        display: none;
+        fill: #1967D2;
+        height: 32px;
+        padding: 0 0 0 0;
+        width: 32px;
+      }
+
+      .colab-df-generate:hover {
+        background-color: #E2EBFA;
+        box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);
+        fill: #174EA6;
+      }
+
+      [theme=dark] .colab-df-generate {
+        background-color: #3B4455;
+        fill: #D2E3FC;
+      }
+
+      [theme=dark] .colab-df-generate:hover {
+        background-color: #434B5C;
+        box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+        filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));
+        fill: #FFFFFF;
+      }
+    
+    
+
+  
+    
+  
+    
+    
+      (() => {
+      const buttonEl =
+        document.querySelector('#id_b8a2015d-16d5-4e8a-9390-60bf1f199849 button.colab-df-generate');
+      buttonEl.style.display =
+        google.colab.kernel.accessAllowed ? 'block' : 'none';
+
+      buttonEl.onclick = () => {
+        google.colab.notebook.generateWithVariable('candidate_distribution');
+      }
+      })();
+    
+  
+
+    
+  
+
+[5] VERIFICATION CONCLUSION
+The following protocols match the reported test size and selected class supports:
+
+  
+    
+
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+
+
+  
+    
+      
+      Protocol
+      Total_Records
+      Training_Records
+      Testing_Records
+      Test_Fraction
+      Random_Seed
+      Training_Classes
+      Testing_Classes
+      Paper_Test_Size_Match
+      Paper_Support_Matches
+      Support_Classes_Checked
+      All_Test_Checks_Match
+    
+  
+  
+    
+      2
+      C_Deduplicated_70_30
+      1651678
+      1156174
+      495504
+      0.3
+      42
+      34
+      34
+      True
+      8
+      8
+      True
+    
+  
+
+
+    
+
+  
+    
+
+  
+    
+  
+    
+
+  
+    .colab-df-container {
+      display:flex;
+      gap: 12px;
+    }
+
+    .colab-df-convert {
+      background-color: #E8F0FE;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      fill: #1967D2;
+      height: 32px;
+      padding: 0 0 0 0;
+      width: 32px;
+    }
+
+    .colab-df-convert:hover {
+      background-color: #E2EBFA;
+      box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);
+      fill: #174EA6;
+    }
+
+    .colab-df-buttons div {
+      margin-bottom: 4px;
+    }
+
+    [theme=dark] .colab-df-convert {
+      background-color: #3B4455;
+      fill: #D2E3FC;
+    }
+
+    [theme=dark] .colab-df-convert:hover {
+      background-color: #434B5C;
+      box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+      filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));
+      fill: #FFFFFF;
+    }
+  
+
+    
+      const buttonEl =
+        document.querySelector('#df-a323f435-63e5-497b-9061-9a5565f913c8 button.colab-df-convert');
+      buttonEl.style.display =
+        google.colab.kernel.accessAllowed ? 'block' : 'none';
+
+      async function convertToInteractive(key) {
+        const element = document.querySelector('#df-a323f435-63e5-497b-9061-9a5565f913c8');
+        const dataTable =
+          await google.colab.kernel.invokeFunction('convertToInteractive',
+                                                    [key], {});
+        if (!dataTable) return;
+
+        const docLinkHtml = 'Like what you see? Visit the ' +
+          '<a target="_blank" href=https://colab.research.google.com/notebooks/data_table.ipynb>data table notebook</a>'
+          + ' to learn more about interactive tables.';
+        element.innerHTML = '';
+        dataTable['output_type'] = 'display_data';
+        await google.colab.output.renderOutput(dataTable, element);
+        const docLink = document.createElement('div');
+        docLink.innerHTML = docLinkHtml;
+        element.appendChild(docLink);
+      }
+    
+  
+
+
+  
+    
+      .colab-df-generate {
+        background-color: #E8F0FE;
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        display: none;
+        fill: #1967D2;
+        height: 32px;
+        padding: 0 0 0 0;
+        width: 32px;
+      }
+
+      .colab-df-generate:hover {
+        background-color: #E2EBFA;
+        box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);
+        fill: #174EA6;
+      }
+
+      [theme=dark] .colab-df-generate {
+        background-color: #3B4455;
+        fill: #D2E3FC;
+      }
+
+      [theme=dark] .colab-df-generate:hover {
+        background-color: #434B5C;
+        box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+        filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));
+        fill: #FFFFFF;
+      }
+    
+    
+
+  
+    
+  
+    
+    
+      (() => {
+      const buttonEl =
+        document.querySelector('#id_46deb5f5-0bfa-4b16-aa68-ea968b8b22ad button.colab-df-generate');
+      buttonEl.style.display =
+        google.colab.kernel.accessAllowed ? 'block' : 'none';
+
+      buttonEl.onclick = () => {
+        google.colab.notebook.generateWithVariable('matching_protocols');
+      }
+      })();
+    
+  
+
+    
+  
+WARNING: Matching counts do not prove historical record-level identity or reproduce the published model results.
+
+===========================================================================
+CELL 4 COMPLETED
+No models were trained.
+Original dataframe remains unchanged.
+No final experimental protocol has been selected.
+Results saved to: /content/HFEB_Reviewer_Revision
+===========================================================================

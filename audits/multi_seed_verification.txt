@@ -1,0 +1,212 @@
+================================================================================
+CELL 22 - STATISTICAL ANALYSIS
+================================================================================
+Input directory: D:\content\drive\MyDrive\HFEB_Recovery\Robustness_Analysis
+Output directory: D:\content\drive\MyDrive\HFEB_Recovery\Robustness_Analysis\Statistical_Analysis
+
+[1] EXPERIMENT COMPLETION
+Overall results: 48
+Class-wise results: 1632
+All configurations available: Passed
+
+[2] PREDICTION INTEGRITY
+Verified prediction arrays: 48
+All confusion matrices and metrics: Passed
+
+[3] REVISED TABLE 15
+SEED-LEVEL MACRO-F1 RESULTS
+  Classifier  Top_K  Seed  Macro_F1_Before  Macro_F1_After  Delta_Macro_F1_pp
+DecisionTree     30    35          83.9500         85.3030             1.3530
+DecisionTree     30    42          84.2976         86.1595             1.8619
+DecisionTree     30    45          84.5531         86.4328             1.8798
+DecisionTree     30    50          83.3608         85.9867             2.6259
+DecisionTree     40    35          84.5781         85.2223             0.6442
+DecisionTree     40    42          84.6628         86.6375             1.9747
+DecisionTree     40    45          84.7045         86.2545             1.5500
+DecisionTree     40    50          83.5395         86.1159             2.5764
+RandomForest     30    35          81.9834         82.2136             0.2302
+RandomForest     30    42          83.6795         82.8249            -0.8547
+RandomForest     30    45          83.9408         83.2932            -0.6476
+RandomForest     30    50          82.9939         83.9075             0.9136
+RandomForest     40    35          82.1069         82.1440             0.0372
+RandomForest     40    42          83.0690         83.0087            -0.0603
+RandomForest     40    45          82.7889         82.8957             0.1069
+RandomForest     40    50          82.9043         83.0713             0.1670
+     XGBoost     30    35          75.1773         83.5193             8.3420
+     XGBoost     30    42          74.6762         84.6725             9.9963
+     XGBoost     30    45          74.9964         83.7676             8.7713
+     XGBoost     30    50          75.2729         84.4385             9.1655
+     XGBoost     40    35          75.5666         83.8368             8.2702
+     XGBoost     40    42          75.5313         84.8471             9.3157
+     XGBoost     40    45          75.6081         84.8278             9.2197
+     XGBoost     40    50          75.6534         84.9244             9.2709
+
+[4] REVISED TABLE 14
+DESCRIPTIVE ROBUSTNESS SUMMARY
+  Classifier  Top_K   Metric  Seeds  Before_Mean  Before_SD  After_Mean  After_SD  Mean_Difference_pp  SD_Difference_pp  Median_Difference_pp  Minimum_Difference_pp  Maximum_Difference_pp  Improved_Seeds  Decreased_Seeds  Unchanged_Seeds
+DecisionTree     30 Macro_F1      4      84.0404     0.5161     85.9705    0.4814              1.9302            0.5242                1.8709                 1.3530                 2.6259               4                0                0
+DecisionTree     40 Macro_F1      4      84.3712     0.5570     86.0575    0.5990              1.6863            0.8124                1.7623                 0.6442                 2.5764               4                0                0
+RandomForest     30 Macro_F1      4      83.1494     0.8739     83.0598    0.7174             -0.0896            0.8176               -0.2087                -0.8547                 0.9136               2                2                0
+RandomForest     40 Macro_F1      4      82.7173     0.4229     82.7799    0.4301              0.0627            0.0977                0.0720                -0.0603                 0.1670               3                1                0
+     XGBoost     30 Macro_F1      4      75.0307     0.2627     84.0995    0.5447              9.0688            0.7039                8.9684                 8.3420                 9.9963               4                0                0
+     XGBoost     40 Macro_F1      4      75.5899     0.0527     84.6090    0.5165              9.0191            0.5008                9.2453                 8.2702                 9.3157               4                0                0
+
+Improved Macro-F1 comparisons: 21
+Decreased Macro-F1 comparisons: 3
+
+PUBLICATION-READY TABLE 14
+  Classifier Feature subset Before AMAHB (%)  After AMAHB (%) Paired difference (pp) Observed range (pp) Improved seeds
+DecisionTree         Top-30 84.0404 ± 0.5161 85.9705 ± 0.4814       +1.9302 ± 0.5242  +1.3530 to +2.6259            4/4
+DecisionTree         Top-40 84.3712 ± 0.5570 86.0575 ± 0.5990       +1.6863 ± 0.8124  +0.6442 to +2.5764            4/4
+RandomForest         Top-30 83.1494 ± 0.8739 83.0598 ± 0.7174       -0.0896 ± 0.8176  -0.8547 to +0.9136            2/4
+RandomForest         Top-40 82.7173 ± 0.4229 82.7799 ± 0.4301       +0.0627 ± 0.0977  -0.0603 to +0.1670            3/4
+     XGBoost         Top-30 75.0307 ± 0.2627 84.0995 ± 0.5447       +9.0688 ± 0.7039  +8.3420 to +9.9963            4/4
+     XGBoost         Top-40 75.5899 ± 0.0527 84.6090 ± 0.5165       +9.0191 ± 0.5008  +8.2702 to +9.3157            4/4
+
+[5] PARTITION DEPENDENCE
+ Seed_A  Seed_B  Shared_Training_Records  Training_Overlap_Percent  Shared_Test_Records  Test_Overlap_Percent  Test_Jaccard  Train_A_Test_B_Overlap  Train_B_Test_A_Overlap
+     35      42                   809112                   69.9819               148442               29.9578        0.1762                  347062                  347062
+     35      45                   809169                   69.9868               148499               29.9693        0.1763                  347005                  347005
+     35      50                   809826                   70.0436               149156               30.1019        0.1772                  346348                  346348
+     42      45                   808926                   69.9658               148256               29.9202        0.1759                  347248                  347248
+     42      50                   809089                   69.9799               148419               29.9531        0.1761                  347085                  347085
+     45      50                   809572                   70.0216               148902               30.0506        0.1768                  346602                  346602
+
+These are overlapping random holdouts.
+They are not independent external datasets.
+No conventional paired t-test is performed.
+
+[6] RARE-ATTACK ROBUSTNESS
+  Classifier  Top_K                Class  Number_of_Seeds  Minimum_Test_Support  Maximum_Test_Support  Mean_Recall_Before  SD_Recall_Before  Mean_Recall_After  SD_Recall_After  Mean_Recall_Gain_pp  Minimum_Recall_Gain_pp  Maximum_Recall_Gain_pp
+DecisionTree     30     Backdoor_Malware                4                    59                    59             61.4407            4.2373            58.4746           5.6214              -2.9661                 -6.7797                  3.3898
+DecisionTree     30     BrowserHijacking                4                   107                   107             51.4019            2.9554            53.2710           4.7654               1.8692                 -0.9346                  6.5421
+DecisionTree     30     CommandInjection                4                   100                   100             63.5000            1.7321            63.2500           1.2583              -0.2500                 -1.0000                  0.0000
+DecisionTree     30 DictionaryBruteForce                4                   233                   233             56.5451            2.3605            56.9742           2.0546               0.4292                 -0.8584                  3.0043
+DecisionTree     30      Recon-PingSweep                4                    50                    50             46.5000            4.4347            43.0000           6.0000              -3.5000                 -8.0000                  0.0000
+DecisionTree     30         SqlInjection                4                    97                    97             54.1237            1.3309            52.5773           1.8822              -1.5464                 -5.1546                  1.0309
+DecisionTree     30     Uploading_Attack                4                    17                    17             47.0588           14.4088            50.0000          12.2451               2.9412                  0.0000                 11.7647
+DecisionTree     30                  XSS                4                    68                    68             51.8382            9.3298            52.5735           6.8320               0.7353                 -2.9412                  7.3529
+DecisionTree     40     Backdoor_Malware                4                    59                    59             61.0169            3.6614            58.8983           5.7685              -2.1186                 -5.0847                  3.3898
+DecisionTree     40     BrowserHijacking                4                   107                   107             50.9346            4.1446            53.2710           3.6596               2.3364                 -0.9346                  4.6729
+DecisionTree     40     CommandInjection                4                   100                   100             63.5000            1.9149            63.7500           2.2174               0.2500                 -1.0000                  1.0000
+DecisionTree     40 DictionaryBruteForce                4                   233                   233             61.2661            2.7453            60.7296           2.9003              -0.5365                 -3.0043                  4.7210
+DecisionTree     40      Recon-PingSweep                4                    50                    50             45.5000            4.4347            42.5000           6.8069              -3.0000                 -6.0000                  0.0000
+DecisionTree     40         SqlInjection                4                    97                    97             54.1237            0.5952            53.0928           2.7276              -1.0309                 -4.1237                  2.0619
+DecisionTree     40     Uploading_Attack                4                    17                    17             47.0588           14.4088            50.0000          12.2451               2.9412                  0.0000                 11.7647
+DecisionTree     40                  XSS                4                    68                    68             52.9412           10.6723            52.5735           7.9080              -0.3676                 -5.8824                  8.8235
+RandomForest     30     Backdoor_Malware                4                    59                    59             36.8644            4.6674            22.8814           6.2658             -13.9831                -18.6441                 -1.6949
+RandomForest     30     BrowserHijacking                4                   107                   107             20.3271            3.2710            32.4766           9.6636              12.1495                  6.5421                 21.4953
+RandomForest     30     CommandInjection                4                   100                   100             59.2500            3.5940            61.5000           3.6968               2.2500                 -2.0000                  9.0000
+RandomForest     30 DictionaryBruteForce                4                   233                   233             25.8584            2.0546            34.4421           5.6437               8.5837                  3.4335                 15.8798
+RandomForest     30      Recon-PingSweep                4                    50                    50              5.0000            2.5820             6.5000           5.9722               1.5000                 -2.0000                  8.0000
+RandomForest     30         SqlInjection                4                    97                    97             20.1031            5.6152             6.1856           2.9159             -13.9175                -21.6495                 -6.1856
+RandomForest     30     Uploading_Attack                4                    17                    17             50.0000           12.2451            50.0000          12.2451               0.0000                  0.0000                  0.0000
+RandomForest     30                  XSS                4                    68                    68             45.5882            4.3293            50.3676           8.4372               4.7794                  1.4706                 11.7647
+RandomForest     40     Backdoor_Malware                4                    59                    59             33.8983            3.6614            19.9153           7.2407             -13.9831                -23.7288                 -3.3898
+RandomForest     40     BrowserHijacking                4                   107                   107             17.7570            4.2487            31.5421           7.2943              13.7850                  4.6729                 17.7570
+RandomForest     40     CommandInjection                4                   100                   100             58.7500            3.8622            63.0000           2.9439               4.2500                  0.0000                  9.0000
+RandomForest     40 DictionaryBruteForce                4                   233                   233             28.5408            0.8218            34.8712           2.1423               6.3305                  3.8627                  9.4421
+RandomForest     40      Recon-PingSweep                4                    50                    50              4.5000            4.1231             4.5000           3.4157               0.0000                 -6.0000                  4.0000
+RandomForest     40         SqlInjection                4                    97                    97             15.7216            1.2972             4.8969           2.9611             -10.8247                -12.3711                 -8.2474
+RandomForest     40     Uploading_Attack                4                    17                    17             47.0588            8.3189            50.0000          12.2451               2.9412                  0.0000                 11.7647
+RandomForest     40                  XSS                4                    68                    68             47.0588            4.6504            50.0000           8.9049               2.9412                  0.0000                 10.2941
+     XGBoost     30     Backdoor_Malware                4                    59                    59              5.0847            2.3970            32.2034           7.1909              27.1186                 18.6441                 35.5932
+     XGBoost     30     BrowserHijacking                4                   107                   107             17.0561            2.9921            36.9159           5.3688              19.8598                 17.7570                 24.2991
+     XGBoost     30     CommandInjection                4                   100                   100             18.5000            4.0415            56.7500           1.8930              38.2500                 34.0000                 43.0000
+     XGBoost     30 DictionaryBruteForce                4                   233                   233             37.5536            3.2403            50.5365           3.0625              12.9828                  8.1545                 19.3133
+     XGBoost     30      Recon-PingSweep                4                    50                    50              2.0000            0.0000            31.5000          14.7309              29.5000                 12.0000                 46.0000
+     XGBoost     30         SqlInjection                4                    97                    97              3.6082            1.3309            35.3093           0.9870              31.7010                 29.8969                 32.9897
+     XGBoost     30     Uploading_Attack                4                    17                    17              0.0000            0.0000            47.0588          12.7073              47.0588                 35.2941                 64.7059
+     XGBoost     30                  XSS                4                    68                    68              2.2059            0.8490            44.4853           7.7235              42.2794                 36.7647                 54.4118
+     XGBoost     40     Backdoor_Malware                4                    59                    59              4.6610            2.1327            34.7458           7.5165              30.0847                 23.7288                 38.9831
+     XGBoost     40     BrowserHijacking                4                   107                   107             23.3645            1.3217            39.9533           6.1225              16.5888                 10.2804                 24.2991
+     XGBoost     40     CommandInjection                4                   100                   100             19.2500            3.5940            57.7500           3.0957              38.5000                 34.0000                 46.0000
+     XGBoost     40 DictionaryBruteForce                4                   233                   233             41.2017            1.6059            53.1116           4.7324              11.9099                  6.0086                 16.7382
+     XGBoost     40      Recon-PingSweep                4                    50                    50              2.0000            1.6330            33.5000          12.4766              31.5000                 20.0000                 50.0000
+     XGBoost     40         SqlInjection                4                    97                    97              3.6082            0.5952            33.2474           1.5464              29.6392                 27.8351                 31.9588
+     XGBoost     40     Uploading_Attack                4                    17                    17              0.0000            0.0000            47.0588          12.7073              47.0588                 35.2941                 64.7059
+     XGBoost     40                  XSS                4                    68                    68              1.8382            1.8504            46.6912           6.7257              44.8529                 39.7059                 54.4118
+
+VERY RARE ATTACKS - NOMINAL WILSON INTERVALS
+ Seed   Classifier  Top_K            Class  Testing_Support  True_Positive_Before  True_Positive_After  Recall_Before  Recall_CI95_Lower_Before  Recall_CI95_Upper_Before  Recall_After  Recall_CI95_Lower_After  Recall_CI95_Upper_After  Delta_Recall_pp
+   42 DecisionTree     30  Recon-PingSweep               50                    25                   24        50.0000                   36.6445                   63.3555       48.0000                  34.7971                  61.4883          -2.0000
+   42 DecisionTree     30 Uploading_Attack               17                    11                   11        64.7059                   41.3004                   82.6903       64.7059                  41.3004                  82.6903           0.0000
+   42 RandomForest     30  Recon-PingSweep               50                     2                    2         4.0000                    1.1039                   13.4601        4.0000                   1.1039                  13.4601           0.0000
+   42 RandomForest     30 Uploading_Attack               17                    11                   11        64.7059                   41.3004                   82.6903       64.7059                  41.3004                  82.6903           0.0000
+   42      XGBoost     30  Recon-PingSweep               50                     1                   19         2.0000                    0.3539                   10.4954       38.0000                  25.8628                  51.8496          36.0000
+   42      XGBoost     30 Uploading_Attack               17                     0                   11         0.0000                    0.0000                   18.4318       64.7059                  41.3004                  82.6903          64.7059
+   42 DecisionTree     40  Recon-PingSweep               50                    24                   24        48.0000                   34.7971                   61.4883       48.0000                  34.7971                  61.4883           0.0000
+   42 DecisionTree     40 Uploading_Attack               17                    11                   11        64.7059                   41.3004                   82.6903       64.7059                  41.3004                  82.6903           0.0000
+   42 RandomForest     40  Recon-PingSweep               50                     5                    2        10.0000                    4.3476                   21.3602        4.0000                   1.1039                  13.4601          -6.0000
+   42 RandomForest     40 Uploading_Attack               17                     9                   11        52.9412                   30.9632                   73.8349       64.7059                  41.3004                  82.6903          11.7647
+   42      XGBoost     40  Recon-PingSweep               50                     2                   18         4.0000                    1.1039                   13.4601       36.0000                  24.1387                  49.8590          32.0000
+   42      XGBoost     40 Uploading_Attack               17                     0                   11         0.0000                    0.0000                   18.4318       64.7059                  41.3004                  82.6903          64.7059
+   35 DecisionTree     30  Recon-PingSweep               50                    20                   18        40.0000                   27.6084                   53.8186       36.0000                  24.1387                  49.8590          -4.0000
+   35 DecisionTree     30 Uploading_Attack               17                     6                    6        35.2941                   17.3097                   58.6996       35.2941                  17.3097                  58.6996           0.0000
+   35 RandomForest     30  Recon-PingSweep               50                     1                    0         2.0000                    0.3539                   10.4954        0.0000                   0.0000                   7.1348          -2.0000
+   35 RandomForest     30 Uploading_Attack               17                     6                    6        35.2941                   17.3097                   58.6996       35.2941                  17.3097                  58.6996           0.0000
+   35      XGBoost     30  Recon-PingSweep               50                     1                   13         2.0000                    0.3539                   10.4954       26.0000                  15.8715                  39.5532          24.0000
+   35      XGBoost     30 Uploading_Attack               17                     0                    6         0.0000                    0.0000                   18.4318       35.2941                  17.3097                  58.6996          35.2941
+   35 DecisionTree     40  Recon-PingSweep               50                    20                   17        40.0000                   27.6084                   53.8186       34.0000                  22.4369                  47.8462          -6.0000
+   35 DecisionTree     40 Uploading_Attack               17                     6                    6        35.2941                   17.3097                   58.6996       35.2941                  17.3097                  58.6996           0.0000
+   35 RandomForest     40  Recon-PingSweep               50                     0                    0         0.0000                    0.0000                    7.1348        0.0000                   0.0000                   7.1348           0.0000
+   35 RandomForest     40 Uploading_Attack               17                     6                    6        35.2941                   17.3097                   58.6996       35.2941                  17.3097                  58.6996           0.0000
+   35      XGBoost     40  Recon-PingSweep               50                     1                   13         2.0000                    0.3539                   10.4954       26.0000                  15.8715                  39.5532          24.0000
+   35      XGBoost     40 Uploading_Attack               17                     0                    6         0.0000                    0.0000                   18.4318       35.2941                  17.3097                  58.6996          35.2941
+   45 DecisionTree     30  Recon-PingSweep               50                    24                   20        48.0000                   34.7971                   61.4883       40.0000                  27.6084                  53.8186          -8.0000
+   45 DecisionTree     30 Uploading_Attack               17                     9                    9        52.9412                   30.9632                   73.8349       52.9412                  30.9632                  73.8349           0.0000
+   45 RandomForest     30  Recon-PingSweep               50                     4                    4         8.0000                    3.1550                   18.8382        8.0000                   3.1550                  18.8382           0.0000
+   45 RandomForest     30 Uploading_Attack               17                     9                    9        52.9412                   30.9632                   73.8349       52.9412                  30.9632                  73.8349           0.0000
+   45      XGBoost     30  Recon-PingSweep               50                     1                    7         2.0000                    0.3539                   10.4954       14.0000                   6.9508                  26.1862          12.0000
+   45      XGBoost     30 Uploading_Attack               17                     0                    7         0.0000                    0.0000                   18.4318       41.1765                  21.6111                  63.9946          41.1765
+   45 DecisionTree     40  Recon-PingSweep               50                    22                   20        44.0000                   31.1622                   57.6940       40.0000                  27.6084                  53.8186          -4.0000
+   45 DecisionTree     40 Uploading_Attack               17                     9                    9        52.9412                   30.9632                   73.8349       52.9412                  30.9632                  73.8349           0.0000
+   45 RandomForest     40  Recon-PingSweep               50                     2                    3         4.0000                    1.1039                   13.4601        6.0000                   2.0615                  16.2171           2.0000
+   45 RandomForest     40 Uploading_Attack               17                     9                    9        52.9412                   30.9632                   73.8349       52.9412                  30.9632                  73.8349           0.0000
+   45      XGBoost     40  Recon-PingSweep               50                     1                   11         2.0000                    0.3539                   10.4954       22.0000                  12.7539                  35.2415          20.0000
+   45      XGBoost     40 Uploading_Attack               17                     0                    7         0.0000                    0.0000                   18.4318       41.1765                  21.6111                  63.9946          41.1765
+   50 DecisionTree     30  Recon-PingSweep               50                    24                   24        48.0000                   34.7971                   61.4883       48.0000                  34.7971                  61.4883           0.0000
+   50 DecisionTree     30 Uploading_Attack               17                     6                    8        35.2941                   17.3097                   58.6996       47.0588                  26.1651                  69.0368          11.7647
+   50 RandomForest     30  Recon-PingSweep               50                     3                    7         6.0000                    2.0615                   16.2171       14.0000                   6.9508                  26.1862           8.0000
+   50 RandomForest     30 Uploading_Attack               17                     8                    8        47.0588                   26.1651                   69.0368       47.0588                  26.1651                  69.0368           0.0000
+   50      XGBoost     30  Recon-PingSweep               50                     1                   24         2.0000                    0.3539                   10.4954       48.0000                  34.7971                  61.4883          46.0000
+   50      XGBoost     30 Uploading_Attack               17                     0                    8         0.0000                    0.0000                   18.4318       47.0588                  26.1651                  69.0368          47.0588
+   50 DecisionTree     40  Recon-PingSweep               50                    25                   24        50.0000                   36.6445                   63.3555       48.0000                  34.7971                  61.4883          -2.0000
+   50 DecisionTree     40 Uploading_Attack               17                     6                    8        35.2941                   17.3097                   58.6996       47.0588                  26.1651                  69.0368          11.7647
+   50 RandomForest     40  Recon-PingSweep               50                     2                    4         4.0000                    1.1039                   13.4601        8.0000                   3.1550                  18.8382           4.0000
+   50 RandomForest     40 Uploading_Attack               17                     8                    8        47.0588                   26.1651                   69.0368       47.0588                  26.1651                  69.0368           0.0000
+   50      XGBoost     40  Recon-PingSweep               50                     0                   25         0.0000                    0.0000                    7.1348       50.0000                  36.6445                  63.3555          50.0000
+   50      XGBoost     40 Uploading_Attack               17                     0                    8         0.0000                    0.0000                   18.4318       47.0588                  26.1651                  69.0368          47.0588
+
+[7] HFEM RANKING STABILITY
+ Seed_A  Seed_B  Top_K  Spearman_Rank_Correlation  Common_Features  Overlap_Percent  Jaccard  Identical_Membership
+     35      42     10                     0.9979               10         100.0000   1.0000                  True
+     35      42     20                     0.9979               20         100.0000   1.0000                  True
+     35      42     30                     0.9979               30         100.0000   1.0000                  True
+     35      42     40                     0.9979               40         100.0000   1.0000                  True
+     35      45     10                     0.9985               10         100.0000   1.0000                  True
+     35      45     20                     0.9985               20         100.0000   1.0000                  True
+     35      45     30                     0.9985               30         100.0000   1.0000                  True
+     35      45     40                     0.9985               40         100.0000   1.0000                  True
+     35      50     10                     0.9989               10         100.0000   1.0000                  True
+     35      50     20                     0.9989               20         100.0000   1.0000                  True
+     35      50     30                     0.9989               30         100.0000   1.0000                  True
+     35      50     40                     0.9989               40         100.0000   1.0000                  True
+     42      45     10                     0.9983               10         100.0000   1.0000                  True
+     42      45     20                     0.9983               20         100.0000   1.0000                  True
+     42      45     30                     0.9983               30         100.0000   1.0000                  True
+     42      45     40                     0.9983               40         100.0000   1.0000                  True
+     42      50     10                     0.9980               10         100.0000   1.0000                  True
+     42      50     20                     0.9980               20         100.0000   1.0000                  True
+     42      50     30                     0.9980               30         100.0000   1.0000                  True
+     42      50     40                     0.9980               40         100.0000   1.0000                  True
+     45      50     10                     0.9988               10         100.0000   1.0000                  True
+     45      50     20                     0.9988               20         100.0000   1.0000                  True
+     45      50     30                     0.9988               30         100.0000   1.0000                  True
+     45      50     40                     0.9988               40         100.0000   1.0000                  True
+
+[8] GROUPED EVALUATION FEASIBILITY
+Candidate grouping columns: []
+No candidate grouping identifiers were detected.
+Record-level stratified holdout evaluation used.
+External device/capture generalization not established.
